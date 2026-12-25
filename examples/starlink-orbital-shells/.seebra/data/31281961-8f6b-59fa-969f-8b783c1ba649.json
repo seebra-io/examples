@@ -1,0 +1,10 @@
+{
+  "data/id": "31281961-8f6b-59fa-969f-8b783c1ba649",
+  "data/name": "Starlink per inclination and 10-km height bin data",
+  "data/node": {
+    "node/x": 2070,
+    "node/y": 80
+  },
+  "data/parent": ["transformation/id", "5e31b948-ce35-5938-b582-aeb682825196"],
+  "data/type": "json"
+}

@@ -1,0 +1,19 @@
+{
+  "transformation/content": {
+    "$file": "transforms/routed-prefixes-and-asns-in-cc-weekly.polars.py"
+  },
+  "transformation/data-child": ["data/id", "4f1c078b-2dba-520c-9b0c-e1de8e328b25"],
+  "transformation/dynamic?": true,
+  "transformation/environment": "runtime",
+  "transformation/id": "f51a65d6-e45e-58ff-8438-9075e87cc38d",
+  "transformation/inputs": [],
+  "transformation/language": "polars",
+  "transformation/name": "Routed prefixes and ASNs in {{cc}}, weekly",
+  "transformation/name?": true,
+  "transformation/node": {
+    "node/x": 1000,
+    "node/y": 320
+  },
+  "transformation/parent": ["data/id", "86a7d7b8-633c-56e7-83b7-6b6a4700fc63"],
+  "transformation/units": "{}"
+}

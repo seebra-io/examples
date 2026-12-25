@@ -1,0 +1,21 @@
+{
+  "transformation/content": {
+    "$file": "transforms/volcanoes-ranked-by-eruptions-since-since.polars.py"
+  },
+  "transformation/data-child": ["data/id", "46b0ff61-97ec-5071-ad63-b1ae48d7f6b6"],
+  "transformation/dynamic?": true,
+  "transformation/environment": "runtime",
+  "transformation/id": "70000a0b-eaa2-59af-a4c4-413fb3b5b4c0",
+  "transformation/inputs": [
+    ["data/id", "cadd3aa2-5beb-58cb-baf0-b66101dc7b8e"]
+  ],
+  "transformation/language": "polars",
+  "transformation/name": "Volcanoes ranked by eruptions since {{since}}",
+  "transformation/name?": true,
+  "transformation/node": {
+    "node/x": 1000,
+    "node/y": 320
+  },
+  "transformation/parent": ["data/id", "6350b75b-ed77-5ab1-908f-c057e946cdae"],
+  "transformation/units": "{}"
+}

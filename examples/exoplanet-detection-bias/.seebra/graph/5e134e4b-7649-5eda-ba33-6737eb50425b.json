@@ -1,0 +1,20 @@
+{
+  "graph/caption": "side",
+  "graph/content": {
+    "$file": "graphs/the-valley-tilts-period-against-radius.js"
+  },
+  "graph/description": "**The valley in the period–radius plane.** The empty lane between super-Earths and sub-Neptunes runs downhill to longer periods: the dashed line, $\\log_{10} R = -0.09 \\log_{10} P + 0.37$ (Van Eylen et al. 2018, asteroseismic radii), goes from 2.3 R⊕ at 1 day to 1.9 R⊕ at 10 and 1.5 R⊕ at 100 days. That slope is what atmospheric loss predicts (photoevaporation by the young star's X-rays, or core-powered mass loss): close-in planets are stripped down to bare rocky cores up to larger sizes.\n\n**Caveat:** precise radii favour bright stars and planets with many transits, so long periods are thin here; colour shows the host's temperature (the valley also shifts with stellar mass). **Drill down:** click a planet for its system. **Expand:** planets inside the valley are the interesting ones: filter `radius_re` 1.7–2.0 and check their masses (rocky or gas-rich?).",
+  "graph/dynamic?": false,
+  "graph/id": "5e134e4b-7649-5eda-ba33-6737eb50425b",
+  "graph/inputs": [
+    ["data/id", "c1fd6066-43ba-504d-8778-e0ed11d1220c"]
+  ],
+  "graph/language": "javascript",
+  "graph/name": "The valley tilts: period against radius",
+  "graph/node": {
+    "node/created": 6,
+    "node/x": 1920,
+    "node/y": 1280
+  },
+  "graph/parent": ["data/id", "395f0bf0-26d9-52ee-8f24-6f5dbf4d6d7e"]
+}

@@ -1,0 +1,19 @@
+{
+  "query/data-child": ["data/id", "054c7965-46d0-5959-b2ee-0d716df98162"],
+  "query/datasource": ["datasource/id", "aa23a586-6690-5a37-9d84-7c58e6158c49"],
+  "query/dynamic?": true,
+  "query/format": "json",
+  "query/headers": "{}",
+  "query/id": "aac7e363-5bc2-5d3f-a826-6549c81293df",
+  "query/key": "",
+  "query/method": "GET",
+  "query/name": "OVATION aurora forecast, latest (1° grid)",
+  "query/node": {
+    "node/x": 540,
+    "node/y": 1040
+  },
+  "query/params": "{}",
+  "query/path": "/json/ovation_aurora_latest.json",
+  "query/request-body": "",
+  "query/units": "{}"
+}

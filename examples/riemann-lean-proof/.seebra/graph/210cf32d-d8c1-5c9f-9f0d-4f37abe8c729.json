@@ -1,0 +1,18 @@
+{
+  "graph/caption": "side",
+  "graph/content": {
+    "$file": "graphs/all-zeros-accounted-for-the-count-s-t-stays-near.js"
+  },
+  "graph/description": "**Are any zeros missing from the line?** Sign changes only find zeros *on* the line. The Riemann–von Mangoldt formula counts *all* zeros in the strip up to height $T$:\n\n$$N(T) = \\frac{T}{2\\pi}\\log\\frac{T}{2\\pi e} + \\frac78 + S(T),$$\n\nwith $S(T)$ small. At Odlyzko's $n$-th zero on the line, $S = n - \\tfrac12 - \\bar N(\\gamma_n)$. Zeros off the line come in pairs ($\\rho$ and $1 - \\bar\\rho$), so if any existed below $T$ the count on the line would fall behind for good and $S$ would sit near $-2$ (red). It wanders within about $\\pm 1$ for all 100,000 zeros: a picture of Turing's method, which makes this rigorous. **Hover** for the zero number.",
+  "graph/dynamic?": false,
+  "graph/id": "210cf32d-d8c1-5c9f-9f0d-4f37abe8c729",
+  "graph/inputs": [],
+  "graph/language": "javascript",
+  "graph/name": "All zeros accounted for: the count S(T) stays near zero",
+  "graph/node": {
+    "node/created": 5,
+    "node/x": 1460,
+    "node/y": 800
+  },
+  "graph/parent": ["data/id", "ed088157-1b60-54ec-b042-c331010a85ab"]
+}

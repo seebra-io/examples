@@ -1,0 +1,18 @@
+{
+  "graph/caption": "below",
+  "graph/content": {
+    "$file": "graphs/inside-the-short-proof-801-files-of-the-readable.js"
+  },
+  "graph/description": "**The readable edition file by file**, each rectangle sized by its code lines, read live from the proof's own [CONTENTS.md](https://github.com/lsernau/grh-lean/blob/72fead102f663d5c7a407964a13dc0cf9d977207/grh/CONTENTS.md). **New** (warm colours) is the argument in its order: reduce RH to a one-sided bound on prime sums, then prove that bound by comparing an upper bound (a composite of theta lifts) with a lower bound (a determinant, from congruences and Galois representations). The largest topic is the **second moment** that shows enough forms span. **Lib** (cool colours) proves parts of standard theories Mathlib lacks: class field theory, p-adic Hodge theory, Shimura varieties, the Weil representation.\n\n**Hover** a file for its title and step; **click** it to read the Lean. **Drill down:** the [GUIDE](https://github.com/lsernau/grh-lean/blob/72fead102f663d5c7a407964a13dc0cf9d977207/grh/GUIDE.md) says where to start (`Statements.lean`, then the data files, then Theorems A, B and C) and [INDEX.md](https://github.com/lsernau/grh-lean/blob/72fead102f663d5c7a407964a13dc0cf9d977207/grh/INDEX.md) gives each result's source in the literature.",
+  "graph/dynamic?": false,
+  "graph/id": "3737e295-bc15-558c-9e01-5a97dd4bbaca",
+  "graph/inputs": [],
+  "graph/language": "javascript",
+  "graph/name": "Inside the short proof: 801 files of the readable edition",
+  "graph/node": {
+    "node/created": 3,
+    "node/x": 1460,
+    "node/y": 320
+  },
+  "graph/parent": ["data/id", "b35be451-2fac-597a-baaf-6bbc800a6a30"]
+}

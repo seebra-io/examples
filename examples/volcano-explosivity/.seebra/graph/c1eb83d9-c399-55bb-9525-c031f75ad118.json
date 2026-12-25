@@ -1,0 +1,18 @@
+{
+  "graph/caption": "side",
+  "graph/content": {
+    "$file": "graphs/the-record-grows-with-observation.js"
+  },
+  "graph/description": "**The recording bias.** Confirmed eruptions per century since 1000 CE, by VEI class (log scale), and the share dated from observation (written reports, later instruments and satellites).\n\nSmall eruptions (VEI 0–2) went from **15 in the 1000s to 2,508 in the 1900s**, 167 times more; VEI 4+ from 11 to 64, about 6 times. The Earth did not get 167 times more active: the share of eruptions dated by observation rose from 18% in the 1000s to 68% in the 1500s (colonial chronicles in the Americas, Japan's records) and 99% in the 1900s. Large eruptions leave tephra layers, ice-core sulfate and radiocarbon dates; small ones are only known if someone saw and wrote them down.\n\n**Caveat:** the 2000s are 26 years scaled to a century; VEI-unknown eruptions (not plotted, 32–62 per century) are a separate source of loss. **Next:** read the completeness year per class on the next slide.",
+  "graph/dynamic?": false,
+  "graph/id": "c1eb83d9-c399-55bb-9525-c031f75ad118",
+  "graph/inputs": [],
+  "graph/language": "javascript",
+  "graph/name": "The record grows with observation",
+  "graph/node": {
+    "node/created": 4,
+    "node/x": 1920,
+    "node/y": 800
+  },
+  "graph/parent": ["data/id", "ce341b9c-3db5-5a10-aa78-f057f5433261"]
+}

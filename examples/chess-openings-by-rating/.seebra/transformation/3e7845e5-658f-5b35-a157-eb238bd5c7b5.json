@@ -1,0 +1,19 @@
+{
+  "transformation/content": {
+    "$file": "transforms/gambits-the-gambiteer-s-score-against-their-side.polars.py"
+  },
+  "transformation/data-child": ["data/id", "56ec20f2-4963-5fd0-8444-44e118e3beed"],
+  "transformation/dynamic?": true,
+  "transformation/environment": "runtime",
+  "transformation/id": "3e7845e5-658f-5b35-a157-eb238bd5c7b5",
+  "transformation/inputs": [],
+  "transformation/language": "polars",
+  "transformation/name": "Gambits: the gambiteer's score against their side's usual score, by band",
+  "transformation/name?": true,
+  "transformation/node": {
+    "node/x": 540,
+    "node/y": 1760
+  },
+  "transformation/parent": ["data/id", "715df6ad-7b21-53f5-8606-80d1499afb12"],
+  "transformation/units": "{\"gambiteer_score\":\"%\",\"side_baseline\":\"%\",\"edge\":\"%\",\"se\":\"%\",\"share_pct\":\"%\"}"
+}

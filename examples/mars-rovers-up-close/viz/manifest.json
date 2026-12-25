@@ -2,31 +2,37 @@
  "visuals": [
   {
    "n": 1,
-   "file": "1.366780d125845b6dc284612316a3f83d.glb",
+   "file": "1.a904385255a78269861c4d67590a4ba0.glb",
    "kind": "glb",
    "static": true,
-   "at": "2026-11-18T14:41:21.234Z",
-   "title": "Mars rovers up close (3D, hover the dots)"
+   "at": "2026-12-25T12:03:10.859Z",
+   "title": "Mars rovers up close (3D, hover the dots)",
+   "width": 1000,
+   "height": 500,
+   "poster": "1.2e53a76715424180972017764f0d37ad.webp",
+   "bundle": "1.8bea90702230ddd9159429eed4ee5763.json"
   },
   {
    "n": 3,
-   "file": "3.386d61ab75d406b77af1d5d1922a87ba.svg",
+   "file": "3.0aa386f538a56ec23c74d97f736a7040.svg",
    "kind": "svg",
    "static": true,
-   "at": "2026-11-18T14:41:21.234Z",
+   "at": "2026-12-25T12:03:10.859Z",
    "title": "Where the watts go",
    "width": 1000,
-   "height": 500
+   "height": 500,
+   "bundle": "3.20f37b54436a39c9fe0be1930b267f5e.json"
   },
   {
    "n": 5,
-   "file": "5.8e9d95b30c8b40148f35ae9617b1b17a.svg",
+   "file": "5.53fe4e9dc747b06907da0ef2174332f4.svg",
    "kind": "svg",
    "static": true,
-   "at": "2026-11-18T14:41:21.234Z",
+   "at": "2026-12-25T12:03:10.859Z",
    "title": "Mass and power across four generations",
    "width": 1000,
-   "height": 500
+   "height": 500,
+   "bundle": "5.c6320d376cbec8a988a269524bce31af.json"
   }
  ]
 }

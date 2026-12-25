@@ -1,0 +1,18 @@
+{
+  "graph/caption": "side",
+  "graph/content": {
+    "$file": "graphs/holding-ipv6-is-not-using-it.js"
+  },
+  "graph/description": "**Share of a country's IPv4 holders that also hold IPv6 (x, registry) against the share of its users who reach IPv6 (y, APNIC Labs)**, 158 countries of a million people or more. The two hardly agree (Spearman ρ ≈ −0.04 over these countries): **Brazil**'s holders nearly all hold IPv6 (98%) and 62% of users use it; **France** leads use at **86%**, with 74% in India and Germany, while **China** (47% of holders, 26% of users) and **Nigeria** (45%, 7%) hold IPv6 but deploy little. Use follows the big access networks (mobile carriers, a few national ISPs), not how many holders own a block. IPv4 per person tracks use better (ρ ≈ +0.5): rich networks moved first.\n\n**Caveat:** APNIC measures through online ads, so it samples ad-viewing browsers; small countries have few samples (in the hover). **Next:** drill into a country's ASNs at APNIC (click a dot), or pick it in the dropdown for its history.",
+  "graph/dynamic?": false,
+  "graph/id": "46b1f315-bdef-5872-9350-cbc0377ca357",
+  "graph/inputs": [],
+  "graph/language": "javascript",
+  "graph/name": "Holding IPv6 is not using it",
+  "graph/node": {
+    "node/created": 4,
+    "node/x": 1000,
+    "node/y": 1520
+  },
+  "graph/parent": ["data/id", "1518d598-08c6-51c4-8f61-1785f46c879a"]
+}

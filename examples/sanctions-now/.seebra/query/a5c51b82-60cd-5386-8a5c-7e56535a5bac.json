@@ -1,0 +1,19 @@
+{
+  "query/data-child": ["data/id", "61f328d3-9272-574e-ab38-4e83e55fd821"],
+  "query/datasource": ["datasource/id", "26cb5ab0-6ef2-575e-9b0b-8c34151fd747"],
+  "query/dynamic?": true,
+  "query/format": "json",
+  "query/headers": "{}",
+  "query/id": "a5c51b82-60cd-5386-8a5c-7e56535a5bac",
+  "query/key": "",
+  "query/method": "GET",
+  "query/name": "OFAC list updates in {{year}}",
+  "query/node": {
+    "node/x": 540,
+    "node/y": 80
+  },
+  "query/params": "{}",
+  "query/path": "/changes/history/{{year}}",
+  "query/request-body": "",
+  "query/units": "{}"
+}

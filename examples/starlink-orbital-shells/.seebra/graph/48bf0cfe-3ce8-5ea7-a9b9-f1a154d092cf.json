@@ -1,0 +1,18 @@
+{
+  "graph/caption": "side",
+  "graph/content": {
+    "$file": "graphs/launch-cohorts-where-each-launch-s-satellites.js"
+  },
+  "graph/description": "**Each launch, where its satellites are now.** 426 Starlink launches still have satellites in orbit. The early ones are sinking: all 13 cohorts of 2020 and 16 of 18 from 2021 now sit below 420 km (median 354 km for 2020), as their v1.0 and v1.5 satellites are lowered for disposal; only 132 of 2020's satellites remain. From 2022 on, cohorts sit in the operational shells near 463–483 km. A band of 2024–2025 cohorts (28 and 22 launches) lives at about 350 km on purpose: the tight 43° and 53° low shells. The two 2026 launches at 30.5° (2026-225, 2026-256) open a new shell.\n\n**Caveat:** a designator gives the launch year and sequence, not the date (click for CelesTrak's SATCAT, which has dates and the decayed objects this group no longer lists); satellites that already re-entered are invisible here, so old cohorts look small. **Next:** join SATCAT (`celestrak.org/satcat/records.php?INTDES=`) for launch dates and decay dates, and plot a cohort's height against its age.",
+  "graph/dynamic?": false,
+  "graph/id": "48bf0cfe-3ce8-5ea7-a9b9-f1a154d092cf",
+  "graph/inputs": [],
+  "graph/language": "javascript",
+  "graph/name": "Launch cohorts: where each launch's satellites are now",
+  "graph/node": {
+    "node/created": 2,
+    "node/x": 2380,
+    "node/y": 320
+  },
+  "graph/parent": ["data/id", "6319630c-f7ac-532a-95c5-85a206fb22ff"]
+}

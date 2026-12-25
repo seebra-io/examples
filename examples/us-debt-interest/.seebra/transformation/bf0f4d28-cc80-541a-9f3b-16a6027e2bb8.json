@@ -1,0 +1,19 @@
+{
+  "transformation/content": {
+    "$file": "transforms/average-rate-per-kind-of-marketable-security.polars.py"
+  },
+  "transformation/data-child": ["data/id", "dffe84da-8187-59bd-a42f-c9e83ff70385"],
+  "transformation/dynamic?": true,
+  "transformation/environment": "runtime",
+  "transformation/id": "bf0f4d28-cc80-541a-9f3b-16a6027e2bb8",
+  "transformation/inputs": [],
+  "transformation/language": "polars",
+  "transformation/name": "Average rate per kind of marketable security (%)",
+  "transformation/name?": true,
+  "transformation/node": {
+    "node/x": 1000,
+    "node/y": 320
+  },
+  "transformation/parent": ["data/id", "abf4b404-614f-5883-ace1-09381803eaeb"],
+  "transformation/units": "{}"
+}

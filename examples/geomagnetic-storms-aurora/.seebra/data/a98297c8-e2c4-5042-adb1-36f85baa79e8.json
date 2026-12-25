@@ -1,0 +1,10 @@
+{
+  "data/id": "a98297c8-e2c4-5042-adb1-36f85baa79e8",
+  "data/name": "OVATION grid as rows (lon, lat, %) data",
+  "data/node": {
+    "node/x": 1150,
+    "node/y": 560
+  },
+  "data/parent": ["transformation/id", "b939e47e-f3ad-5b9a-b5d0-baa9f82f7558"],
+  "data/type": "json"
+}

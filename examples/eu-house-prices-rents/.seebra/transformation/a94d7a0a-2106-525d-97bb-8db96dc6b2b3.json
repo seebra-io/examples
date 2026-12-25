@@ -1,0 +1,21 @@
+{
+  "transformation/content": {
+    "$file": "transforms/prices-against-incomes-per-country-and-year-2015.polars.py"
+  },
+  "transformation/data-child": ["data/id", "126f807e-3617-53e0-a887-6b3e4919a279"],
+  "transformation/dynamic?": true,
+  "transformation/environment": "runtime",
+  "transformation/id": "a94d7a0a-2106-525d-97bb-8db96dc6b2b3",
+  "transformation/inputs": [
+    ["data/id", "05072c34-cd98-54a7-b698-2706e1941862"]
+  ],
+  "transformation/language": "polars",
+  "transformation/name": "Prices against incomes per country and year (2015 = 100)",
+  "transformation/name?": true,
+  "transformation/node": {
+    "node/x": 2380,
+    "node/y": 80
+  },
+  "transformation/parent": ["data/id", "180fb762-678c-548c-8349-33b4b2a4ffb9"],
+  "transformation/units": "{}"
+}

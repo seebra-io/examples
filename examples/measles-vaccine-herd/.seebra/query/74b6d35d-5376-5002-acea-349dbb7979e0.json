@@ -1,0 +1,19 @@
+{
+  "query/data-child": ["data/id", "2ec5f0cb-a675-57d9-8891-6c05e1332f02"],
+  "query/datasource": ["datasource/id", "09c2f5b0-852c-5521-b26e-fb8d31b83c43"],
+  "query/dynamic?": true,
+  "query/format": "",
+  "query/headers": "{}",
+  "query/id": "74b6d35d-5376-5002-acea-349dbb7979e0",
+  "query/key": "",
+  "query/method": "GET",
+  "query/name": "MCV2 coverage by the recommended age, % (WUENIC, MCV2)",
+  "query/node": {
+    "node/x": 540,
+    "node/y": 560
+  },
+  "query/params": "{\"$filter\":\"TimeDim ge 2000 and (SpatialDimType eq 'COUNTRY' or SpatialDimType eq 'GLOBAL')\",\"$select\":\"SpatialDimType,SpatialDim,ParentLocation,TimeDim,NumericValue\"}",
+  "query/path": "/MCV2",
+  "query/request-body": "",
+  "query/units": "{}"
+}

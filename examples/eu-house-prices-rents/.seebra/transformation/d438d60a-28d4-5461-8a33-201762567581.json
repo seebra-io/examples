@@ -1,0 +1,19 @@
+{
+  "transformation/content": {
+    "$file": "transforms/price-to-rent-ratio-per-country-and-year.polars.py"
+  },
+  "transformation/data-child": ["data/id", "180fb762-678c-548c-8349-33b4b2a4ffb9"],
+  "transformation/dynamic?": true,
+  "transformation/environment": "runtime",
+  "transformation/id": "d438d60a-28d4-5461-8a33-201762567581",
+  "transformation/inputs": [],
+  "transformation/language": "polars",
+  "transformation/name": "Price-to-rent ratio per country and year",
+  "transformation/name?": true,
+  "transformation/node": {
+    "node/x": 1920,
+    "node/y": 320
+  },
+  "transformation/parent": ["data/id", "07bac10c-e7a1-5591-9202-fbd27a0341f4"],
+  "transformation/units": "{}"
+}

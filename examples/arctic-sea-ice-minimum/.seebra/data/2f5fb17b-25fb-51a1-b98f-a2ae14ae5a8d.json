@@ -1,0 +1,10 @@
+{
+  "data/id": "2f5fb17b-25fb-51a1-b98f-a2ae14ae5a8d",
+  "data/name": "Monthly anomalies against a day-of-year baseline data",
+  "data/node": {
+    "node/x": 2070,
+    "node/y": 560
+  },
+  "data/parent": ["transformation/id", "d5ab8679-a02f-5ff2-9e41-ccdb3a12c02a"],
+  "data/type": "json"
+}

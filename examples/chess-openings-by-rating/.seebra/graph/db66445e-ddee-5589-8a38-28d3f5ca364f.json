@@ -1,0 +1,18 @@
+{
+  "graph/caption": "side",
+  "graph/content": {
+    "$file": "graphs/masters-answers-to-1-e4-before-2000-and-since.js"
+  },
+  "graph/description": "**Among masters, 1...e5 came back.** Before 2000, 1...e5 was 19.3% of the masters' replies to 1.e4 and the Sicilian 47.1%; since 2015, 1...e5 is 30.3% and the Sicilian 43.3%. 57% of the 1...e5 games since 2015 were drawn: the Berlin Defence and the Petrov turned it into the safest answer at the top. The Caro-Kann grew from 6.7% to 9.6%. Arrows: from before 2000 (grey) to since 2015 (orange); numbers: the change in percentage points.\n\n**Hover** a dot for the era's games, draw rate and White's score.\n\n**Caveat:** the masters database grows with the years (more recorded games since 2015 than in all the years before 2000), so these are shares, not counts; shares are of the replies shown (the 12 most played).\n\n**Next:** set `since` to another year; drill into 1.e4 e5 2.Nf3 Nc6 3.Bb5 Nf6 (the Berlin) with the masters explorer's play= list.",
+  "graph/dynamic?": false,
+  "graph/id": "db66445e-ddee-5589-8a38-28d3f5ca364f",
+  "graph/inputs": [],
+  "graph/language": "javascript",
+  "graph/name": "Masters' answers to 1.e4, before 2000 and since {{since}}",
+  "graph/node": {
+    "node/created": 6,
+    "node/x": 1460,
+    "node/y": 560
+  },
+  "graph/parent": ["data/id", "53b61b2d-cd40-59f6-b91a-461fdf9a1268"]
+}

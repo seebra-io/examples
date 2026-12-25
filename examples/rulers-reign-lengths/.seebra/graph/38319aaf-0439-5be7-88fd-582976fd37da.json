@@ -1,0 +1,20 @@
+{
+  "graph/caption": "side",
+  "graph/content": {
+    "$file": "graphs/young-rulers-reign-longer.js"
+  },
+  "graph/description": "Age at accession against reign length, for the 1,162 reigns with a birth date. The median reign (orange) falls from **13.8 years** for rulers crowned before 10 to **4.1** for those crowned in their sixties: a reign usually ends with death, so what is left of a lifetime caps it. Popes are most of the old accessions.\n\nChild rulers were killed less often (10%) than those crowned at 10–19 (17%), the age of regencies and coups.\n\n**Hover** a dot for the ruler; **click** it for Wikidata.\n\n*Next:* compare with remaining life expectancy at that age (a life table such as the Human Mortality Database's) to ask whether rulers died younger than their peers.",
+  "graph/dynamic?": false,
+  "graph/id": "38319aaf-0439-5be7-88fd-582976fd37da",
+  "graph/inputs": [
+    ["data/id", "9f20e586-c4d9-51cd-8c66-f02fed1bf936"]
+  ],
+  "graph/language": "javascript",
+  "graph/name": "Young rulers reign longer",
+  "graph/node": {
+    "node/created": 7,
+    "node/x": 1460,
+    "node/y": 2000
+  },
+  "graph/parent": ["data/id", "dd303804-d7ab-5cc2-90b0-2ce95d4c2915"]
+}

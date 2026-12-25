@@ -1,0 +1,12 @@
+{
+  "data/id": "d89d5967-fa00-55d1-8dd5-7454673968ab",
+  "data/name": "Five constellations compared",
+  "data/node": {
+    "node/created": 7,
+    "node/x": 2070,
+    "node/y": 1520
+  },
+  "data/parent": ["transformation/id", "1fba80c2-eae8-52d5-bd9a-1aba58a1df28"],
+  "data/presentation?": true,
+  "data/type": "json"
+}

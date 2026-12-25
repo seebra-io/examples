@@ -1,0 +1,10 @@
+{
+  "data/id": "c93682cf-b605-51e2-89df-f52c7959fe4a",
+  "data/name": "Formula, molar mass, SMILES and H-bond counts of the 102 compounds data",
+  "data/node": {
+    "node/x": 820,
+    "node/y": 320
+  },
+  "data/parent": ["query/id", "3901b5ea-dce1-532a-8b9c-8ace1e2540f3"],
+  "data/type": "json"
+}

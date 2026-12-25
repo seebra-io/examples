@@ -1,0 +1,10 @@
+{
+  "data/id": "618ebae0-666b-50d9-b6c9-b077ee437468",
+  "data/name": "Liabilities, every US filer, at {{quarter}} data",
+  "data/node": {
+    "node/x": 820,
+    "node/y": 80
+  },
+  "data/parent": ["query/id", "1bc4a40e-4c10-5800-8f54-8c41ac05af36"],
+  "data/type": "json"
+}

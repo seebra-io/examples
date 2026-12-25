@@ -1,0 +1,19 @@
+{
+  "transformation/content": {
+    "$file": "transforms/team-eras-each-team-s-share-of-the-wins-season.sql"
+  },
+  "transformation/data-child": ["data/id", "13e23f60-a61c-5d10-9bda-36fc33be40aa"],
+  "transformation/dynamic?": true,
+  "transformation/environment": "runtime",
+  "transformation/id": "bfba418a-e4ca-5020-8650-3e7fdfcf5c77",
+  "transformation/inputs": [],
+  "transformation/language": "sql",
+  "transformation/name": "Team eras: each team's share of the wins, season by season (teams with 10+ wins)",
+  "transformation/name?": true,
+  "transformation/node": {
+    "node/x": 1920,
+    "node/y": 320
+  },
+  "transformation/parent": ["data/id", "58842fc7-ec52-53f1-b85f-ec7eae2f1053"],
+  "transformation/units": "{\"win_share_pct\":\"%\"}"
+}

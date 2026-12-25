@@ -1,0 +1,19 @@
+{
+  "transformation/content": {
+    "$file": "transforms/period-distribution-per-method-0-25-dex-bins.polars.py"
+  },
+  "transformation/data-child": ["data/id", "c7230ad7-008b-5214-a79d-0b69c0353d17"],
+  "transformation/dynamic?": true,
+  "transformation/environment": "runtime",
+  "transformation/id": "c201d8a4-76ec-507c-82dd-c29642d62ae9",
+  "transformation/inputs": [],
+  "transformation/language": "polars",
+  "transformation/name": "Period distribution per method (0.25-dex bins)",
+  "transformation/name?": true,
+  "transformation/node": {
+    "node/x": 1460,
+    "node/y": 560
+  },
+  "transformation/parent": ["data/id", "b73424bd-fd02-5c35-9de0-7e6c635ba542"],
+  "transformation/units": "{}"
+}

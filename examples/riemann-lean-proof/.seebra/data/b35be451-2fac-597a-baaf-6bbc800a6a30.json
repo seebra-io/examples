@@ -1,0 +1,12 @@
+{
+  "data/id": "b35be451-2fac-597a-baaf-6bbc800a6a30",
+  "data/name": "The short proof, file by file",
+  "data/node": {
+    "node/created": 12,
+    "node/x": 1150,
+    "node/y": 80
+  },
+  "data/parent": ["transformation/id", "f5304b39-01c3-5d8a-8704-bc2b41d412ad"],
+  "data/presentation?": true,
+  "data/type": "json"
+}

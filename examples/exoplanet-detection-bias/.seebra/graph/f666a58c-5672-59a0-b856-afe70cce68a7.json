@@ -1,0 +1,20 @@
+{
+  "graph/caption": "side",
+  "graph/content": {
+    "$file": "graphs/where-each-method-looks-period-against-mass.js"
+  },
+  "graph/description": "**Each method sees its own corner of the period–mass plane.** Of the 3,056 planets with a period and a measured or minimum mass, transits (blue) crowd the top-left of short periods; radial velocity (orange) fills the band above the dashed $K = 1$ m/s line out to decades; imaging finds massive planets at thousands of years. The two dashed lines are the mass at which a planet makes a Sun-like star wobble by 1 and 10 m/s, $K = 28.4\\,\\mathrm{m/s}\\,(m/M_J)(P/1\\,\\mathrm{yr})^{-1/3}(M_\\star/M_\\odot)^{-2/3}$, computed in Polars for every planet (hover).\n\n**Caveat:** 3,035 masses in the archive (most of them for transiting planets) come from a mass–radius relation, not a measurement, so they are left out here; RV masses are minimums ($M \\sin i$, hollow). Microlensing planets have no period in the archive (12 of 296 do) and are missing. **Drill down:** click a planet for its system. **Next:** colour by `sy_dist` to see that RV and imaging planets are near (median 44 and 95 pc), transit ones far (457 pc).",
+  "graph/dynamic?": false,
+  "graph/id": "f666a58c-5672-59a0-b856-afe70cce68a7",
+  "graph/inputs": [
+    ["data/id", "c1fd6066-43ba-504d-8778-e0ed11d1220c"]
+  ],
+  "graph/language": "javascript",
+  "graph/name": "Where each method looks: period against mass",
+  "graph/node": {
+    "node/created": 1,
+    "node/x": 1920,
+    "node/y": 80
+  },
+  "graph/parent": ["data/id", "ccb4adf9-305e-5aa8-9540-5c8777602f50"]
+}

@@ -1,0 +1,18 @@
+{
+  "graph/caption": "side",
+  "graph/content": {
+    "$file": "graphs/what-the-routers-see-from-cc-week-by-week.js"
+  },
+  "graph/description": "**Prefixes and AS numbers routed from the chosen country, weekly since 2005** (RIPEstat's country-resource-stats, read live; parameter `cc`, Sweden by default). In Sweden, IPv4 prefixes grew from 1,280 in March 2005 to **5,829**, IPv6 from 8 to **948** (14% of routed prefixes); **639 of 865 registered ASNs (74%) are routed**, so a quarter of Swedish AS numbers announce nothing the RIS collectors see.\n\n**Caveat:** counts of prefixes, not addresses; a deaggregated block counts many times, so a jump can be one network splitting its announcements. **Next:** RIPEstat's [country pages](https://stat.ripe.net/) for which ASNs announce what; the dropdown changes the country.",
+  "graph/dynamic?": false,
+  "graph/id": "e81c2662-0b80-5185-b3b4-b140a0c9baa5",
+  "graph/inputs": [],
+  "graph/language": "javascript",
+  "graph/name": "What the routers see from {{cc}}, week by week",
+  "graph/node": {
+    "node/created": 5,
+    "node/x": 1460,
+    "node/y": 80
+  },
+  "graph/parent": ["data/id", "4f1c078b-2dba-520c-9b0c-e1de8e328b25"]
+}

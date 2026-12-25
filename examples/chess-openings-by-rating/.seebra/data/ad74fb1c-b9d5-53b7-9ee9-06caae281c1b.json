@@ -1,0 +1,10 @@
+{
+  "data/id": "ad74fb1c-b9d5-53b7-9ee9-06caae281c1b",
+  "data/name": "Masters after 1.e4: each reply's games and results data",
+  "data/node": {
+    "node/x": 1150,
+    "node/y": 80
+  },
+  "data/parent": ["transformation/id", "97a7db1d-848a-5631-a909-1b8d875b3d58"],
+  "data/type": "json"
+}

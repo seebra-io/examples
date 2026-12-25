@@ -1,0 +1,10 @@
+{
+  "data/id": "058573d0-1405-55dc-ba15-7c89a5ac2c3c",
+  "data/name": "Caveats data",
+  "data/node": {
+    "node/x": 690,
+    "node/y": 1760
+  },
+  "data/parent": ["transformation/id", "b0b96cf2-c5fe-527f-84d9-55118b929611"],
+  "data/type": "json"
+}

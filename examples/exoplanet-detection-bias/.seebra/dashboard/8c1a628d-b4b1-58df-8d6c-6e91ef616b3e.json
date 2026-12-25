@@ -1,0 +1,54 @@
+{
+  "buttons": [],
+  "dashboard/id": "8c1a628d-b4b1-58df-8d6c-6e91ef616b3e",
+  "datas": [
+    ["data/id", "c06ee0a0-9955-50ad-a4dc-38e429a2508a"],
+    ["data/id", "c82bf53f-6883-5870-b865-def0c741e70f"],
+    ["data/id", "b73424bd-fd02-5c35-9de0-7e6c635ba542"],
+    ["data/id", "ccb4adf9-305e-5aa8-9540-5c8777602f50"],
+    ["data/id", "c1fd6066-43ba-504d-8778-e0ed11d1220c"],
+    ["data/id", "c7230ad7-008b-5214-a79d-0b69c0353d17"],
+    ["data/id", "9b5f465c-7c41-5b8c-b6cd-e4b79bbf8f98"],
+    ["data/id", "8535be6f-7125-5786-8db6-d736d83b60ce"],
+    ["data/id", "7ff7ed6b-40ac-5ab1-bf02-d7f9c5b45205"],
+    ["data/id", "885592e0-7aca-5027-a53d-ff8236a72735"],
+    ["data/id", "395f0bf0-26d9-52ee-8f24-6f5dbf4d6d7e"]
+  ],
+  "datasources": [
+    ["datasource/id", "9ea298bd-d3bb-589a-a159-4e22c21d5199"]
+  ],
+  "description": "Question: are the 6,477 known exoplanets what the Galaxy holds, or what our methods can see? Data: the NASA Exoplanet Archive's composite table (pscomppars, one row per confirmed planet, live). Polars works out, for every planet, the chance its orbit transits (R★/a, from Kepler's third law) and the wobble it causes its star (the RV semi-amplitude K). Findings: transits favour short orbits (57% of the 4,800 transiting planets orbit in under 10 days, median 8 d; the median RV planet takes 308 d), because a 1-day orbit transits 24% of the time and a 1-year orbit 0.5%; radial velocity favours heavy planets (median K 29 m/s against 2.1 m/s for transiting planets, 19% of which are below 1 m/s). Kepler's 2,786 planets arrived mostly in two statistical validations (2014, 2016); TESS now leads. Among small planets with precise radii the radius valley shows: a 40% dip at 1.74–1.91 R⊕ between super-Earths and sub-Neptunes, only 15% with all radii. Caveats: 3,035 archive masses are computed from radius, not measured; RV masses are minimums; composite rows mix papers; microlensing planets have no period. Next: correct the period distribution for transit probability (occurrence rates), the planets inside the valley, and per-instrument RV discoveries (disc_instrument).",
+  "fits": [],
+  "graphs": [
+    ["graph/id", "f666a58c-5672-59a0-b856-afe70cce68a7"],
+    ["graph/id", "6da02f55-5bb6-5ff8-9e77-8f08d8f5e1cd"],
+    ["graph/id", "4cc37276-8496-5d96-880b-e2e4bf4223fd"],
+    ["graph/id", "da8c2bed-39cc-50e8-ad77-a1e61815db1d"],
+    ["graph/id", "fb8dd410-5cd1-5b10-b8c8-ad48a9e77d80"],
+    ["graph/id", "5e134e4b-7649-5eda-ba33-6737eb50425b"]
+  ],
+  "grids": [],
+  "models": [],
+  "name": "Exoplanet detection bias: what each method can see",
+  "parameters": [
+    ["data/id", "c06ee0a0-9955-50ad-a4dc-38e429a2508a"]
+  ],
+  "queries": [
+    ["query/id", "144f62c4-25fd-509f-abe3-cadb038867e6"]
+  ],
+  "studies": [],
+  "tables": [],
+  "texts": [],
+  "timers": [],
+  "transformations": [
+    ["transformation/id", "c9c436fb-0e85-59b8-aec8-5059cfaa8f75"],
+    ["transformation/id", "0a11e0ab-b25f-576d-81f3-35295bb0a436"],
+    ["transformation/id", "380bd24e-27f8-59b0-91ac-261f245dd535"],
+    ["transformation/id", "c201d8a4-76ec-507c-82dd-c29642d62ae9"],
+    ["transformation/id", "2d860f89-cea8-5d82-8e4b-c81a67c0fc54"],
+    ["transformation/id", "6070453e-6221-55e8-bf98-d0a9689e720c"],
+    ["transformation/id", "f4e50ff4-d2a9-5929-8ee3-0950eccc9dcc"],
+    ["transformation/id", "4f27604a-5bfb-5fe4-b54d-0f3c9490b1ef"],
+    ["transformation/id", "effff3f4-3516-5a45-94ef-140d466efc2f"]
+  ]
+}

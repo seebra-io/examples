@@ -1,0 +1,18 @@
+{
+  "graph/caption": "side",
+  "graph/content": {
+    "$file": "graphs/dear-against-rents-dear-against-incomes.js"
+  },
+  "graph/description": "**Prices against rents (x) and against median household income (y), 2024** (income year; Eurostat EU-SILC [ilc_di03](https://ec.europa.eu/eurostat/databrowser/view/ilc_di03/default/table), national currency; all 2015 = 100). The two measures disagree. **Portugal (173 / 136), Hungary (166 / 132), the Netherlands (161 / 131) and Czechia (159 / 125)** are dear both ways: prices outran rents and incomes.\n\n**Bulgaria (160 / 77), Croatia (160 / 77) and Latvia (165 / 91)** have the opposite story: incomes grew faster than house prices (Bulgaria's median income index 281), and rents grew far slower than either (rent-to-income 48–55), so prices look stretched only against rents. Romania's income index (374) puts it lowest (42).\n\n**Caveat:** EU-SILC is a survey: a survey year reports the previous year's income (Ireland's the 12 months before the interview), with series breaks (`b`, Luxembourg and Slovakia in 2025) and provisional values (`p`, Lithuania); Croatian kuna and Lithuanian litas years are converted at the euro conversion rates. Median income is not the income of buyers.\n\n**Next:** drill: hover a country, then pick it in the dropdown; expand with household debt (nasa_10_f_bs) to see how the gap between prices and incomes was financed.",
+  "graph/dynamic?": false,
+  "graph/id": "7cc1fa61-3bdf-5955-ba5f-5885710ff97c",
+  "graph/inputs": [],
+  "graph/language": "javascript",
+  "graph/name": "Dear against rents, dear against incomes",
+  "graph/node": {
+    "node/created": 4,
+    "node/x": 3300,
+    "node/y": 80
+  },
+  "graph/parent": ["data/id", "42260902-e75d-5042-9e50-2ae15f04f36f"]
+}

@@ -1,0 +1,19 @@
+{
+  "transformation/content": {
+    "$file": "transforms/offsets-against-the-n-alkanes.sql"
+  },
+  "transformation/data-child": ["data/id", "d651ebcf-2e67-5333-a654-f066a5d10b63"],
+  "transformation/dynamic?": true,
+  "transformation/environment": "runtime",
+  "transformation/id": "8918d0c2-5e16-5036-8d41-83f95a56690a",
+  "transformation/inputs": [],
+  "transformation/language": "sql",
+  "transformation/name": "Offsets against the n-alkanes",
+  "transformation/name?": true,
+  "transformation/node": {
+    "node/x": 1460,
+    "node/y": 800
+  },
+  "transformation/parent": ["data/id", "8227b272-4463-50d5-b1ee-8e196849ca31"],
+  "transformation/units": "{}"
+}

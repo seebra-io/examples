@@ -1,0 +1,13 @@
+{
+  "data/description": "APNIC Labs' world series (https://data1.labs.apnic.net/v6stats/v6region/XA.json), 30-day smoothed, the first day of each month from November 2013 plus the latest day (9 Dec 2026). (C) APNIC Pty Ltd, re-use with attribution permitted.",
+  "data/file": {
+    "$file": "data/apnic_world_monthly.json"
+  },
+  "data/id": "7a087002-0631-533f-b156-a8be0118bf81",
+  "data/name": "IPv6-capable users worldwide, monthly (APNIC Labs, 2013 to Dec 2026)",
+  "data/node": {
+    "node/x": 80,
+    "node/y": 1280
+  },
+  "data/type": "application/json"
+}

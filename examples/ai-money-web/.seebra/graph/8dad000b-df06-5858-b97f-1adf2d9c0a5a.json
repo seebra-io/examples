@@ -1,0 +1,18 @@
+{
+  "graph/caption": "side",
+  "graph/content": {
+    "$file": "graphs/round-trips-money-that-comes-back.js"
+  },
+  "graph/description": "**Pairs where money runs both ways.** Blue: what the first company pays the second; orange: what comes back. The pattern: a supplier invests in, lends to or gives warrants to a customer, and the customer signs a larger contract with that supplier.\n\n- **Broadcom ⇄ Anthropic:** Broadcom lends up to $42B in convertible notes (9% PIK) so Anthropic can pay $161B of TPU lease rent to Broadcom.\n- **Google ⇄ Anthropic**, **Amazon ⇄ Anthropic**, **Amazon ⇄ OpenAI**, **Microsoft ⇄ OpenAI**: equity or notes one way, cloud contracts many times larger the other.\n- **AMD ⇄ OpenAI / Meta / Anthropic:** warrants for up to 160M AMD shares each, vesting as the customers take delivery.\n\n**Caveat:** round trips aren't fraud; they are how suppliers secure demand. The risk is that one weak link (a lab's revenue) is behind many balance sheets at once. **Hover** for the deals in each direction.",
+  "graph/dynamic?": false,
+  "graph/id": "8dad000b-df06-5858-b97f-1adf2d9c0a5a",
+  "graph/inputs": [],
+  "graph/language": "javascript",
+  "graph/name": "Round trips: money that comes back",
+  "graph/node": {
+    "node/created": 3,
+    "node/x": 1460,
+    "node/y": 80
+  },
+  "graph/parent": ["data/id", "5709cbfb-765a-52e1-9770-a0bfc28ae93e"]
+}

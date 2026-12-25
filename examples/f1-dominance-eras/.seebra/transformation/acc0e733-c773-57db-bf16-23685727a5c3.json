@@ -1,0 +1,19 @@
+{
+  "transformation/content": {
+    "$file": "transforms/pole-to-win-and-concentration-by-decade.sql"
+  },
+  "transformation/data-child": ["data/id", "d024ee7f-a249-58c4-803d-4c1bb1d64181"],
+  "transformation/dynamic?": true,
+  "transformation/environment": "runtime",
+  "transformation/id": "acc0e733-c773-57db-bf16-23685727a5c3",
+  "transformation/inputs": [],
+  "transformation/language": "sql",
+  "transformation/name": "Pole-to-win and concentration by decade",
+  "transformation/name?": true,
+  "transformation/node": {
+    "node/x": 2380,
+    "node/y": 80
+  },
+  "transformation/parent": ["data/id", "03236a30-8901-5798-8f65-abb231213186"],
+  "transformation/units": "{\"pole_to_win_pct\":\"%\",\"mean_top_driver_share_pct\":\"%\"}"
+}

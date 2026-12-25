@@ -1,0 +1,19 @@
+{
+  "transformation/content": {
+    "$file": "transforms/eruptions-per-century-per-vei-since-since.polars.py"
+  },
+  "transformation/data-child": ["data/id", "869aa68e-f08d-52ae-989c-a45a8f31facd"],
+  "transformation/dynamic?": true,
+  "transformation/environment": "runtime",
+  "transformation/id": "4c2e8fd5-45f5-56fb-9c0e-6932bfe0d22d",
+  "transformation/inputs": [],
+  "transformation/language": "polars",
+  "transformation/name": "Eruptions per century per VEI since {{since}}",
+  "transformation/name?": true,
+  "transformation/node": {
+    "node/x": 1460,
+    "node/y": 80
+  },
+  "transformation/parent": ["data/id", "cadd3aa2-5beb-58cb-baf0-b66101dc7b8e"],
+  "transformation/units": "{}"
+}

@@ -1,0 +1,18 @@
+{
+  "graph/caption": "side",
+  "graph/content": {
+    "$file": "graphs/from-17-million-lines-to-76-000-three-editions.js"
+  },
+  "graph/description": "**Three editions of the same five theorems**, on four measures (log scales, each row its own unit).\n\n- **Original** (Levent Alpöge with Claude, 20 Nov 2026): 175,187 files, 15.5 million code lines.\n- **Short, readable** (Luke Sernau and colleagues at Anthropic, with Claude, 25 Nov): 803 files, 299,902 lines: 177,492 in `Lib` (theories known in the literature but missing from Mathlib) and 122,410 in `New` (the argument).\n- **Short, compact**: 76,149 lines.\n\nA 99.5% cut in lines, a 93% cut in the exported proof. **Aha:** the compact edition has a quarter of the readable one's lines but the *larger* export (5.2 GB against 4.5 GB): fewer lines lean on more automation, whose proof terms the kernel still has to check. Lines measure what people read; the export is what the kernel checks.\n\n**Hover** a bar for the edition's Lean and Mathlib versions. **Next:** the structure slide opens the readable edition file by file; drill down at [the GUIDE](https://github.com/lsernau/grh-lean/blob/72fead102f663d5c7a407964a13dc0cf9d977207/grh/GUIDE.md).",
+  "graph/dynamic?": false,
+  "graph/id": "8cdfcae4-6121-5f58-ad5b-daea9a35bd17",
+  "graph/inputs": [],
+  "graph/language": "javascript",
+  "graph/name": "From 17 million lines to 76,000: three editions of one proof",
+  "graph/node": {
+    "node/created": 1,
+    "node/x": 1000,
+    "node/y": 800
+  },
+  "graph/parent": ["data/id", "2a6d1706-9ea5-5baa-8879-b189ca3aebc4"]
+}

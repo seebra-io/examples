@@ -1,0 +1,10 @@
+{
+  "data/id": "37edd435-7323-5a60-8bb4-97f593d06a30",
+  "data/name": "Guowang (China SatNet, CelesTrak's hulianwang): current element sets data",
+  "data/node": {
+    "node/x": 820,
+    "node/y": 1040
+  },
+  "data/parent": ["query/id", "1c1b2e3c-8da2-5bb5-af31-562b5cdb7144"],
+  "data/type": "json"
+}

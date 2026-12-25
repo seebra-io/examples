@@ -1,4 +1,5 @@
 {
+  "buttons": [],
   "dashboard/id": "9b479b48-63bc-5645-88f7-bd0d9663ad82",
   "datas": [
     ["data/id", "caa982b2-e189-53bd-b996-1aab4dae2ba2"],
@@ -12,11 +13,13 @@
     ["datasource/id", "48ddc727-9d21-5c6e-a3e3-6744c037459f"]
   ],
   "description": "Your deployments (/apis/apps/v1/deployments): desired replicas against updated, ready and available ones, and the state each rollout is in (complete, rolling out, old pods terminating, stuck past its progress deadline); which image versions they run; and which running pods (/api/v1/pods) still run something other than their deployment's template. Statistics: a version distribution per image. Many deployments use the same image repository (an Envoy sidecar, a base image); its versions are a categorical distribution, summed up by the share on the most common version (the mode) and by Simpson's diversity, 1 − Σp², the chance that two random uses of that image run different versions. 0 means everyone is on one version; drift grows towards 1. Hover a deployment for its counts, generation and conditions, and the kubectl command to follow it. Caveats: tags are names, not contents (latest and other mutable tags can point anywhere: compare imageIDs for that); a pod's owner is matched to its deployment by its ReplicaSet's name; up to 500 deployments and 500 pods. Needs signing in and a connected cluster: the datasource is https://kubernetes.default.svc, the in-cluster address of the Kubernetes API, reached through your organization's own Seebra gateway running in that cluster (Settings → Organization), with a read-only service-account token kept in the gateway's Secret under the name k8s-token (sent as a bearer token). Signed out, or through Seebra's hosted gateway, no cluster can be reached, so this example shows errors there. The datasource shows \"key ?\" because the token lives on the gateway, not among your Seebra secrets. Setup, RBAC and the kubectl proxy route: docs, Use cases → Kubernetes.",
+  "fits": [],
   "graphs": [
     ["graph/id", "21339610-0856-54d0-9151-8a1e0a6ef3a1"],
     ["graph/id", "9a9d8610-df5e-57e5-a02c-f064b0e41ec6"]
   ],
   "grids": [],
+  "models": [],
   "name": "Kubernetes rollouts and image drift",
   "parameters": [],
   "queries": [

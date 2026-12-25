@@ -2,43 +2,47 @@
  "visuals": [
   {
    "n": 1,
-   "file": "1.814c30b93f672f4cd1ce5fda0fb399aa.svg",
+   "file": "1.5bed4c41bf0018d0949a1c7ca0524928.svg",
    "kind": "svg",
    "static": true,
-   "at": "2026-11-18T14:40:42.098Z",
+   "at": "2026-12-25T12:02:36.819Z",
    "title": "Start here",
    "width": 1000,
-   "height": 500
+   "height": 500,
+   "bundle": "1.32d2358d35a3bb531db825a8d0419e7d.json"
   },
   {
    "n": 3,
-   "file": "3.9f2bc63ec40f4aaf03dbee7867d1a0df.svg",
+   "file": "3.e9b013c8d0f35dc0e7ddf23097281ce1.svg",
    "kind": "svg",
    "static": true,
-   "at": "2026-11-18T14:40:42.098Z",
+   "at": "2026-12-25T12:02:36.819Z",
    "title": "Who is there, and since when (hover a bar)",
    "width": 1000,
-   "height": 500
+   "height": 500,
+   "bundle": "3.36571eebbf00688813827f7bb6b303c0.json"
   },
   {
    "n": 4,
-   "file": "4.ba2548d23f196606fab1c47427f1bb5c.svg",
+   "file": "4.184168b440e2dc203a9a7e498585b570.svg",
    "kind": "svg",
    "static": true,
-   "at": "2026-11-18T14:40:42.098Z",
+   "at": "2026-12-25T12:02:36.819Z",
    "title": "On the ground (hover a site)",
    "width": 1000,
-   "height": 500
+   "height": 500,
+   "bundle": "4.987f1d421a1bd77b58d2e1787a522ccd.json"
   },
   {
    "n": 5,
-   "file": "5.1de42e314a81c7081d0dc5d5c69cd2ad.svg",
+   "file": "5.5804ed1766594de523fa19e6883dcc1e.svg",
    "kind": "svg",
    "static": true,
-   "at": "2026-11-18T14:40:42.098Z",
+   "at": "2026-12-25T12:02:36.819Z",
    "title": "How high the orbiters fly",
    "width": 1000,
-   "height": 500
+   "height": 500,
+   "bundle": "5.55cd67fcd8a1af630354b7807c1fa56f.json"
   }
  ]
 }

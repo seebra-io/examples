@@ -1,0 +1,3 @@
+data.filter(col("period_d").is_not_null() & col("mass_me").is_not_null() & (col("mass_kind") != "estimated from radius") & (col("mass_kind") != "no mass"))
+    .select("pl_name", "hostname", "method", "mass_kind", "disc_year", "disc_facility", "period_d", "mass_me", "radius_re", "k_ms", "p_transit", "dist_pc", "link")
+    .with_columns(k_ms = col("k_ms").round(2), p_transit = col("p_transit").round(4), period_d = col("period_d").round(3), mass_me = col("mass_me").round(2))

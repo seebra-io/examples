@@ -1,0 +1,12 @@
+{
+  "data/id": "a445427d-6712-57f9-870e-852e7c3a647c",
+  "data/name": "The breathing, station by station: amplitude, trend and timing",
+  "data/node": {
+    "node/created": 5,
+    "node/x": 2990,
+    "node/y": 80
+  },
+  "data/parent": ["transformation/id", "0fdefd79-5974-58e1-a6c9-17e8c3cb0fbe"],
+  "data/presentation?": true,
+  "data/type": "json"
+}

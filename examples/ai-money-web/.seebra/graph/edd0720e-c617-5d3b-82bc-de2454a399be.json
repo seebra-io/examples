@@ -1,0 +1,18 @@
+{
+  "graph/caption": "side",
+  "graph/content": {
+    "$file": "graphs/the-labs-commitments-many-years-of-revenue-ahead.js"
+  },
+  "graph/description": "**OpenAI and Anthropic on one log scale:** revenue (green), forecasts (light green), commitments (red), projected burn (pink) and valuations (blue).\n\n**Read it:** OpenAI earns ~$50B a year and targets ~$600B of compute commitments to 2030 while projecting $278B of negative free cash flow over 2026–30; Anthropic (run-rate ~$65B, listed on 18 Nov at ~$1.5T) has $901B of commitments, $186B of them terminable or conditional. Their suppliers' backlogs on the previous slides are these commitments seen from the other side.\n\n**Caveat:** run-rates are annualised months, defined differently by each lab; OpenAI's figures are from press reports of investor documents, Anthropic's from its S-1. **Hover** for dates and sources.",
+  "graph/dynamic?": false,
+  "graph/id": "edd0720e-c617-5d3b-82bc-de2454a399be",
+  "graph/inputs": [],
+  "graph/language": "javascript",
+  "graph/name": "The labs: commitments many years of revenue ahead",
+  "graph/node": {
+    "node/created": 7,
+    "node/x": 1000,
+    "node/y": 1280
+  },
+  "graph/parent": ["data/id", "19f130ab-d221-5dec-92a7-5c1c92c586d7"]
+}

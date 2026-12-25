@@ -1,0 +1,20 @@
+{
+  "graph/caption": "side",
+  "graph/content": {
+    "$file": "graphs/heaps-law-the-vocabulary-keeps-growing.js"
+  },
+  "graph/description": "Vocabulary $V$ (distinct words so far) against text length $N$ (words read), log-log; dashed, the fit $V = K N^{\\beta}$ for $N \\ge 1{,}000$.\n\nCompare at the same length, the grey rule at 19,230 words (the German *Verwandlung*, the shortest): Austen has used **2,928** distinct words, Hugo 3,917, the Kalevala **7,876**. The same story by Kafka uses **3,790** words in German and 2,367 in English over its first 19,230 words, 60% more: German compounds and inflections (*Zimmer, Zimmers, Zimmerherren, Zimmerdecke*: 67, 12, 16 and 2 times) make more distinct forms of one idea.\n\n**Hover** for $V$, $N$ and the type-token ratio $V/N$.\n\n*Be aware:* the type-token ratio falls with length, so it only compares books at equal $N$; that is why the rule is there.",
+  "graph/dynamic?": false,
+  "graph/id": "c36d27ec-9ed3-5721-8912-995a3604b86d",
+  "graph/inputs": [
+    ["data/id", "23ea4b25-fc74-5ed8-99a8-1267c909f6b3"]
+  ],
+  "graph/language": "javascript",
+  "graph/name": "Heaps' law: the vocabulary keeps growing",
+  "graph/node": {
+    "node/created": 3,
+    "node/x": 2840,
+    "node/y": 560
+  },
+  "graph/parent": ["data/id", "d965ebf2-32b0-5eba-8060-6f5438263f68"]
+}

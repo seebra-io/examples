@@ -1,0 +1,19 @@
+{
+  "transformation/content": {
+    "$file": "transforms/height-from-mean-motion-kepler-s-third-law.polars.py"
+  },
+  "transformation/data-child": ["data/id", "2b8b0123-7dbb-50b2-89a7-23d57dc244b2"],
+  "transformation/dynamic?": true,
+  "transformation/environment": "runtime",
+  "transformation/id": "f7fc3e21-208c-59a2-8426-cb43aa09e389",
+  "transformation/inputs": [],
+  "transformation/language": "polars",
+  "transformation/name": "Height from mean motion (Kepler's third law), launch, decay rate, status",
+  "transformation/name?": true,
+  "transformation/node": {
+    "node/x": 1460,
+    "node/y": 80
+  },
+  "transformation/parent": ["data/id", "82b42cbc-81ff-56b0-9e4f-357cd465c7bf"],
+  "transformation/units": "{}"
+}

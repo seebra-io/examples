@@ -1,0 +1,20 @@
+{
+  "graph/caption": "side",
+  "graph/content": {
+    "$file": "graphs/why-transits-find-short-periods.js"
+  },
+  "graph/description": "**Transits find short periods because short orbits transit more often.** A planet transits only if its orbit is nearly edge-on: the chance is $R_\\star/a$, about 24% at a 1-day period, 5% at 10 days, 1% at 100 days and 0.5% at one year around a Sun-like star (dashed, from Kepler's third law in Polars). A survey also needs two or three transits inside its observing window, which Kepler's four years and TESS's 27-day sectors cut further. The result: 57% of the 4,800 transiting planets orbit in under 10 days (median 8.0 d), against 16% of radial-velocity planets (median 308 d); only 4% of transiting planets orbit longer than 100 days, against 62% of RV ones.\n\n**Caveat:** shares within each method, so the small methods look as big as the large ones; hover for counts. **Next:** divide each transit bin by its transit probability (`p_transit`) for a first guess at the true period distribution, the way occurrence-rate studies do (they also need the survey's completeness).",
+  "graph/dynamic?": false,
+  "graph/id": "6da02f55-5bb6-5ff8-9e77-8f08d8f5e1cd",
+  "graph/inputs": [
+    ["data/id", "c1fd6066-43ba-504d-8778-e0ed11d1220c"]
+  ],
+  "graph/language": "javascript",
+  "graph/name": "Why transits find short periods",
+  "graph/node": {
+    "node/created": 2,
+    "node/x": 1920,
+    "node/y": 320
+  },
+  "graph/parent": ["data/id", "c7230ad7-008b-5214-a79d-0b69c0353d17"]
+}

@@ -1,0 +1,10 @@
+{
+  "data/id": "1a31024f-e8ba-5f11-bad4-e2b268645887",
+  "data/name": "Population, every country, latest year data",
+  "data/node": {
+    "node/x": 820,
+    "node/y": 800
+  },
+  "data/parent": ["query/id", "e8b1e2fc-2113-5bdb-bbe8-2772aaff6635"],
+  "data/type": "json"
+}

@@ -1,4 +1,5 @@
 {
+  "buttons": [],
   "dashboard/id": "3dd8b668-ad92-55b8-9e4e-91ad9c7a3317",
   "datas": [
     ["data/id", "2ffed433-54bb-56e6-ae93-17a1fa8406ab"],
@@ -10,12 +11,14 @@
     ["datasource/id", "941a7653-9d09-5bc1-ab33-9c43d3f31894"]
   ],
   "description": "Open-access (CC0) paintings from the Cleveland Museum of Art: an image grid, a table of who made them and when, and their creation dates on one time line. Statistics: a distribution and its quantiles, of dates that are ranges (\"c. 1650\" is 1645-1655): the median and the middle half are taken over each range's midpoint. Caveat: 24 paintings, one page (skip 120) of about 3,900 in the API's order, not a random sample of the collection; change skip or limit to see how stable the median is.",
+  "fits": [],
   "graphs": [
     ["graph/id", "662fa299-0e05-5e97-8d97-a6d2c4683302"]
   ],
   "grids": [
     ["grid/id", "af72d6b1-cb51-5974-8577-2bf0a7c2b8fa"]
   ],
+  "models": [],
   "name": "Paintings at the Cleveland Museum of Art",
   "parameters": [],
   "queries": [

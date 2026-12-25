@@ -1,0 +1,10 @@
+{
+  "data/id": "df5959bc-6b45-5d88-8db0-b63f5a613997",
+  "data/name": "Population per country (ISO2) data",
+  "data/node": {
+    "node/x": 1150,
+    "node/y": 80
+  },
+  "data/parent": ["transformation/id", "f925f157-5b5a-55cb-8e7f-a7ab0467783c"],
+  "data/type": "json"
+}

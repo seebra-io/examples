@@ -1,0 +1,21 @@
+{
+  "transformation/content": {
+    "$file": "transforms/each-reply-to-1-e4-and-1-d4-white-s-score-and.sql"
+  },
+  "transformation/data-child": ["data/id", "3f166dc8-4ef6-5963-bc8c-2616d5a8a1cc"],
+  "transformation/dynamic?": true,
+  "transformation/environment": "runtime",
+  "transformation/id": "81c1eafb-237e-5d6e-8c93-df285c488d83",
+  "transformation/inputs": [
+    ["data/id", "df6f2f08-1058-5938-a3e1-28f83389e76e"]
+  ],
+  "transformation/language": "sql",
+  "transformation/name": "Each reply to 1.e4 and 1.d4: White's score and draws, club blitz against masters",
+  "transformation/name?": true,
+  "transformation/node": {
+    "node/x": 1000,
+    "node/y": 560
+  },
+  "transformation/parent": ["data/id", "4ccc1b23-44ab-5333-bc28-da96bd0afab2"],
+  "transformation/units": "{\"white_score\":\"%\",\"draw_pct\":\"%\"}"
+}

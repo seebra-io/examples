@@ -1,0 +1,10 @@
+{
+  "data/id": "b73424bd-fd02-5c35-9de0-7e6c635ba542",
+  "data/name": "Planets with method group, mass provenance, transit chance R★/a and RV wobble K data",
+  "data/node": {
+    "node/x": 1150,
+    "node/y": 80
+  },
+  "data/parent": ["transformation/id", "c9c436fb-0e85-59b8-aec8-5059cfaa8f75"],
+  "data/type": "json"
+}

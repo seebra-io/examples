@@ -1,4 +1,5 @@
 {
+  "buttons": [],
   "dashboard/id": "06dbf37f-bed8-5aab-852f-4020010e6b3e",
   "datas": [
     ["data/id", "5c05961d-8c92-51ca-8f5a-a4329551bbd5"],
@@ -26,6 +27,7 @@
     ["datasource/id", "02505011-85b4-5524-a28a-115681afbd17"]
   ],
   "description": "A chromosome's protein-coding genes (Human Protein Atlas) in the 3D domains Hi-C finds (ENCODE, GM12878), by what they do, where their RNA is, and the protein complexes they build. Zoom the track, climb the function hierarchy, test whether genes that share a domain share a function, and open a complex in 3D.",
+  "fits": [],
   "graphs": [
     ["graph/id", "661263d6-e436-514e-a584-ebfe4e817b44"],
     ["graph/id", "0782b782-b3fb-51c8-9643-9529f9457864"],
@@ -35,6 +37,7 @@
     ["graph/id", "2dce781b-c5e6-5fae-b912-d72a82746816"]
   ],
   "grids": [],
+  "models": [],
   "name": "Genes in their domains: a chromosome's TADs, functions and organs",
   "ontology": {
     "$file": ".seebra/dashboard/06dbf37f-bed8-5aab-852f-4020010e6b3e.ontology.json",

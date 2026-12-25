@@ -1,19 +1,17 @@
 {
   "graph/caption": "side",
   "graph/content": {
-    "$file": "graphs/measured-cop-against-the-carnot-limit.js"
+    "$file": "graphs/the-carnot-limit-and-flow-temperature.js"
   },
   "graph/description": "",
   "graph/dynamic?": false,
   "graph/id": "da6f6d82-c051-5e96-acb7-ec39700b795a",
-  "graph/inputs": [
-    ["data/id", "e103d2fa-1a2e-5f74-bf8c-b78f9f428793"]
-  ],
+  "graph/inputs": [],
   "graph/language": "javascript",
-  "graph/name": "Measured COP against the Carnot limit",
+  "graph/name": "The Carnot limit and flow temperature",
   "graph/node": {
     "node/x": 1920,
-    "node/y": 1280
+    "node/y": 80
   },
-  "graph/parent": ["data/id", "b9a5e1a2-3f25-53ed-8582-0228fb139519"]
+  "graph/parent": ["data/id", "e103d2fa-1a2e-5f74-bf8c-b78f9f428793"]
 }

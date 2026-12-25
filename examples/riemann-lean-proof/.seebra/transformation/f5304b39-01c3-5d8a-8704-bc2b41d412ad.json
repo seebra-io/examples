@@ -1,0 +1,19 @@
+{
+  "transformation/content": {
+    "$file": "transforms/the-short-proof-file-by-file-topic-step-title.js"
+  },
+  "transformation/data-child": ["data/id", "b35be451-2fac-597a-baaf-6bbc800a6a30"],
+  "transformation/dynamic?": true,
+  "transformation/environment": "js-web-worker",
+  "transformation/id": "f5304b39-01c3-5d8a-8704-bc2b41d412ad",
+  "transformation/inputs": [],
+  "transformation/language": "javascript",
+  "transformation/name": "The short proof file by file: topic, step, title, code lines",
+  "transformation/name?": true,
+  "transformation/node": {
+    "node/x": 1000,
+    "node/y": 80
+  },
+  "transformation/parent": ["data/id", "3895843a-cf7d-527d-b642-142b48fb3b6c"],
+  "transformation/units": "{}"
+}

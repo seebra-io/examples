@@ -1,0 +1,19 @@
+{
+  "query/data-child": ["data/id", "bd39e61f-a985-5861-9c69-4c69f9c22475"],
+  "query/datasource": ["datasource/id", "42d978d9-3998-5c0c-9185-7afb959bf7ef"],
+  "query/dynamic?": true,
+  "query/format": "json",
+  "query/headers": "{}",
+  "query/id": "102de15f-7532-5f5f-b4c3-5fb1d9a6493b",
+  "query/key": "",
+  "query/method": "GET",
+  "query/name": "Remaining performance obligations (backlog) at {{quarter}}",
+  "query/node": {
+    "node/x": 540,
+    "node/y": 800
+  },
+  "query/params": "{}",
+  "query/path": "/frames/us-gaap/RevenueRemainingPerformanceObligation/USD/{{quarter}}.json",
+  "query/request-body": "",
+  "query/units": "{}"
+}

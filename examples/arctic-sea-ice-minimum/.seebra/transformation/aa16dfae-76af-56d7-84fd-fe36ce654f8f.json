@@ -1,0 +1,19 @@
+{
+  "transformation/content": {
+    "$file": "transforms/day-of-year-and-the-5-day-trailing-mean.polars.py"
+  },
+  "transformation/data-child": ["data/id", "fc02b05c-34ec-5021-ac42-13db5fff6bc0"],
+  "transformation/dynamic?": true,
+  "transformation/environment": "runtime",
+  "transformation/id": "aa16dfae-76af-56d7-84fd-fe36ce654f8f",
+  "transformation/inputs": [],
+  "transformation/language": "polars",
+  "transformation/name": "Day of year and the 5-day trailing mean",
+  "transformation/name?": true,
+  "transformation/node": {
+    "node/x": 1460,
+    "node/y": 80
+  },
+  "transformation/parent": ["data/id", "3c900a95-5b8e-5eca-8c1e-e027aba4bd4f"],
+  "transformation/units": "{}"
+}

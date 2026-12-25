@@ -1,4 +1,5 @@
 {
+  "buttons": [],
   "dashboard/id": "9aca8d98-5d3d-521e-977d-186cca4e467c",
   "datas": [
     ["data/id", "eb99bdcf-f713-50ad-ac2a-fd9ac432264e"],
@@ -15,6 +16,7 @@
     ["datasource/id", "da0d6c24-7504-53aa-bf5c-f1bcf41e02d9"]
   ],
   "description": "Perseverance and Curiosity's newest raw images from NASA: the latest 24 of each as image grids, and of the newest 100 which cameras took them and on which sol (a Mars day). Statistics: a rate needs an exposure. The same 100 images can cover one sol or many, so images per sol divides by the sols the window spans, including sols with none, with a Poisson 95% interval; per sol with images it would be a different number. Caveats: the window is cut by count, so its first sol is partly missing and its newest sols are still being downlinked; images come in bursts (mosaics, drives), so the Poisson interval is too narrow.",
+  "fits": [],
   "graphs": [
     ["graph/id", "e64640e6-91bb-5630-a39a-cb547776bd0d"],
     ["graph/id", "0bd7b304-7bab-55da-a9d0-ea425fa5c5d5"]
@@ -23,6 +25,7 @@
     ["grid/id", "926bb432-d1af-5970-a882-48eab834cefe"],
     ["grid/id", "a1d0076a-ed3d-5677-9a49-746a93bb7b05"]
   ],
+  "models": [],
   "name": "Mars rovers: the latest raw images",
   "parameters": [],
   "queries": [

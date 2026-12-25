@@ -1,0 +1,10 @@
+{
+  "data/id": "87f31165-a961-5acd-94cd-9090445065fd",
+  "data/name": "Fitted lines for drawing data",
+  "data/node": {
+    "node/x": 3450,
+    "node/y": 80
+  },
+  "data/parent": ["transformation/id", "5df231e6-3302-5bc8-a2d1-2d1eb089a53a"],
+  "data/type": "json"
+}

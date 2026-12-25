@@ -1,0 +1,21 @@
+{
+  "transformation/content": {
+    "$file": "transforms/solar-wind-at-l1-hourly-with-coupling-functions.polars.py"
+  },
+  "transformation/data-child": ["data/id", "7f46490b-2700-56ad-83df-a687e7040c2b"],
+  "transformation/dynamic?": true,
+  "transformation/environment": "runtime",
+  "transformation/id": "290da0b0-5841-5057-901c-e3dd9c6d4b1b",
+  "transformation/inputs": [
+    ["data/id", "613ed0e2-eab6-5f6c-b990-a1812ae20089"]
+  ],
+  "transformation/language": "polars",
+  "transformation/name": "Solar wind at L1, hourly, with coupling functions",
+  "transformation/name?": true,
+  "transformation/node": {
+    "node/x": 1000,
+    "node/y": 320
+  },
+  "transformation/parent": ["data/id", "2dfbd365-f918-5755-85d7-c28ce218bdad"],
+  "transformation/units": "{\"v\":\"km/s\",\"density\":\"/cm3\",\"bz\":\"nT\",\"by\":\"nT\",\"bt\":\"nT\",\"bs\":\"nT\",\"vbs\":\"mV/m\"}"
+}

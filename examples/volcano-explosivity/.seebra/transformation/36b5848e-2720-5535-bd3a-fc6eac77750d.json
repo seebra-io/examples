@@ -1,0 +1,19 @@
+{
+  "transformation/content": {
+    "$file": "transforms/rate-per-vei-class-against-the-start-year.polars.py"
+  },
+  "transformation/data-child": ["data/id", "d389a2f0-dd97-5601-8712-3fc2c0ca37b7"],
+  "transformation/dynamic?": true,
+  "transformation/environment": "runtime",
+  "transformation/id": "36b5848e-2720-5535-bd3a-fc6eac77750d",
+  "transformation/inputs": [],
+  "transformation/language": "polars",
+  "transformation/name": "Rate per VEI class against the start year",
+  "transformation/name?": true,
+  "transformation/node": {
+    "node/x": 1460,
+    "node/y": 560
+  },
+  "transformation/parent": ["data/id", "cadd3aa2-5beb-58cb-baf0-b66101dc7b8e"],
+  "transformation/units": "{}"
+}

@@ -1,0 +1,19 @@
+{
+  "transformation/content": {
+    "$file": "transforms/largest-outbreaks-per-head-since-2022.sql"
+  },
+  "transformation/data-child": ["data/id", "71c454db-bfe3-5811-a467-43d710ab4857"],
+  "transformation/dynamic?": true,
+  "transformation/environment": "runtime",
+  "transformation/id": "4f5be6e0-1e03-572f-ba37-7621241814de",
+  "transformation/inputs": [],
+  "transformation/language": "sql",
+  "transformation/name": "Largest outbreaks per head since 2022",
+  "transformation/name?": true,
+  "transformation/node": {
+    "node/x": 1460,
+    "node/y": 1280
+  },
+  "transformation/parent": ["data/id", "910845ff-386f-5bc5-98b3-247de3da237a"],
+  "transformation/units": "{}"
+}

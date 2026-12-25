@@ -1,0 +1,21 @@
+{
+  "transformation/content": {
+    "$file": "transforms/eruptions-with-vei-year-dating-method-and.polars.py"
+  },
+  "transformation/data-child": ["data/id", "cadd3aa2-5beb-58cb-baf0-b66101dc7b8e"],
+  "transformation/dynamic?": true,
+  "transformation/environment": "runtime",
+  "transformation/id": "5b62afbb-1551-56c1-8526-5da964aa216c",
+  "transformation/inputs": [
+    ["data/id", "6350b75b-ed77-5ab1-908f-c057e946cdae"]
+  ],
+  "transformation/language": "polars",
+  "transformation/name": "Eruptions with VEI, year, dating method and volcano",
+  "transformation/name?": true,
+  "transformation/node": {
+    "node/x": 1000,
+    "node/y": 80
+  },
+  "transformation/parent": ["data/id", "6b6c0560-ac1d-5e38-869c-ba3461973927"],
+  "transformation/units": "{}"
+}

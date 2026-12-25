@@ -1,0 +1,12 @@
+{
+  "data/id": "de885685-1470-54ae-a57b-485d4dd8cb43",
+  "data/name": "The 25 most disturbed days since 1932 (daily Ap)",
+  "data/node": {
+    "node/created": 7,
+    "node/x": 1150,
+    "node/y": 1040
+  },
+  "data/parent": ["transformation/id", "de1bf837-b658-50f9-b862-4809a2c18d8d"],
+  "data/presentation?": true,
+  "data/type": "json"
+}

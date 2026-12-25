@@ -1,0 +1,20 @@
+{
+  "graph/caption": "side",
+  "graph/content": {
+    "$file": "graphs/the-season-points-race.js"
+  },
+  "graph/description": "**Pick a season in the dropdown (1950–2026).** In 2023 Max Verstappen led from round 1 to the end: 113 race points to Pérez's 97 after 5 rounds, 241 to 141 after 10, and 530 to 260 at the end of the races; with sprints he finished on 575 of the 2,458 championship points (23.4%, more than twice Pérez's 285). The points of all 22 drivers have an HHI of 1,138, about 8.8 equal drivers, so a 'dominant' season still spreads the points. Lines: race points so far for the season's eight top scorers; top left: the champion's share of all points and the HHI.\n\n**Hover** a point for the race, the result and the gap to the leader; **click** it for the race on Wikipedia.\n\n**Caveat:** lines count race points only (fastest-lap points included); sprints (2021–) are in the championship total, not the lines; before 1991 only a driver's best results counted, so the championship can be less than the lines. Six pages of results are read per season (seasons have up to 530 results).\n\n**Next:** add the sprint results (/{season}/sprint/); compare teammates with /{season}/constructors/<id>/results/.",
+  "graph/dynamic?": false,
+  "graph/id": "80ad3ee8-9d7c-5680-989b-9d13912aaf46",
+  "graph/inputs": [
+    ["data/id", "0d1beb89-299f-5dbf-8f9c-3978263624e8"]
+  ],
+  "graph/language": "javascript",
+  "graph/name": "The {{season}} points race",
+  "graph/node": {
+    "node/created": 5,
+    "node/x": 1920,
+    "node/y": 560
+  },
+  "graph/parent": ["data/id", "f34a5ce5-3bcb-5897-a05c-0670c064b8ca"]
+}

@@ -1,0 +1,19 @@
+{
+  "transformation/content": {
+    "$file": "transforms/net-interest-against-the-largest-outlays-per.polars.py"
+  },
+  "transformation/data-child": ["data/id", "ad96f0c0-78cd-5370-bec0-da2e327309ed"],
+  "transformation/dynamic?": true,
+  "transformation/environment": "runtime",
+  "transformation/id": "4da1edc9-23f6-5318-b67f-8a1210211acf",
+  "transformation/inputs": [],
+  "transformation/language": "polars",
+  "transformation/name": "Net interest against the largest outlays, per fiscal year",
+  "transformation/name?": true,
+  "transformation/node": {
+    "node/x": 1000,
+    "node/y": 1040
+  },
+  "transformation/parent": ["data/id", "af7c77df-5a43-570b-be0c-ac457e18334a"],
+  "transformation/units": "{}"
+}

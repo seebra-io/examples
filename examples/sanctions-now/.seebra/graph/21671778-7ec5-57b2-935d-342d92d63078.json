@@ -1,0 +1,18 @@
+{
+  "graph/caption": "side",
+  "graph/content": {
+    "$file": "graphs/nationalities-named-by-list.js"
+  },
+  "graph/description": "**The nationalities lists name most**, log scale. Russia leads on OFAC's and the UK's lists by far; Mexico's on OFAC's list are almost all under its drug and cartel-terrorism programmes; the UN's are Afghanistan (the Taliban list), Iraq and North Korea.\n\n**Caveat:** only targets with a stated nationality (many companies and ships have none), each list's first. The EU's file leaves citizenship mostly blank, so it isn't here.",
+  "graph/dynamic?": false,
+  "graph/id": "21671778-7ec5-57b2-935d-342d92d63078",
+  "graph/inputs": [],
+  "graph/language": "javascript",
+  "graph/name": "Nationalities named, by list",
+  "graph/node": {
+    "node/created": 6,
+    "node/x": 540,
+    "node/y": 2240
+  },
+  "graph/parent": ["data/id", "af15f9b0-5b17-5cc8-9fb0-120d02698cf6"]
+}

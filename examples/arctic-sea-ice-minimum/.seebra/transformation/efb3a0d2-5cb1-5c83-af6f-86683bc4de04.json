@@ -1,0 +1,19 @@
+{
+  "transformation/content": {
+    "$file": "transforms/weekly-seasonal-cycle-of-every-year.polars.py"
+  },
+  "transformation/data-child": ["data/id", "bc092d6d-2b63-59f3-9b50-225493015c42"],
+  "transformation/dynamic?": true,
+  "transformation/environment": "runtime",
+  "transformation/id": "efb3a0d2-5cb1-5c83-af6f-86683bc4de04",
+  "transformation/inputs": [],
+  "transformation/language": "polars",
+  "transformation/name": "Weekly seasonal cycle of every year",
+  "transformation/name?": true,
+  "transformation/node": {
+    "node/x": 1920,
+    "node/y": 800
+  },
+  "transformation/parent": ["data/id", "fc02b05c-34ec-5021-ac42-13db5fff6bc0"],
+  "transformation/units": "{}"
+}

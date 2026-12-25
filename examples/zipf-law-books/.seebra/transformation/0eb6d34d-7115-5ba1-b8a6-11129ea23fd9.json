@@ -1,0 +1,22 @@
+{
+  "transformation/content": {
+    "$file": "transforms/the-focus-book-s-40-most-frequent-words.polars.py"
+  },
+  "transformation/data-child": ["data/id", "5a9498ee-e5a5-5883-8fe7-da9e8184868a"],
+  "transformation/dynamic?": true,
+  "transformation/environment": "runtime",
+  "transformation/id": "0eb6d34d-7115-5ba1-b8a6-11129ea23fd9",
+  "transformation/inputs": [
+    ["data/id", "862be55d-087b-5c82-9215-491055f8e6cf"],
+    ["data/id", "0dac0eed-1ed2-545a-9cd6-8f0aa7e61ca0"]
+  ],
+  "transformation/language": "polars",
+  "transformation/name": "The focus book's 40 most frequent words",
+  "transformation/name?": true,
+  "transformation/node": {
+    "node/x": 2380,
+    "node/y": 1280
+  },
+  "transformation/parent": ["data/id", "680465e8-06bc-553b-bd5e-81e411669019"],
+  "transformation/units": "{}"
+}

@@ -1,4 +1,5 @@
 {
+  "buttons": [],
   "dashboard/id": "062b5f8d-45bb-578c-b63b-cf8f641cd0a1",
   "datas": [
     ["data/id", "6ec3293b-e9b2-57a0-90de-6111562a545b"],
@@ -20,6 +21,7 @@
     ["datasource/id", "4b22823d-a42a-54af-819e-0f3ac326b688"]
   ],
   "description": "Question: who in Star Wars is unusually tall or heavy for their kind, and do its bodies scale like real ones? Idea: the square-cube law. Scale a body up by a factor s and its mass grows as s³ while the bones' cross-section grows only as s², which is why giants are built differently; for adult humans Quetelet found mass ∝ height² instead, the basis of the body-mass index (kg/m²). SWAPI (the Star Wars API, the swapi.info mirror) lists 82 characters with height and mass, 37 species, 60 planets, 36 starships and the six films. Polars fits log mass on log height: for the 58 weighed characters other than Jabba the slope is 1.54 ± 0.12, below the BMI's 2 (t = −3.7) and far below the cube's 3 (t = −11.9), so twice as tall is only 2.9 times as heavy, not 8. Humans alone give 1.98 ± 0.80, Quetelet's 2; aliens give 1.52 ± 0.14. Aha: Star Wars aliens break the square-cube law the other way round: tall ones (Kaminoans, Gungans, Wat Tambor) are designed lanky and small ones (Yoda, droids) dense, because they are costumes, puppets and CGI around human-sized actors. Jabba the Hutt is the outlier: 1,358 kg at 175 cm, BMI 443, 19 times a Star Wars body of his height. The same question for machines: starship cost grows as length^1.40 (r = 0.94 on log axes), not length³, so big ships are cheap per cubic metre, and the hyperdrive class hardly follows price. Awareness: the data is fan-made from the films (fans' transcription of Lucasfilm's films; swapi.info's code is MIT-licensed, but the data has no licence of its own and Star Wars is © Lucasfilm, so credit both and keep it non-commercial), masses and heights are estimates entered by fans, SWAPI leaves species empty for 32 people (nearly all human; Sly Moore, an Umbaran, is counted as human here), only 59 of 82 have both height and mass, and the data stops at Revenge of the Sith (2005): no sequels or series. Next: drill into a species (its people, average height and lifespan), expand to the planets' climate and gravity (hover the homeworlds), or to Wookieepedia for each character (click any mark).",
+  "fits": [],
   "graphs": [
     ["graph/id", "3b635060-56bc-5752-8cc3-1cebcf4cb767"],
     ["graph/id", "b975a077-0314-5956-9d94-cf8266d207e7"],
@@ -29,6 +31,7 @@
     ["graph/id", "8a7c7d9b-e626-54d6-bc86-3f2c22e62686"]
   ],
   "grids": [],
+  "models": [],
   "name": "Star Wars bodies and the square-cube law",
   "ontology": {
     "$file": ".seebra/dashboard/062b5f8d-45bb-578c-b63b-cf8f641cd0a1.ontology.json",

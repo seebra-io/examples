@@ -1,0 +1,19 @@
+{
+  "query/data-child": ["data/id", "3c2306ce-103d-5806-a20f-9466a91b8507"],
+  "query/datasource": ["datasource/id", "09c2f5b0-852c-5521-b26e-fb8d31b83c43"],
+  "query/dynamic?": true,
+  "query/format": "",
+  "query/headers": "{}",
+  "query/id": "57a077df-f94c-5954-aecf-879b4d7bf210",
+  "query/key": "",
+  "query/method": "GET",
+  "query/name": "WHO country names and regions",
+  "query/node": {
+    "node/x": 540,
+    "node/y": 1040
+  },
+  "query/params": "{}",
+  "query/path": "/DIMENSION/COUNTRY/DimensionValues",
+  "query/request-body": "",
+  "query/units": "{}"
+}

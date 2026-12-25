@@ -1,4 +1,5 @@
 {
+  "buttons": [],
   "dashboard/id": "9cdaba2a-b1b8-504c-b08c-34d8f8e053bd",
   "datas": [
     ["data/id", "7260ea52-577c-525f-8ce6-fb8621470383"],
@@ -15,11 +16,13 @@
     ["datasource/id", "3a28b207-a223-562e-923d-494c4d43f64e"]
   ],
   "description": "World Bank life expectancy at birth, each country's most recent year, joined in SQL with the World Bank's country list for region and income group (aggregates such as 'World' dropped) and with GDP per capita, with a summary per region. A least-squares regression of life expectancy on log GDP per capita shows how strongly the two go together, with a 95% band for the line, and which countries live longer or shorter than their income predicts; it is a correlation, not a cause.",
+  "fits": [],
   "graphs": [
     ["graph/id", "4a529d14-3077-5cd6-99a0-15978967c13f"],
     ["graph/id", "62a7e63b-7989-59ba-8e3f-f2ddac855508"]
   ],
   "grids": [],
+  "models": [],
   "name": "Life expectancy around the world",
   "parameters": [],
   "queries": [

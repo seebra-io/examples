@@ -1,0 +1,10 @@
+{
+  "data/id": "d19038e9-8715-576f-af33-0748391a4fd7",
+  "data/name": "Decaying Starlink satellites per launch year data",
+  "data/node": {
+    "node/x": 2070,
+    "node/y": 1040
+  },
+  "data/parent": ["transformation/id", "13f0d27d-f7f3-58aa-b7c0-3c28032bdd8c"],
+  "data/type": "json"
+}

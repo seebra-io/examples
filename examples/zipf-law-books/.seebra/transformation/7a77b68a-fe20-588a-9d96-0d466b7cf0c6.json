@@ -1,0 +1,19 @@
+{
+  "transformation/content": {
+    "$file": "transforms/rank-frequency-table-per-book.polars.py"
+  },
+  "transformation/data-child": ["data/id", "680465e8-06bc-553b-bd5e-81e411669019"],
+  "transformation/dynamic?": true,
+  "transformation/environment": "runtime",
+  "transformation/id": "7a77b68a-fe20-588a-9d96-0d466b7cf0c6",
+  "transformation/inputs": [],
+  "transformation/language": "polars",
+  "transformation/name": "Rank-frequency table per book",
+  "transformation/name?": true,
+  "transformation/node": {
+    "node/x": 1920,
+    "node/y": 80
+  },
+  "transformation/parent": ["data/id", "5f07fbcf-75d5-5422-93f3-b60e1450c421"],
+  "transformation/units": "{}"
+}

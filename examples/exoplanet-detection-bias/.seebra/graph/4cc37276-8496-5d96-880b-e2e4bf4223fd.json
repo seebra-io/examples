@@ -1,0 +1,18 @@
+{
+  "graph/caption": "side",
+  "graph/content": {
+    "$file": "graphs/why-radial-velocity-finds-heavy-planets-the-star.js"
+  },
+  "graph/description": "**RV finds heavy planets because the star must visibly move.** The reflex speed $K$ grows with planet mass and shrinks with period: the median RV planet makes its star wobble by 29 m/s (median minimum mass 353 M⊕, about a Jupiter), the median transiting planet by 2.1 m/s (median 7 M⊕). 18.7% of transiting planets have $K < 1$ m/s, where stellar jitter and instrument limits make a mass measurement very hard; only 1.7% of RV discoveries are down there (the best spectrographs, ESPRESSO and HARPS, reach ~0.5–1 m/s on quiet bright stars).\n\n**Caveat:** $K$ is computed for $\\sin i = 1$ and a circular orbit; the shaded part of each transit bar uses masses estimated from the radius (63% of transiting planets), so it is what RV *would* see, not what it saw. **Next:** filter the transit planets with $K > 3$ m/s and a host brighter than V = 10 (add `sy_vmag` to the query): those are the RV follow-up targets.",
+  "graph/dynamic?": false,
+  "graph/id": "4cc37276-8496-5d96-880b-e2e4bf4223fd",
+  "graph/inputs": [],
+  "graph/language": "javascript",
+  "graph/name": "Why radial velocity finds heavy planets: the star's wobble K",
+  "graph/node": {
+    "node/created": 3,
+    "node/x": 1920,
+    "node/y": 560
+  },
+  "graph/parent": ["data/id", "9b5f465c-7c41-5b8c-b6cd-e4b79bbf8f98"]
+}

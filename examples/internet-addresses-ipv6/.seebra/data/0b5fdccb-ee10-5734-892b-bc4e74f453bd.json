@@ -1,0 +1,10 @@
+{
+  "data/id": "0b5fdccb-ee10-5734-892b-bc4e74f453bd",
+  "data/name": "IPv4 still free per RIR data",
+  "data/node": {
+    "node/x": 690,
+    "node/y": 1280
+  },
+  "data/parent": ["transformation/id", "86b912f1-bc5f-54f3-a0b8-dc7caea98ad9"],
+  "data/type": "json"
+}

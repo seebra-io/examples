@@ -1,0 +1,18 @@
+{
+  "graph/caption": "side",
+  "graph/content": {
+    "$file": "graphs/bills-how-fast-new-rates-reach-the-debt.js"
+  },
+  "graph/description": "**Bills share of marketable debt held by the public** ([Monthly Statement of the Public Debt](https://fiscaldata.treasury.gov/datasets/monthly-statement-public-debt/), table 1): **23.4% in November 2026** ($7.61 trillion of $32.48 trillion). It peaked at 34.5% in November 2008, when the crisis was financed with bills, and was lowest at 9.9% in October 2015; the dashed line is 20%, around where the Treasury Borrowing Advisory Committee has advised it should sit.\n\nBills reprice within a year, so the more bills, the faster a change in short rates reaches the interest bill. The bottom panel shows the gap still to close: bills at **4.10%** against **3.63%** on all marketable debt (0.48 percentage points), down from 2.26 points in December 2023 (5.44% against 3.17%).\n\n**Caveat:** floating-rate notes ($683 billion) also reset with the bill rate, so the share sensitive to short rates is larger than bills alone. Month-end amounts; debt held by the public only (the Federal Financing Bank's intragovernmental holdings drop out).\n\n**Next:** drill into maturities: the MSPD's detail table (`/v1/debt/mspd/mspd_table_3_market`) lists each security's maturity date, so the debt maturing in the next 12 months can be summed; expand with the Federal Reserve's holdings (H.4.1) to see who holds the bills.",
+  "graph/dynamic?": false,
+  "graph/id": "03d8e504-1723-53f1-928f-c6a823667b12",
+  "graph/inputs": [],
+  "graph/language": "javascript",
+  "graph/name": "Bills: how fast new rates reach the debt",
+  "graph/node": {
+    "node/created": 5,
+    "node/x": 1920,
+    "node/y": 80
+  },
+  "graph/parent": ["data/id", "f9affd9d-03d8-5c01-b712-b45ae5d7fdd0"]
+}

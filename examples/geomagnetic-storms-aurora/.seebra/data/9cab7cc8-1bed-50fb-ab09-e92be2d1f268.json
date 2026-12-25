@@ -1,0 +1,10 @@
+{
+  "data/id": "9cab7cc8-1bed-50fb-ab09-e92be2d1f268",
+  "data/name": "The oval in 2° cells (≥ {{aurora_pct}}%) data",
+  "data/node": {
+    "node/x": 1610,
+    "node/y": 320
+  },
+  "data/parent": ["transformation/id", "cd186b70-7faf-5eee-b810-3bf927428a38"],
+  "data/type": "json"
+}

@@ -1,0 +1,13 @@
+{
+  "data/content": "{\"season\":\"2023\"}",
+  "data/id": "a258076e-efb8-5901-8825-f0c5e9486c61",
+  "data/name": "Parameters",
+  "data/node": {
+    "node/width": 420,
+    "node/x": 80,
+    "node/y": 80
+  },
+  "data/parameter?": true,
+  "data/render?": true,
+  "data/type": "parameters"
+}

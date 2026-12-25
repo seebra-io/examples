@@ -1,0 +1,19 @@
+{
+  "transformation/content": {
+    "$file": "transforms/per-constellation-satellites-launches-heights.polars.py"
+  },
+  "transformation/data-child": ["data/id", "d89d5967-fa00-55d1-8dd5-7454673968ab"],
+  "transformation/dynamic?": true,
+  "transformation/environment": "runtime",
+  "transformation/id": "1fba80c2-eae8-52d5-bd9a-1aba58a1df28",
+  "transformation/inputs": [],
+  "transformation/language": "polars",
+  "transformation/name": "Per constellation: satellites, launches, heights, orbit period",
+  "transformation/name?": true,
+  "transformation/node": {
+    "node/x": 1920,
+    "node/y": 1520
+  },
+  "transformation/parent": ["data/id", "2b8b0123-7dbb-50b2-89a7-23d57dc244b2"],
+  "transformation/units": "{}"
+}

@@ -1,0 +1,15 @@
+{
+  "button/action": "",
+  "button/flipped?": false,
+  "button/id": "3d6b8fff-d62e-5b85-8568-63aba6a1628c",
+  "button/kind": "select",
+  "button/name": "Isomer group",
+  "button/node": {
+    "node/x": 540,
+    "node/y": 80
+  },
+  "button/options": "C5\nC6\nC7\nC8",
+  "button/param": "group",
+  "button/presentation?": true,
+  "button/value": ""
+}

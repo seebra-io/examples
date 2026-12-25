@@ -1,0 +1,19 @@
+{
+  "query/data-child": ["data/id", "a7691475-b44a-5d17-8de1-e97a9fe64ca9"],
+  "query/datasource": ["datasource/id", "e38b51a5-7fbf-50bf-9ab4-029b40c2158d"],
+  "query/dynamic?": true,
+  "query/format": "",
+  "query/headers": "{}",
+  "query/id": "73740792-a770-500f-ba4f-84e6c610da32",
+  "query/key": "",
+  "query/method": "GET",
+  "query/name": "Population, every economy, 2000 on (SP.POP.TOTL)",
+  "query/node": {
+    "node/x": 540,
+    "node/y": 1280
+  },
+  "query/params": "{\"format\":\"json\",\"date\":\"2000:2025\",\"per_page\":\"20000\"}",
+  "query/path": "/country/all/indicator/SP.POP.TOTL",
+  "query/request-body": "",
+  "query/units": "{}"
+}

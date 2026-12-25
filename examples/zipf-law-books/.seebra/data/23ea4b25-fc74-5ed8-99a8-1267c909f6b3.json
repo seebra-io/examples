@@ -1,0 +1,12 @@
+{
+  "data/id": "23ea4b25-fc74-5ed8-99a8-1267c909f6b3",
+  "data/name": "Five books compared: size, vocabulary, hapaxes, exponents",
+  "data/node": {
+    "node/created": 6,
+    "node/x": 2530,
+    "node/y": 1040
+  },
+  "data/parent": ["transformation/id", "9e5cf797-08b8-55b1-928f-59843c85a2ac"],
+  "data/presentation?": true,
+  "data/type": "json"
+}

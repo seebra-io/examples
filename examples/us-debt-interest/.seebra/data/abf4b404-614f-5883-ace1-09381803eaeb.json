@@ -1,0 +1,10 @@
+{
+  "data/id": "abf4b404-614f-5883-ace1-09381803eaeb",
+  "data/name": "Average interest rates on marketable debt, monthly since {{since}} data",
+  "data/node": {
+    "node/x": 820,
+    "node/y": 320
+  },
+  "data/parent": ["query/id", "6dee456d-40e2-5cb3-9ed0-e15363355787"],
+  "data/type": "json"
+}

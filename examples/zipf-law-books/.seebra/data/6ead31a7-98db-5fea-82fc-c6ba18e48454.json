@@ -1,0 +1,15 @@
+{
+  "data/description": "Eighteen Project Gutenberg texts in eight languages (en, fr, de, fi, it, es, sv), chosen so several works come in two or three languages (The Metamorphosis en/de, Kalevala fi/en, Pinocchio it/en/fi, Don Quixote es/en). Title, author, translator, language, subjects and the last 30 days' downloads are from Gutendex (gutendex.com/books/?ids=..., 12 December 2026), a JSON front end to Project Gutenberg's catalogue (public-domain metadata); text_bytes is the size of the plain-text file at gutenberg.pglaf.org. Kept as a file because Gutendex answered in 60–70 s or with 503 when checked: too slow for a live query. Any Gutenberg id works in book1–book5, listed here or not.",
+  "data/file": {
+    "$file": "data/books.json"
+  },
+  "data/id": "6ead31a7-98db-5fea-82fc-c6ba18e48454",
+  "data/name": "Books to try: put an id into book1–book5",
+  "data/node": {
+    "node/created": 7,
+    "node/x": 80,
+    "node/y": 560
+  },
+  "data/presentation?": true,
+  "data/type": "application/json"
+}

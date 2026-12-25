@@ -1,0 +1,12 @@
+{
+  "data/id": "37369cab-b4f8-5841-8a89-8ee47a3c50f6",
+  "data/name": "OFAC's latest update, live: who was added, changed or removed",
+  "data/node": {
+    "node/created": 5,
+    "node/x": 1150,
+    "node/y": 80
+  },
+  "data/parent": ["transformation/id", "9bf675de-b73b-5a51-a19b-a63dae954a62"],
+  "data/presentation?": true,
+  "data/type": "json"
+}

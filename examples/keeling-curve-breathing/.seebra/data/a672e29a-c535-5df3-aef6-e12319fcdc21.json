@@ -1,0 +1,10 @@
+{
+  "data/id": "a672e29a-c535-5df3-aef6-e12319fcdc21",
+  "data/name": "Utqiaġvik (Barrow) in-situ monthly CO₂ since 1973 (ppm) data",
+  "data/node": {
+    "node/x": 820,
+    "node/y": 560
+  },
+  "data/parent": ["query/id", "6c1a3a6f-c528-56e1-a700-a3ad295f10b1"],
+  "data/type": "json"
+}

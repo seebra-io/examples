@@ -1,0 +1,10 @@
+{
+  "data/id": "ac02a56a-11e4-58d5-943e-b61325697afe",
+  "data/name": "Arctic daily sea-ice extent since 1978 (million km²) data",
+  "data/node": {
+    "node/x": 820,
+    "node/y": 80
+  },
+  "data/parent": ["query/id", "a58922fd-7cae-503c-8a9b-968c4f91f495"],
+  "data/type": "json"
+}

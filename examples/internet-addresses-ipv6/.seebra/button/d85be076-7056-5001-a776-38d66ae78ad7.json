@@ -1,0 +1,15 @@
+{
+  "button/action": "",
+  "button/flipped?": false,
+  "button/id": "d85be076-7056-5001-a776-38d66ae78ad7",
+  "button/kind": "select",
+  "button/name": "Country (ISO code)",
+  "button/node": {
+    "node/x": 540,
+    "node/y": 80
+  },
+  "button/options": "SE\nUS\nDE\nFR\nGB\nNL\nNO\nFI\nDK\nIS\nEE\nPL\nUA\nRU\nTR\nES\nIT\nCH\nBE\nIE\nIN\nCN\nJP\nKR\nID\nVN\nTH\nMY\nPK\nBD\nAU\nNZ\nSA\nAE\nIR\nIL\nEG\nNG\nZA\nKE\nBR\nMX\nAR\nCL\nCO\nCA\nSC",
+  "button/param": "cc",
+  "button/presentation?": true,
+  "button/value": ""
+}

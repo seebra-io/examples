@@ -1,4 +1,5 @@
 {
+  "buttons": [],
   "dashboard/id": "4d4b5898-2ebb-5ab9-a219-239ee0dcecbf",
   "datas": [
     ["data/id", "94a26497-8a6a-504f-b7ca-5835085ba070"],
@@ -19,11 +20,13 @@
     ["datasource/id", "dbfdd7a1-ae92-5b5d-a2ba-c0132b4905b3"]
   ],
   "description": "Every distance from the Sun to Jupiter to scale, each planet where JPL's orbital elements put it today with NASA's textures, and 3,000 numbered asteroids plus the Jupiter trojans where their own orbits put them: the main belt, its Kirkwood gaps, the Hildas and the trojans 60° ahead of and behind Jupiter. Run time forward; switch to true sizes to see how empty it is. Next: NASA in 3D, Mars in 3D.",
+  "fits": [],
   "graphs": [
     ["graph/id", "3a35d45c-839b-5f66-88cc-5a52fff91e19"],
     ["graph/id", "eb188283-f6c6-5fa0-96a6-90726ed3e91e"]
   ],
   "grids": [],
+  "models": [],
   "name": "The solar system to scale: the Sun to Jupiter",
   "parameters": [],
   "queries": [

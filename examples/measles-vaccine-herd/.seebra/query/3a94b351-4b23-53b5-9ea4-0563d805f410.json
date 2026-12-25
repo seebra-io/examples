@@ -1,0 +1,19 @@
+{
+  "query/data-child": ["data/id", "3f518269-1ab8-5c08-9ae3-5e11eaf4fdf0"],
+  "query/datasource": ["datasource/id", "09c2f5b0-852c-5521-b26e-fb8d31b83c43"],
+  "query/dynamic?": true,
+  "query/format": "",
+  "query/headers": "{}",
+  "query/id": "3a94b351-4b23-53b5-9ea4-0563d805f410",
+  "query/key": "",
+  "query/method": "GET",
+  "query/name": "MCV1 coverage among 1-year-olds, % (WUENIC, WHS8_110)",
+  "query/node": {
+    "node/x": 540,
+    "node/y": 320
+  },
+  "query/params": "{\"$filter\":\"TimeDim ge 2000 and (SpatialDimType eq 'COUNTRY' or SpatialDimType eq 'GLOBAL')\",\"$select\":\"SpatialDimType,SpatialDim,ParentLocation,TimeDim,NumericValue\"}",
+  "query/path": "/WHS8_110",
+  "query/request-body": "",
+  "query/units": "{}"
+}

@@ -1,0 +1,10 @@
+{
+  "data/id": "134e1825-9c0b-5f01-8e06-d69af4756b62",
+  "data/name": "Amazon Kuiper: current element sets data",
+  "data/node": {
+    "node/x": 820,
+    "node/y": 560
+  },
+  "data/parent": ["query/id", "27b1cb9f-0485-5d62-9183-1baec4fad6ce"],
+  "data/type": "json"
+}

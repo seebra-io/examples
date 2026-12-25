@@ -1,0 +1,10 @@
+{
+  "data/id": "31ffdad7-8d8b-5a85-968a-111319124c99",
+  "data/name": "{{season}}: final drivers' championship standings data",
+  "data/node": {
+    "node/x": 820,
+    "node/y": 4640
+  },
+  "data/parent": ["query/id", "0211b865-69f3-596f-935c-71d7876d12f4"],
+  "data/type": "json"
+}

@@ -1,4 +1,5 @@
 {
+  "buttons": [],
   "dashboard/id": "e9890bcd-5c2c-5e85-848a-d67357196a2d",
   "datas": [
     ["data/id", "5f3b8179-374e-5caf-a6fa-c7216535102b"],
@@ -13,10 +14,12 @@
     ["datasource/id", "8baf5d9a-7219-5322-8cbb-57d53f696733"]
   ],
   "description": "Live status of the services a platform team depends on (GitHub, Cloudflare), from their public Statuspage summaries: every component with its status, and how many are not operational per service. Cloudflare lists hundreds of components (one per data centre), GitHub a dozen, so compare shares, not counts.",
+  "fits": [],
   "graphs": [
     ["graph/id", "cfad7f2d-6cb6-5dfa-8978-337b996de054"]
   ],
   "grids": [],
+  "models": [],
   "name": "Service status",
   "parameters": [],
   "queries": [

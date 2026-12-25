@@ -1,0 +1,22 @@
+{
+  "graph/caption": "side",
+  "graph/content": {
+    "$file": "graphs/leverage-who-owes-more-than-it-owns.js"
+  },
+  "graph/description": "**Two ratios per company, log scale.** Gold: debt ÷ equity from the latest filings. Blue: total liabilities ÷ equity read **live from SEC's XBRL frames** for the quarter-end in the parameter `quarter` (default `CY2026Q3I`, the instant at end of Q3 2026; try `CY2025Q3I` for a year earlier). Companies whose fiscal quarter doesn't fall in that frame (Nvidia, Broadcom) or that don't file US GAAP show the filing ratio only.\n\n**Read it:** CoreWeave carries ~$12 of debt per $1 of equity and ~$22 of liabilities; Oracle ~1.9× debt; SoftBank 1.7× (consolidated); Nvidia, Microsoft and Alphabet are nearly debt-free by comparison. **Caveat:** lease liabilities (Microsoft $71B finance leases) and off-balance-sheet SPVs (Meta's Hyperion, Oracle's developer-financed sites) aren't in *debt*. **Next:** the backlog slide shows what the borrowing is against.",
+  "graph/dynamic?": false,
+  "graph/id": "7408b47a-ae25-5d63-b823-7645da021e85",
+  "graph/inputs": [
+    ["data/id", "618ebae0-666b-50d9-b6c9-b077ee437468"],
+    ["data/id", "0755a347-6ece-5bcc-8a32-4cc25ed6c836"],
+    ["data/id", "8aa7e59b-ef3c-5f95-a1f7-b521e5d198dc"]
+  ],
+  "graph/language": "javascript",
+  "graph/name": "Leverage: who owes more than it owns",
+  "graph/node": {
+    "node/created": 4,
+    "node/x": 1000,
+    "node/y": 560
+  },
+  "graph/parent": ["data/id", "a2b1e0d7-22dc-505c-a563-ce7330cba2c5"]
+}

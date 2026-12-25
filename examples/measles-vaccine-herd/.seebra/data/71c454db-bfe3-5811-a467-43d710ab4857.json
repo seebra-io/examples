@@ -1,0 +1,12 @@
+{
+  "data/id": "71c454db-bfe3-5811-a467-43d710ab4857",
+  "data/name": "Largest outbreaks per head since 2022",
+  "data/node": {
+    "node/created": 6,
+    "node/x": 1610,
+    "node/y": 1280
+  },
+  "data/parent": ["transformation/id", "4f5be6e0-1e03-572f-ba37-7621241814de"],
+  "data/presentation?": true,
+  "data/type": "json"
+}

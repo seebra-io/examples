@@ -1,0 +1,20 @@
+{
+  "graph/caption": "side",
+  "graph/content": {
+    "$file": "graphs/the-aurora-oval-now-and-how-far-it-reaches.js"
+  },
+  "graph/description": "**Where the aurora is now:** NOAA's OVATION Prime model, 30–90 minutes ahead, as the chance of visible aurora on a 1° grid; here the 2° cells at or above `aurora_pct` (default 5%) and the oval's **equatorward edge** per longitude (white dots).\n\nOn 12 December 2026, 13:07 UTC (Kp 0–1), the northern edge averaged 67.7°N and dipped to **63°N over Alaska and the Yukon (132–141°W)**; the southern edge reached **49°S south of Australia (111–120°E)**. The oval is centred on the geomagnetic, not the geographic, pole, so it sits lower over North America and south of Australia; that is why Winnipeg sees aurora at Kp levels where Berlin, at a similar latitude, does not.\n\n**Rule of thumb:** each Kp unit moves the edge roughly 2–3° toward the equator; in May 2024 (Kp 9) it reached about 40° magnetic latitude. **Caveat:** a model, not an observation; 5% is a low bar; aurora is seen low on the poleward horizon from a few hundred km outside the edge, cloud and daylight permitting. **Next:** raise `aurora_pct`, or compare the edge with Kp on the first slide.",
+  "graph/dynamic?": false,
+  "graph/id": "df60454b-acfc-5351-9f72-41af70e1dd80",
+  "graph/inputs": [
+    ["data/id", "3c78d9d0-ebc6-5d22-a71f-b872a33d1384"]
+  ],
+  "graph/language": "javascript",
+  "graph/name": "The aurora oval now, and how far it reaches",
+  "graph/node": {
+    "node/created": 4,
+    "node/x": 1920,
+    "node/y": 560
+  },
+  "graph/parent": ["data/id", "9cab7cc8-1bed-50fb-ab09-e92be2d1f268"]
+}

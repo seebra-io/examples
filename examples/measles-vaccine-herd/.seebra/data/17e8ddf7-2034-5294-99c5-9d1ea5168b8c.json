@@ -1,0 +1,10 @@
+{
+  "data/id": "17e8ddf7-2034-5294-99c5-9d1ea5168b8c",
+  "data/name": "Resurgence per region: 2016-19 against 2022 on data",
+  "data/node": {
+    "node/x": 2070,
+    "node/y": 560
+  },
+  "data/parent": ["transformation/id", "e6b69f9c-589f-5e19-832d-f3331317554b"],
+  "data/type": "json"
+}

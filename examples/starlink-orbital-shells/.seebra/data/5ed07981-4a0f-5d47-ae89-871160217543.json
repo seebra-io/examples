@@ -1,0 +1,13 @@
+{
+  "data/content": "{\"decay_km\":\"330\"}",
+  "data/id": "5ed07981-4a0f-5d47-ae89-871160217543",
+  "data/name": "Parameters",
+  "data/node": {
+    "node/width": 420,
+    "node/x": 80,
+    "node/y": 80
+  },
+  "data/parameter?": true,
+  "data/render?": true,
+  "data/type": "parameters"
+}

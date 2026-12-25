@@ -1,0 +1,19 @@
+{
+  "transformation/content": {
+    "$file": "transforms/trends-per-hemisphere-and-measure.polars.py"
+  },
+  "transformation/data-child": ["data/id", "86f0af62-6ef7-537e-a8ae-6579c003b804"],
+  "transformation/dynamic?": true,
+  "transformation/environment": "runtime",
+  "transformation/id": "e6d135f9-482c-5d29-bb99-5f745c135e5f",
+  "transformation/inputs": [],
+  "transformation/language": "polars",
+  "transformation/name": "Trends per hemisphere and measure",
+  "transformation/name?": true,
+  "transformation/node": {
+    "node/x": 2840,
+    "node/y": 80
+  },
+  "transformation/parent": ["data/id", "bb6e8abc-af64-5858-9bc5-0aeead35983f"],
+  "transformation/units": "{}"
+}

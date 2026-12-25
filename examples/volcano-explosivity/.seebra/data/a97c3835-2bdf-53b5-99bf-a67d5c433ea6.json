@@ -1,0 +1,13 @@
+{
+  "data/content": "{\"since\":\"1900\",\"vei_lo\":\"2\",\"vei_hi\":\"6\"}",
+  "data/id": "a97c3835-2bdf-53b5-99bf-a67d5c433ea6",
+  "data/name": "Parameters",
+  "data/node": {
+    "node/width": 420,
+    "node/x": 80,
+    "node/y": 80
+  },
+  "data/parameter?": true,
+  "data/render?": true,
+  "data/type": "parameters"
+}

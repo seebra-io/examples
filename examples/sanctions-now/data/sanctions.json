@@ -1,0 +1,5236 @@
+{
+ "about": "Who the US, UK, EU and UN sanction today, under which programmes, and how fast the lists grow. Counted on 2 December 2026 from each list as its publisher issues it; OFAC's updates are also read live. A target is one listed person, company, ship or aircraft under the list's own id: the same person listed by four authorities counts four times, once per list.",
+ "as_of": "2026-12-02",
+ "sources": [
+  {
+   "list": "US OFAC SDN",
+   "publisher": "US Treasury, Office of Foreign Assets Control",
+   "as_of": "2026-12-02",
+   "url": "https://sanctionslistservice.ofac.treas.gov/api/PublicationPreview/exports/SDN.CSV",
+   "page": "https://ofac.treasury.gov/specially-designated-nationals-and-blocked-persons-list-sdn-human-readable-lists",
+   "note": "Specially Designated Nationals and Blocked Persons. No listing dates in the file; nationality read from the remarks where OFAC states it."
+  },
+  {
+   "list": "US OFAC non-SDN",
+   "publisher": "US Treasury, Office of Foreign Assets Control",
+   "as_of": "2026-12-02",
+   "url": "https://sanctionslistservice.ofac.treas.gov/api/PublicationPreview/exports/CONS_PRIM.CSV",
+   "page": "https://ofac.treasury.gov/consolidated-sanctions-list-non-sdn-lists",
+   "note": "OFAC's consolidated non-SDN lists (sectoral, Chinese military companies, Palestinian Legislative Council and others): narrower measures than blocking. Read live on the board."
+  },
+  {
+   "list": "UK",
+   "publisher": "UK Foreign, Commonwealth and Development Office",
+   "as_of": "2026-12-02",
+   "url": "https://sanctionslist.fcdo.gov.uk/docs/UK-Sanctions-List.csv",
+   "page": "https://www.gov.uk/government/publications/the-uk-sanctions-list",
+   "note": "The UK Sanctions List. Ships listed by IMO number count as vessels."
+  },
+  {
+   "list": "EU",
+   "publisher": "European Commission, Financial Sanctions Files",
+   "as_of": "2026-11-27",
+   "url": "https://webgate.ec.europa.eu/fsd/fsf/public/files/csvFullSanctionsList_1_1/content",
+   "page": "https://data.europa.eu/data/datasets/consolidated-list-of-persons-groups-and-entities-subject-to-eu-financial-sanctions",
+   "note": "Persons and entities under EU financial sanctions. Vessels under EU port and service bans are on separate annexes, not here. Citizenship is mostly blank in the file, so the EU has no nationality bars."
+  },
+  {
+   "list": "UN",
+   "publisher": "UN Security Council",
+   "as_of": "2026-12-02",
+   "url": "https://scsanctions.un.org/resources/xml/en/consolidated.xml",
+   "page": "https://main.un.org/securitycouncil/en/content/un-sc-consolidated-list",
+   "note": "The Security Council's consolidated list: binding on every UN member, which carry it into their own lists."
+  }
+ ],
+ "caveats": [
+  "A target is counted once per list, under that list's own id. The same person on four lists counts four times: this board doesn't match names across lists, which needs care (transliterations, aliases, common names).",
+  "Themes group programmes by what they are about (the programme table shows which went where). A target under two programmes counts in both, so a list's themes add up to more than its targets.",
+  "Designation dates are the UK's Date Designated, the EU's designation date and the UN's listed-on date. Delisted targets are gone from today's files, so the monthly chart shows when today's targets were listed, not every listing ever made.",
+  "OFAC's files carry no listing dates, so its rhythm is shown as list updates (publications), each of which may add, change or remove many entries.",
+  "Nationality is the first one a list states; many targets (most companies, most ships) have none. Country names are each list's own, joined for a few (North Korea, Russia, Iran, Syria, Myanmar...).",
+  "The EU file is from 27 November 2026 (the Commission regenerates its public download on its own schedule); the others are from 2 December 2026.",
+  "Not legal advice and not a screening tool: check a name with the authority's own search before acting on it."
+ ],
+ "lists": [
+  {
+   "list": "US OFAC SDN",
+   "targets": 19630,
+   "individuals": 7574,
+   "entities": 10144,
+   "vessels": 1570,
+   "aircraft": 342
+  },
+  {
+   "list": "US OFAC non-SDN",
+   "targets": 486,
+   "individuals": 118,
+   "entities": 368,
+   "vessels": 0,
+   "aircraft": 0
+  },
+  {
+   "list": "UK",
+   "targets": 6475,
+   "individuals": 4080,
+   "entities": 1701,
+   "vessels": 694,
+   "aircraft": 0
+  },
+  {
+   "list": "EU",
+   "targets": 6303,
+   "individuals": 4505,
+   "entities": 1798,
+   "vessels": 0,
+   "aircraft": 0
+  },
+  {
+   "list": "UN",
+   "targets": 1008,
+   "individuals": 733,
+   "entities": 275,
+   "vessels": 0,
+   "aircraft": 0
+  }
+ ],
+ "themes": [
+  {
+   "list": "US OFAC SDN",
+   "theme": "Russia and Ukraine",
+   "targets": 6806
+  },
+  {
+   "list": "US OFAC SDN",
+   "theme": "Iran",
+   "targets": 4156
+  },
+  {
+   "list": "US OFAC SDN",
+   "theme": "Terrorism",
+   "targets": 3374
+  },
+  {
+   "list": "US OFAC SDN",
+   "theme": "Drugs and organised crime",
+   "targets": 2673
+  },
+  {
+   "list": "US OFAC SDN",
+   "theme": "Weapons proliferation",
+   "targets": 1205
+  },
+  {
+   "list": "US OFAC SDN",
+   "theme": "Other country programmes",
+   "targets": 948
+  },
+  {
+   "list": "US OFAC SDN",
+   "theme": "Human rights and corruption",
+   "targets": 803
+  },
+  {
+   "list": "US OFAC SDN",
+   "theme": "North Korea",
+   "targets": 552
+  },
+  {
+   "list": "US OFAC SDN",
+   "theme": "Venezuela",
+   "targets": 405
+  },
+  {
+   "list": "US OFAC SDN",
+   "theme": "Cyber",
+   "targets": 371
+  },
+  {
+   "list": "US OFAC SDN",
+   "theme": "Belarus",
+   "targets": 253
+  },
+  {
+   "list": "US OFAC SDN",
+   "theme": "Cuba",
+   "targets": 188
+  },
+  {
+   "list": "US OFAC SDN",
+   "theme": "Syria",
+   "targets": 174
+  },
+  {
+   "list": "US OFAC SDN",
+   "theme": "Myanmar",
+   "targets": 152
+  },
+  {
+   "list": "US OFAC non-SDN",
+   "theme": "Russia and Ukraine",
+   "targets": 293
+  },
+  {
+   "list": "US OFAC non-SDN",
+   "theme": "Other country programmes",
+   "targets": 191
+  },
+  {
+   "list": "US OFAC non-SDN",
+   "theme": "Terrorism",
+   "targets": 3
+  },
+  {
+   "list": "US OFAC non-SDN",
+   "theme": "Iran",
+   "targets": 2
+  },
+  {
+   "list": "US OFAC non-SDN",
+   "theme": "Venezuela",
+   "targets": 2
+  },
+  {
+   "list": "US OFAC non-SDN",
+   "theme": "Myanmar",
+   "targets": 1
+  },
+  {
+   "list": "US OFAC non-SDN",
+   "theme": "Drugs and organised crime",
+   "targets": 1
+  },
+  {
+   "list": "UK",
+   "theme": "Russia and Ukraine",
+   "targets": 3573
+  },
+  {
+   "list": "UK",
+   "theme": "Iran",
+   "targets": 572
+  },
+  {
+   "list": "UK",
+   "theme": "Terrorism",
+   "targets": 549
+  },
+  {
+   "list": "UK",
+   "theme": "Other country programmes",
+   "targets": 455
+  },
+  {
+   "list": "UK",
+   "theme": "Syria",
+   "targets": 352
+  },
+  {
+   "list": "UK",
+   "theme": "Human rights and corruption",
+   "targets": 265
+  },
+  {
+   "list": "UK",
+   "theme": "North Korea",
+   "targets": 261
+  },
+  {
+   "list": "UK",
+   "theme": "Belarus",
+   "targets": 167
+  },
+  {
+   "list": "UK",
+   "theme": "Cyber",
+   "targets": 109
+  },
+  {
+   "list": "UK",
+   "theme": "Myanmar",
+   "targets": 80
+  },
+  {
+   "list": "UK",
+   "theme": "Venezuela",
+   "targets": 51
+  },
+  {
+   "list": "UK",
+   "theme": "Weapons proliferation",
+   "targets": 41
+  },
+  {
+   "list": "EU",
+   "theme": "Russia and Ukraine",
+   "targets": 3179
+  },
+  {
+   "list": "EU",
+   "theme": "Iran",
+   "targets": 709
+  },
+  {
+   "list": "EU",
+   "theme": "Terrorism",
+   "targets": 512
+  },
+  {
+   "list": "EU",
+   "theme": "Other country programmes",
+   "targets": 494
+  },
+  {
+   "list": "EU",
+   "theme": "Syria",
+   "targets": 380
+  },
+  {
+   "list": "EU",
+   "theme": "Belarus",
+   "targets": 374
+  },
+  {
+   "list": "EU",
+   "theme": "North Korea",
+   "targets": 255
+  },
+  {
+   "list": "EU",
+   "theme": "Human rights and corruption",
+   "targets": 177
+  },
+  {
+   "list": "EU",
+   "theme": "Myanmar",
+   "targets": 128
+  },
+  {
+   "list": "EU",
+   "theme": "Venezuela",
+   "targets": 69
+  },
+  {
+   "list": "EU",
+   "theme": "Cyber",
+   "targets": 26
+  },
+  {
+   "list": "UN",
+   "theme": "Terrorism",
+   "targets": 473
+  },
+  {
+   "list": "UN",
+   "theme": "Other country programmes",
+   "targets": 259
+  },
+  {
+   "list": "UN",
+   "theme": "North Korea",
+   "targets": 155
+  },
+  {
+   "list": "UN",
+   "theme": "Iran",
+   "targets": 121
+  }
+ ],
+ "programs": [
+  {
+   "list": "US OFAC SDN",
+   "program": "RUSSIA-EO14024",
+   "targets": 6346,
+   "theme": "Russia and Ukraine"
+  },
+  {
+   "list": "US OFAC SDN",
+   "program": "SDGT",
+   "targets": 3372,
+   "theme": "Terrorism"
+  },
+  {
+   "list": "US OFAC SDN",
+   "program": "IFSR",
+   "targets": 1623,
+   "theme": "Iran"
+  },
+  {
+   "list": "US OFAC SDN",
+   "program": "SDNTK",
+   "targets": 1363,
+   "theme": "Drugs and organised crime"
+  },
+  {
+   "list": "US OFAC SDN",
+   "program": "NPWMD",
+   "targets": 1205,
+   "theme": "Weapons proliferation"
+  },
+  {
+   "list": "US OFAC SDN",
+   "program": "IRAN-EO13902",
+   "targets": 1131,
+   "theme": "Iran"
+  },
+  {
+   "list": "US OFAC SDN",
+   "program": "ILLICIT-DRUGS-EO14059",
+   "targets": 808,
+   "theme": "Drugs and organised crime"
+  },
+  {
+   "list": "US OFAC SDN",
+   "program": "GLOMAG",
+   "targets": 739,
+   "theme": "Human rights and corruption"
+  },
+  {
+   "list": "US OFAC SDN",
+   "program": "IRAN",
+   "targets": 679,
+   "theme": "Iran"
+  },
+  {
+   "list": "US OFAC SDN",
+   "program": "UKRAINE-EO13662",
+   "targets": 536,
+   "theme": "Russia and Ukraine"
+  },
+  {
+   "list": "US OFAC SDN",
+   "program": "IRAN-EO13846",
+   "targets": 509,
+   "theme": "Iran"
+  },
+  {
+   "list": "US OFAC SDN",
+   "program": "TCO",
+   "targets": 475,
+   "theme": "Drugs and organised crime"
+  },
+  {
+   "list": "US OFAC SDN",
+   "program": "IRGC",
+   "targets": 289,
+   "theme": "Iran"
+  },
+  {
+   "list": "US OFAC SDN",
+   "program": "CYBER2",
+   "targets": 260,
+   "theme": "Cyber"
+  },
+  {
+   "list": "US OFAC SDN",
+   "program": "IRAN-HR",
+   "targets": 222,
+   "theme": "Iran"
+  },
+  {
+   "list": "US OFAC non-SDN",
+   "program": "UKRAINE-EO13662",
+   "targets": 286,
+   "theme": "Russia and Ukraine"
+  },
+  {
+   "list": "US OFAC non-SDN",
+   "program": "RUSSIA-EO14024",
+   "targets": 96,
+   "theme": "Russia and Ukraine"
+  },
+  {
+   "list": "US OFAC non-SDN",
+   "program": "NS-PLC",
+   "targets": 78,
+   "theme": "Other country programmes"
+  },
+  {
+   "list": "US OFAC non-SDN",
+   "program": "CMIC-EO13959",
+   "targets": 68,
+   "theme": "Other country programmes"
+  },
+  {
+   "list": "US OFAC non-SDN",
+   "program": "HKAA",
+   "targets": 39,
+   "theme": "Other country programmes"
+  },
+  {
+   "list": "US OFAC non-SDN",
+   "program": "PAIPA",
+   "targets": 5,
+   "theme": "Other country programmes"
+  },
+  {
+   "list": "US OFAC non-SDN",
+   "program": "SDGT",
+   "targets": 3,
+   "theme": "Terrorism"
+  },
+  {
+   "list": "US OFAC non-SDN",
+   "program": "VENEZUELA-EO13850",
+   "targets": 2,
+   "theme": "Venezuela"
+  },
+  {
+   "list": "US OFAC non-SDN",
+   "program": "561-Related",
+   "targets": 1,
+   "theme": "Other country programmes"
+  },
+  {
+   "list": "US OFAC non-SDN",
+   "program": "IRAN-EO13902",
+   "targets": 1,
+   "theme": "Iran"
+  },
+  {
+   "list": "US OFAC non-SDN",
+   "program": "IRAN-CON-ARMS-EO",
+   "targets": 1,
+   "theme": "Iran"
+  },
+  {
+   "list": "US OFAC non-SDN",
+   "program": "UKRAINE-EO13685",
+   "targets": 1,
+   "theme": "Russia and Ukraine"
+  },
+  {
+   "list": "US OFAC non-SDN",
+   "program": "CAATSA - RUSSIA",
+   "targets": 1,
+   "theme": "Russia and Ukraine"
+  },
+  {
+   "list": "US OFAC non-SDN",
+   "program": "BURMA-EO14014",
+   "targets": 1,
+   "theme": "Myanmar"
+  },
+  {
+   "list": "US OFAC non-SDN",
+   "program": "ILLICIT-DRUGS-EO14059",
+   "targets": 1,
+   "theme": "Drugs and organised crime"
+  },
+  {
+   "list": "UK",
+   "program": "The Russia (Sanctions) (EU Exit) Regulations 2019",
+   "targets": 3573,
+   "theme": "Russia and Ukraine"
+  },
+  {
+   "list": "UK",
+   "program": "The Syria (Sanctions) (EU Exit) Regulations 2019",
+   "targets": 352,
+   "theme": "Syria"
+  },
+  {
+   "list": "UK",
+   "program": "Isil (Da'esh) and Al-Qaeda (United Nations Sanctions) (EU Exit) Regulations 2019",
+   "targets": 333,
+   "theme": "Terrorism"
+  },
+  {
+   "list": "UK",
+   "program": "The Iran (Sanctions) (Nuclear) (EU Exit) Regulations 2019",
+   "targets": 303,
+   "theme": "Iran"
+  },
+  {
+   "list": "UK",
+   "program": "The Iran (Sanctions) Regulations 2023",
+   "targets": 269,
+   "theme": "Iran"
+  },
+  {
+   "list": "UK",
+   "program": "The Democratic People's Republic of Korea (Sanctions) (EU Exit) Regulations 2019",
+   "targets": 261,
+   "theme": "North Korea"
+  },
+  {
+   "list": "UK",
+   "program": "The Global Human Rights Sanctions Regulations 2020",
+   "targets": 186,
+   "theme": "Human rights and corruption"
+  },
+  {
+   "list": "UK",
+   "program": "The Republic of Belarus (Sanctions) (EU Exit) Regulations 2019",
+   "targets": 167,
+   "theme": "Belarus"
+  },
+  {
+   "list": "UK",
+   "program": "The Afghanistan (Sanctions) (EU Exit) Regulations 2020",
+   "targets": 140,
+   "theme": "Terrorism"
+  },
+  {
+   "list": "UK",
+   "program": "The Cyber (Sanctions) (EU Exit) Regulations 2020",
+   "targets": 109,
+   "theme": "Cyber"
+  },
+  {
+   "list": "UK",
+   "program": "The Myanmar (Sanctions) Regulations 2021",
+   "targets": 80,
+   "theme": "Myanmar"
+  },
+  {
+   "list": "UK",
+   "program": "The Iraq (Sanctions) (EU Exit) Regulations 2020",
+   "targets": 74,
+   "theme": "Other country programmes"
+  },
+  {
+   "list": "UK",
+   "program": "The Democratic Republic of the Congo (Sanctions) (EU Exit) Regulations 2019",
+   "targets": 73,
+   "theme": "Other country programmes"
+  },
+  {
+   "list": "UK",
+   "program": "The Libya (Sanctions) (EU Exit) Regulations 2020",
+   "targets": 67,
+   "theme": "Other country programmes"
+  },
+  {
+   "list": "UK",
+   "program": "The Global Anti-Corruption Sanctions Regulations 2021",
+   "targets": 65,
+   "theme": "Human rights and corruption"
+  },
+  {
+   "list": "EU",
+   "program": "UKR",
+   "targets": 2996,
+   "theme": "Russia and Ukraine"
+  },
+  {
+   "list": "EU",
+   "program": "IRN",
+   "targets": 709,
+   "theme": "Iran"
+  },
+  {
+   "list": "EU",
+   "program": "SYR",
+   "targets": 380,
+   "theme": "Syria"
+  },
+  {
+   "list": "EU",
+   "program": "BLR",
+   "targets": 374,
+   "theme": "Belarus"
+  },
+  {
+   "list": "EU",
+   "program": "TAQA",
+   "targets": 337,
+   "theme": "Terrorism"
+  },
+  {
+   "list": "EU",
+   "program": "PRK",
+   "targets": 255,
+   "theme": "North Korea"
+  },
+  {
+   "list": "EU",
+   "program": "HR",
+   "targets": 177,
+   "theme": "Human rights and corruption"
+  },
+  {
+   "list": "EU",
+   "program": "AFG",
+   "targets": 140,
+   "theme": "Terrorism"
+  },
+  {
+   "list": "EU",
+   "program": "MMR",
+   "targets": 128,
+   "theme": "Myanmar"
+  },
+  {
+   "list": "EU",
+   "program": "RUSDA",
+   "targets": 97,
+   "theme": "Russia and Ukraine"
+  },
+  {
+   "list": "EU",
+   "program": "COD",
+   "targets": 86,
+   "theme": "Other country programmes"
+  },
+  {
+   "list": "EU",
+   "program": "RUS",
+   "targets": 86,
+   "theme": "Russia and Ukraine"
+  },
+  {
+   "list": "EU",
+   "program": "IRQ",
+   "targets": 76,
+   "theme": "Other country programmes"
+  },
+  {
+   "list": "EU",
+   "program": "VEN",
+   "targets": 69,
+   "theme": "Venezuela"
+  },
+  {
+   "list": "EU",
+   "program": "LBY",
+   "targets": 51,
+   "theme": "Other country programmes"
+  },
+  {
+   "list": "UN",
+   "program": "Al-Qaida",
+   "targets": 333,
+   "theme": "Terrorism"
+  },
+  {
+   "list": "UN",
+   "program": "DPRK",
+   "targets": 155,
+   "theme": "North Korea"
+  },
+  {
+   "list": "UN",
+   "program": "Taliban",
+   "targets": 140,
+   "theme": "Terrorism"
+  },
+  {
+   "list": "UN",
+   "program": "Iran",
+   "targets": 121,
+   "theme": "Iran"
+  },
+  {
+   "list": "UN",
+   "program": "Iraq",
+   "targets": 74,
+   "theme": "Other country programmes"
+  },
+  {
+   "list": "UN",
+   "program": "DRC",
+   "targets": 61,
+   "theme": "Other country programmes"
+  },
+  {
+   "list": "UN",
+   "program": "Libya",
+   "targets": 32,
+   "theme": "Other country programmes"
+  },
+  {
+   "list": "UN",
+   "program": "Somalia",
+   "targets": 24,
+   "theme": "Other country programmes"
+  },
+  {
+   "list": "UN",
+   "program": "CAR",
+   "targets": 15,
+   "theme": "Other country programmes"
+  },
+  {
+   "list": "UN",
+   "program": "Sudan",
+   "targets": 13,
+   "theme": "Other country programmes"
+  },
+  {
+   "list": "UN",
+   "program": "Haiti",
+   "targets": 11,
+   "theme": "Other country programmes"
+  },
+  {
+   "list": "UN",
+   "program": "Yemen",
+   "targets": 11,
+   "theme": "Other country programmes"
+  },
+  {
+   "list": "UN",
+   "program": "GB",
+   "targets": 10,
+   "theme": "Other country programmes"
+  },
+  {
+   "list": "UN",
+   "program": "SouthSudan",
+   "targets": 8,
+   "theme": "Other country programmes"
+  }
+ ],
+ "monthly": [
+  {
+   "list": "UK",
+   "month": "2010-01",
+   "designated": 1
+  },
+  {
+   "list": "UK",
+   "month": "2010-03",
+   "designated": 3
+  },
+  {
+   "list": "UK",
+   "month": "2010-04",
+   "designated": 10
+  },
+  {
+   "list": "UK",
+   "month": "2010-05",
+   "designated": 1
+  },
+  {
+   "list": "UK",
+   "month": "2010-07",
+   "designated": 4
+  },
+  {
+   "list": "UK",
+   "month": "2010-08",
+   "designated": 1
+  },
+  {
+   "list": "UK",
+   "month": "2010-11",
+   "designated": 2
+  },
+  {
+   "list": "UK",
+   "month": "2010-12",
+   "designated": 4
+  },
+  {
+   "list": "UK",
+   "month": "2011-02",
+   "designated": 16
+  },
+  {
+   "list": "UK",
+   "month": "2011-03",
+   "designated": 4
+  },
+  {
+   "list": "UK",
+   "month": "2011-06",
+   "designated": 2
+  },
+  {
+   "list": "UK",
+   "month": "2011-07",
+   "designated": 6
+  },
+  {
+   "list": "UK",
+   "month": "2011-08",
+   "designated": 2
+  },
+  {
+   "list": "UK",
+   "month": "2011-09",
+   "designated": 1
+  },
+  {
+   "list": "UK",
+   "month": "2011-10",
+   "designated": 5
+  },
+  {
+   "list": "UK",
+   "month": "2011-11",
+   "designated": 1
+  },
+  {
+   "list": "UK",
+   "month": "2012-01",
+   "designated": 6
+  },
+  {
+   "list": "UK",
+   "month": "2012-03",
+   "designated": 7
+  },
+  {
+   "list": "UK",
+   "month": "2012-05",
+   "designated": 5
+  },
+  {
+   "list": "UK",
+   "month": "2012-06",
+   "designated": 5
+  },
+  {
+   "list": "UK",
+   "month": "2012-07",
+   "designated": 6
+  },
+  {
+   "list": "UK",
+   "month": "2012-08",
+   "designated": 1
+  },
+  {
+   "list": "UK",
+   "month": "2012-10",
+   "designated": 1
+  },
+  {
+   "list": "UK",
+   "month": "2012-11",
+   "designated": 7
+  },
+  {
+   "list": "UK",
+   "month": "2012-12",
+   "designated": 5
+  },
+  {
+   "list": "UK",
+   "month": "2013-01",
+   "designated": 10
+  },
+  {
+   "list": "UK",
+   "month": "2013-02",
+   "designated": 5
+  },
+  {
+   "list": "UK",
+   "month": "2013-03",
+   "designated": 5
+  },
+  {
+   "list": "UK",
+   "month": "2013-04",
+   "designated": 1
+  },
+  {
+   "list": "UK",
+   "month": "2013-10",
+   "designated": 3
+  },
+  {
+   "list": "UK",
+   "month": "2013-11",
+   "designated": 1
+  },
+  {
+   "list": "UK",
+   "month": "2014-01",
+   "designated": 1
+  },
+  {
+   "list": "UK",
+   "month": "2014-03",
+   "designated": 1
+  },
+  {
+   "list": "UK",
+   "month": "2014-05",
+   "designated": 3
+  },
+  {
+   "list": "UK",
+   "month": "2014-06",
+   "designated": 6
+  },
+  {
+   "list": "UK",
+   "month": "2014-07",
+   "designated": 4
+  },
+  {
+   "list": "UK",
+   "month": "2014-08",
+   "designated": 6
+  },
+  {
+   "list": "UK",
+   "month": "2014-09",
+   "designated": 16
+  },
+  {
+   "list": "UK",
+   "month": "2014-11",
+   "designated": 4
+  },
+  {
+   "list": "UK",
+   "month": "2015-01",
+   "designated": 3
+  },
+  {
+   "list": "UK",
+   "month": "2015-03",
+   "designated": 6
+  },
+  {
+   "list": "UK",
+   "month": "2015-04",
+   "designated": 3
+  },
+  {
+   "list": "UK",
+   "month": "2015-07",
+   "designated": 6
+  },
+  {
+   "list": "UK",
+   "month": "2015-08",
+   "designated": 4
+  },
+  {
+   "list": "UK",
+   "month": "2015-09",
+   "designated": 16
+  },
+  {
+   "list": "UK",
+   "month": "2015-10",
+   "designated": 6
+  },
+  {
+   "list": "UK",
+   "month": "2015-11",
+   "designated": 1
+  },
+  {
+   "list": "UK",
+   "month": "2015-12",
+   "designated": 2
+  },
+  {
+   "list": "UK",
+   "month": "2016-02",
+   "designated": 12
+  },
+  {
+   "list": "UK",
+   "month": "2016-03",
+   "designated": 31
+  },
+  {
+   "list": "UK",
+   "month": "2016-04",
+   "designated": 3
+  },
+  {
+   "list": "UK",
+   "month": "2016-08",
+   "designated": 4
+  },
+  {
+   "list": "UK",
+   "month": "2016-11",
+   "designated": 22
+  },
+  {
+   "list": "UK",
+   "month": "2016-12",
+   "designated": 1
+  },
+  {
+   "list": "UK",
+   "month": "2017-02",
+   "designated": 1
+  },
+  {
+   "list": "UK",
+   "month": "2017-05",
+   "designated": 1
+  },
+  {
+   "list": "UK",
+   "month": "2017-06",
+   "designated": 18
+  },
+  {
+   "list": "UK",
+   "month": "2017-07",
+   "designated": 11
+  },
+  {
+   "list": "UK",
+   "month": "2017-08",
+   "designated": 14
+  },
+  {
+   "list": "UK",
+   "month": "2017-09",
+   "designated": 4
+  },
+  {
+   "list": "UK",
+   "month": "2017-10",
+   "designated": 4
+  },
+  {
+   "list": "UK",
+   "month": "2017-12",
+   "designated": 21
+  },
+  {
+   "list": "UK",
+   "month": "2018-02",
+   "designated": 4
+  },
+  {
+   "list": "UK",
+   "month": "2018-03",
+   "designated": 57
+  },
+  {
+   "list": "UK",
+   "month": "2018-06",
+   "designated": 8
+  },
+  {
+   "list": "UK",
+   "month": "2018-07",
+   "designated": 2
+  },
+  {
+   "list": "UK",
+   "month": "2018-08",
+   "designated": 4
+  },
+  {
+   "list": "UK",
+   "month": "2018-09",
+   "designated": 1
+  },
+  {
+   "list": "UK",
+   "month": "2018-10",
+   "designated": 2
+  },
+  {
+   "list": "UK",
+   "month": "2018-11",
+   "designated": 2
+  },
+  {
+   "list": "UK",
+   "month": "2019-02",
+   "designated": 1
+  },
+  {
+   "list": "UK",
+   "month": "2019-03",
+   "designated": 1
+  },
+  {
+   "list": "UK",
+   "month": "2019-05",
+   "designated": 2
+  },
+  {
+   "list": "UK",
+   "month": "2019-08",
+   "designated": 2
+  },
+  {
+   "list": "UK",
+   "month": "2020-02",
+   "designated": 4
+  },
+  {
+   "list": "UK",
+   "month": "2020-03",
+   "designated": 3
+  },
+  {
+   "list": "UK",
+   "month": "2020-04",
+   "designated": 1
+  },
+  {
+   "list": "UK",
+   "month": "2020-05",
+   "designated": 1
+  },
+  {
+   "list": "UK",
+   "month": "2020-07",
+   "designated": 50
+  },
+  {
+   "list": "UK",
+   "month": "2020-08",
+   "designated": 1
+  },
+  {
+   "list": "UK",
+   "month": "2020-09",
+   "designated": 8
+  },
+  {
+   "list": "UK",
+   "month": "2020-10",
+   "designated": 1
+  },
+  {
+   "list": "UK",
+   "month": "2020-12",
+   "designated": 1026
+  },
+  {
+   "list": "UK",
+   "month": "2021-01",
+   "designated": 8
+  },
+  {
+   "list": "UK",
+   "month": "2021-02",
+   "designated": 31
+  },
+  {
+   "list": "UK",
+   "month": "2021-03",
+   "designated": 12
+  },
+  {
+   "list": "UK",
+   "month": "2021-04",
+   "designated": 46
+  },
+  {
+   "list": "UK",
+   "month": "2021-05",
+   "designated": 4
+  },
+  {
+   "list": "UK",
+   "month": "2021-06",
+   "designated": 17
+  },
+  {
+   "list": "UK",
+   "month": "2021-07",
+   "designated": 6
+  },
+  {
+   "list": "UK",
+   "month": "2021-08",
+   "designated": 8
+  },
+  {
+   "list": "UK",
+   "month": "2021-09",
+   "designated": 2
+  },
+  {
+   "list": "UK",
+   "month": "2021-10",
+   "designated": 1
+  },
+  {
+   "list": "UK",
+   "month": "2021-11",
+   "designated": 12
+  },
+  {
+   "list": "UK",
+   "month": "2021-12",
+   "designated": 18
+  },
+  {
+   "list": "UK",
+   "month": "2022-01",
+   "designated": 6
+  },
+  {
+   "list": "UK",
+   "month": "2022-02",
+   "designated": 25
+  },
+  {
+   "list": "UK",
+   "month": "2022-03",
+   "designated": 841
+  },
+  {
+   "list": "UK",
+   "month": "2022-04",
+   "designated": 247
+  },
+  {
+   "list": "UK",
+   "month": "2022-05",
+   "designated": 77
+  },
+  {
+   "list": "UK",
+   "month": "2022-06",
+   "designated": 36
+  },
+  {
+   "list": "UK",
+   "month": "2022-07",
+   "designated": 55
+  },
+  {
+   "list": "UK",
+   "month": "2022-08",
+   "designated": 4
+  },
+  {
+   "list": "UK",
+   "month": "2022-09",
+   "designated": 91
+  },
+  {
+   "list": "UK",
+   "month": "2022-10",
+   "designated": 14
+  },
+  {
+   "list": "UK",
+   "month": "2022-11",
+   "designated": 50
+  },
+  {
+   "list": "UK",
+   "month": "2022-12",
+   "designated": 46
+  },
+  {
+   "list": "UK",
+   "month": "2023-01",
+   "designated": 13
+  },
+  {
+   "list": "UK",
+   "month": "2023-02",
+   "designated": 125
+  },
+  {
+   "list": "UK",
+   "month": "2023-03",
+   "designated": 26
+  },
+  {
+   "list": "UK",
+   "month": "2023-04",
+   "designated": 25
+  },
+  {
+   "list": "UK",
+   "month": "2023-05",
+   "designated": 85
+  },
+  {
+   "list": "UK",
+   "month": "2023-06",
+   "designated": 4
+  },
+  {
+   "list": "UK",
+   "month": "2023-07",
+   "designated": 51
+  },
+  {
+   "list": "UK",
+   "month": "2023-08",
+   "designated": 29
+  },
+  {
+   "list": "UK",
+   "month": "2023-09",
+   "designated": 27
+  },
+  {
+   "list": "UK",
+   "month": "2023-10",
+   "designated": 86
+  },
+  {
+   "list": "UK",
+   "month": "2023-11",
+   "designated": 34
+  },
+  {
+   "list": "UK",
+   "month": "2023-12",
+   "designated": 113
+  },
+  {
+   "list": "UK",
+   "month": "2024-01",
+   "designated": 20
+  },
+  {
+   "list": "UK",
+   "month": "2024-02",
+   "designated": 75
+  },
+  {
+   "list": "UK",
+   "month": "2024-03",
+   "designated": 5
+  },
+  {
+   "list": "UK",
+   "month": "2024-04",
+   "designated": 25
+  },
+  {
+   "list": "UK",
+   "month": "2024-05",
+   "designated": 14
+  },
+  {
+   "list": "UK",
+   "month": "2024-06",
+   "designated": 44
+  },
+  {
+   "list": "UK",
+   "month": "2024-07",
+   "designated": 17
+  },
+  {
+   "list": "UK",
+   "month": "2024-08",
+   "designated": 7
+  },
+  {
+   "list": "UK",
+   "month": "2024-09",
+   "designated": 38
+  },
+  {
+   "list": "UK",
+   "month": "2024-10",
+   "designated": 72
+  },
+  {
+   "list": "UK",
+   "month": "2024-11",
+   "designated": 111
+  },
+  {
+   "list": "UK",
+   "month": "2024-12",
+   "designated": 33
+  },
+  {
+   "list": "UK",
+   "month": "2025-01",
+   "designated": 27
+  },
+  {
+   "list": "UK",
+   "month": "2025-02",
+   "designated": 120
+  },
+  {
+   "list": "UK",
+   "month": "2025-03",
+   "designated": 4
+  },
+  {
+   "list": "UK",
+   "month": "2025-04",
+   "designated": 19
+  },
+  {
+   "list": "UK",
+   "month": "2025-05",
+   "designated": 213
+  },
+  {
+   "list": "UK",
+   "month": "2025-06",
+   "designated": 33
+  },
+  {
+   "list": "UK",
+   "month": "2025-07",
+   "designated": 188
+  },
+  {
+   "list": "UK",
+   "month": "2025-08",
+   "designated": 13
+  },
+  {
+   "list": "UK",
+   "month": "2025-09",
+   "designated": 232
+  },
+  {
+   "list": "UK",
+   "month": "2025-10",
+   "designated": 116
+  },
+  {
+   "list": "UK",
+   "month": "2025-11",
+   "designated": 9
+  },
+  {
+   "list": "UK",
+   "month": "2025-12",
+   "designated": 60
+  },
+  {
+   "list": "UK",
+   "month": "2026-02",
+   "designated": 313
+  },
+  {
+   "list": "UK",
+   "month": "2026-03",
+   "designated": 13
+  },
+  {
+   "list": "UK",
+   "month": "2026-04",
+   "designated": 1
+  },
+  {
+   "list": "UK",
+   "month": "2026-05",
+   "designated": 150
+  },
+  {
+   "list": "UK",
+   "month": "2026-06",
+   "designated": 77
+  },
+  {
+   "list": "UK",
+   "month": "2026-07",
+   "designated": 54
+  },
+  {
+   "list": "UK",
+   "month": "2026-08",
+   "designated": 19
+  },
+  {
+   "list": "UK",
+   "month": "2026-09",
+   "designated": 6
+  },
+  {
+   "list": "UK",
+   "month": "2026-10",
+   "designated": 86
+  },
+  {
+   "list": "UK",
+   "month": "2026-11",
+   "designated": 39
+  },
+  {
+   "list": "UK",
+   "month": "2026-12",
+   "designated": 17
+  },
+  {
+   "list": "EU",
+   "month": "2010-01",
+   "designated": 1
+  },
+  {
+   "list": "EU",
+   "month": "2010-03",
+   "designated": 3
+  },
+  {
+   "list": "EU",
+   "month": "2010-04",
+   "designated": 9
+  },
+  {
+   "list": "EU",
+   "month": "2010-05",
+   "designated": 1
+  },
+  {
+   "list": "EU",
+   "month": "2010-06",
+   "designated": 1
+  },
+  {
+   "list": "EU",
+   "month": "2010-07",
+   "designated": 24
+  },
+  {
+   "list": "EU",
+   "month": "2010-11",
+   "designated": 2
+  },
+  {
+   "list": "EU",
+   "month": "2010-12",
+   "designated": 5
+  },
+  {
+   "list": "EU",
+   "month": "2011-02",
+   "designated": 18
+  },
+  {
+   "list": "EU",
+   "month": "2011-03",
+   "designated": 11
+  },
+  {
+   "list": "EU",
+   "month": "2011-04",
+   "designated": 33
+  },
+  {
+   "list": "EU",
+   "month": "2011-05",
+   "designated": 18
+  },
+  {
+   "list": "EU",
+   "month": "2011-06",
+   "designated": 6
+  },
+  {
+   "list": "EU",
+   "month": "2011-07",
+   "designated": 5
+  },
+  {
+   "list": "EU",
+   "month": "2011-08",
+   "designated": 10
+  },
+  {
+   "list": "EU",
+   "month": "2011-09",
+   "designated": 6
+  },
+  {
+   "list": "EU",
+   "month": "2011-10",
+   "designated": 28
+  },
+  {
+   "list": "EU",
+   "month": "2011-11",
+   "designated": 9
+  },
+  {
+   "list": "EU",
+   "month": "2011-12",
+   "designated": 21
+  },
+  {
+   "list": "EU",
+   "month": "2012-01",
+   "designated": 15
+  },
+  {
+   "list": "EU",
+   "month": "2012-02",
+   "designated": 5
+  },
+  {
+   "list": "EU",
+   "month": "2012-03",
+   "designated": 19
+  },
+  {
+   "list": "EU",
+   "month": "2012-05",
+   "designated": 4
+  },
+  {
+   "list": "EU",
+   "month": "2012-06",
+   "designated": 6
+  },
+  {
+   "list": "EU",
+   "month": "2012-07",
+   "designated": 13
+  },
+  {
+   "list": "EU",
+   "month": "2012-08",
+   "designated": 1
+  },
+  {
+   "list": "EU",
+   "month": "2012-10",
+   "designated": 13
+  },
+  {
+   "list": "EU",
+   "month": "2012-11",
+   "designated": 7
+  },
+  {
+   "list": "EU",
+   "month": "2012-12",
+   "designated": 9
+  },
+  {
+   "list": "EU",
+   "month": "2013-01",
+   "designated": 10
+  },
+  {
+   "list": "EU",
+   "month": "2013-02",
+   "designated": 5
+  },
+  {
+   "list": "EU",
+   "month": "2013-03",
+   "designated": 14
+  },
+  {
+   "list": "EU",
+   "month": "2013-04",
+   "designated": 1
+  },
+  {
+   "list": "EU",
+   "month": "2013-10",
+   "designated": 1
+  },
+  {
+   "list": "EU",
+   "month": "2013-11",
+   "designated": 1
+  },
+  {
+   "list": "EU",
+   "month": "2014-03",
+   "designated": 28
+  },
+  {
+   "list": "EU",
+   "month": "2014-04",
+   "designated": 10
+  },
+  {
+   "list": "EU",
+   "month": "2014-05",
+   "designated": 16
+  },
+  {
+   "list": "EU",
+   "month": "2014-06",
+   "designated": 9
+  },
+  {
+   "list": "EU",
+   "month": "2014-07",
+   "designated": 50
+  },
+  {
+   "list": "EU",
+   "month": "2014-08",
+   "designated": 6
+  },
+  {
+   "list": "EU",
+   "month": "2014-09",
+   "designated": 37
+  },
+  {
+   "list": "EU",
+   "month": "2014-10",
+   "designated": 6
+  },
+  {
+   "list": "EU",
+   "month": "2014-11",
+   "designated": 19
+  },
+  {
+   "list": "EU",
+   "month": "2015-01",
+   "designated": 7
+  },
+  {
+   "list": "EU",
+   "month": "2015-02",
+   "designated": 17
+  },
+  {
+   "list": "EU",
+   "month": "2015-03",
+   "designated": 12
+  },
+  {
+   "list": "EU",
+   "month": "2015-04",
+   "designated": 3
+  },
+  {
+   "list": "EU",
+   "month": "2015-05",
+   "designated": 1
+  },
+  {
+   "list": "EU",
+   "month": "2015-07",
+   "designated": 12
+  },
+  {
+   "list": "EU",
+   "month": "2015-08",
+   "designated": 4
+  },
+  {
+   "list": "EU",
+   "month": "2015-09",
+   "designated": 16
+  },
+  {
+   "list": "EU",
+   "month": "2015-10",
+   "designated": 5
+  },
+  {
+   "list": "EU",
+   "month": "2015-11",
+   "designated": 1
+  },
+  {
+   "list": "EU",
+   "month": "2015-12",
+   "designated": 2
+  },
+  {
+   "list": "EU",
+   "month": "2016-02",
+   "designated": 12
+  },
+  {
+   "list": "EU",
+   "month": "2016-03",
+   "designated": 31
+  },
+  {
+   "list": "EU",
+   "month": "2016-04",
+   "designated": 3
+  },
+  {
+   "list": "EU",
+   "month": "2016-05",
+   "designated": 15
+  },
+  {
+   "list": "EU",
+   "month": "2016-08",
+   "designated": 4
+  },
+  {
+   "list": "EU",
+   "month": "2016-10",
+   "designated": 7
+  },
+  {
+   "list": "EU",
+   "month": "2016-11",
+   "designated": 39
+  },
+  {
+   "list": "EU",
+   "month": "2016-12",
+   "designated": 6
+  },
+  {
+   "list": "EU",
+   "month": "2017-02",
+   "designated": 3
+  },
+  {
+   "list": "EU",
+   "month": "2017-03",
+   "designated": 3
+  },
+  {
+   "list": "EU",
+   "month": "2017-04",
+   "designated": 4
+  },
+  {
+   "list": "EU",
+   "month": "2017-05",
+   "designated": 5
+  },
+  {
+   "list": "EU",
+   "month": "2017-06",
+   "designated": 19
+  },
+  {
+   "list": "EU",
+   "month": "2017-07",
+   "designated": 17
+  },
+  {
+   "list": "EU",
+   "month": "2017-08",
+   "designated": 17
+  },
+  {
+   "list": "EU",
+   "month": "2017-09",
+   "designated": 5
+  },
+  {
+   "list": "EU",
+   "month": "2017-10",
+   "designated": 6
+  },
+  {
+   "list": "EU",
+   "month": "2017-12",
+   "designated": 16
+  },
+  {
+   "list": "EU",
+   "month": "2018-01",
+   "designated": 23
+  },
+  {
+   "list": "EU",
+   "month": "2018-02",
+   "designated": 6
+  },
+  {
+   "list": "EU",
+   "month": "2018-03",
+   "designated": 31
+  },
+  {
+   "list": "EU",
+   "month": "2018-04",
+   "designated": 4
+  },
+  {
+   "list": "EU",
+   "month": "2018-05",
+   "designated": 5
+  },
+  {
+   "list": "EU",
+   "month": "2018-06",
+   "designated": 21
+  },
+  {
+   "list": "EU",
+   "month": "2018-07",
+   "designated": 9
+  },
+  {
+   "list": "EU",
+   "month": "2018-08",
+   "designated": 4
+  },
+  {
+   "list": "EU",
+   "month": "2018-09",
+   "designated": 1
+  },
+  {
+   "list": "EU",
+   "month": "2018-10",
+   "designated": 3
+  },
+  {
+   "list": "EU",
+   "month": "2018-11",
+   "designated": 1
+  },
+  {
+   "list": "EU",
+   "month": "2018-12",
+   "designated": 8
+  },
+  {
+   "list": "EU",
+   "month": "2019-01",
+   "designated": 11
+  },
+  {
+   "list": "EU",
+   "month": "2019-02",
+   "designated": 1
+  },
+  {
+   "list": "EU",
+   "month": "2019-03",
+   "designated": 5
+  },
+  {
+   "list": "EU",
+   "month": "2019-05",
+   "designated": 2
+  },
+  {
+   "list": "EU",
+   "month": "2019-08",
+   "designated": 2
+  },
+  {
+   "list": "EU",
+   "month": "2019-09",
+   "designated": 7
+  },
+  {
+   "list": "EU",
+   "month": "2020-01",
+   "designated": 7
+  },
+  {
+   "list": "EU",
+   "month": "2020-02",
+   "designated": 12
+  },
+  {
+   "list": "EU",
+   "month": "2020-03",
+   "designated": 3
+  },
+  {
+   "list": "EU",
+   "month": "2020-04",
+   "designated": 1
+  },
+  {
+   "list": "EU",
+   "month": "2020-05",
+   "designated": 2
+  },
+  {
+   "list": "EU",
+   "month": "2020-06",
+   "designated": 11
+  },
+  {
+   "list": "EU",
+   "month": "2020-07",
+   "designated": 8
+  },
+  {
+   "list": "EU",
+   "month": "2020-08",
+   "designated": 1
+  },
+  {
+   "list": "EU",
+   "month": "2020-09",
+   "designated": 4
+  },
+  {
+   "list": "EU",
+   "month": "2020-10",
+   "designated": 63
+  },
+  {
+   "list": "EU",
+   "month": "2020-11",
+   "designated": 23
+  },
+  {
+   "list": "EU",
+   "month": "2020-12",
+   "designated": 37
+  },
+  {
+   "list": "EU",
+   "month": "2021-01",
+   "designated": 1
+  },
+  {
+   "list": "EU",
+   "month": "2021-02",
+   "designated": 23
+  },
+  {
+   "list": "EU",
+   "month": "2021-03",
+   "designated": 29
+  },
+  {
+   "list": "EU",
+   "month": "2021-04",
+   "designated": 23
+  },
+  {
+   "list": "EU",
+   "month": "2021-06",
+   "designated": 99
+  },
+  {
+   "list": "EU",
+   "month": "2021-07",
+   "designated": 10
+  },
+  {
+   "list": "EU",
+   "month": "2021-08",
+   "designated": 13
+  },
+  {
+   "list": "EU",
+   "month": "2021-10",
+   "designated": 9
+  },
+  {
+   "list": "EU",
+   "month": "2021-11",
+   "designated": 8
+  },
+  {
+   "list": "EU",
+   "month": "2021-12",
+   "designated": 43
+  },
+  {
+   "list": "EU",
+   "month": "2022-01",
+   "designated": 10
+  },
+  {
+   "list": "EU",
+   "month": "2022-02",
+   "designated": 518
+  },
+  {
+   "list": "EU",
+   "month": "2022-03",
+   "designated": 203
+  },
+  {
+   "list": "EU",
+   "month": "2022-04",
+   "designated": 234
+  },
+  {
+   "list": "EU",
+   "month": "2022-05",
+   "designated": 4
+  },
+  {
+   "list": "EU",
+   "month": "2022-06",
+   "designated": 102
+  },
+  {
+   "list": "EU",
+   "month": "2022-07",
+   "designated": 66
+  },
+  {
+   "list": "EU",
+   "month": "2022-08",
+   "designated": 2
+  },
+  {
+   "list": "EU",
+   "month": "2022-09",
+   "designated": 5
+  },
+  {
+   "list": "EU",
+   "month": "2022-10",
+   "designated": 56
+  },
+  {
+   "list": "EU",
+   "month": "2022-11",
+   "designated": 64
+  },
+  {
+   "list": "EU",
+   "month": "2022-12",
+   "designated": 235
+  },
+  {
+   "list": "EU",
+   "month": "2023-01",
+   "designated": 38
+  },
+  {
+   "list": "EU",
+   "month": "2023-02",
+   "designated": 183
+  },
+  {
+   "list": "EU",
+   "month": "2023-03",
+   "designated": 21
+  },
+  {
+   "list": "EU",
+   "month": "2023-04",
+   "designated": 45
+  },
+  {
+   "list": "EU",
+   "month": "2023-05",
+   "designated": 14
+  },
+  {
+   "list": "EU",
+   "month": "2023-06",
+   "designated": 116
+  },
+  {
+   "list": "EU",
+   "month": "2023-07",
+   "designated": 55
+  },
+  {
+   "list": "EU",
+   "month": "2023-08",
+   "designated": 41
+  },
+  {
+   "list": "EU",
+   "month": "2023-09",
+   "designated": 6
+  },
+  {
+   "list": "EU",
+   "month": "2023-10",
+   "designated": 63
+  },
+  {
+   "list": "EU",
+   "month": "2023-12",
+   "designated": 164
+  },
+  {
+   "list": "EU",
+   "month": "2024-01",
+   "designated": 30
+  },
+  {
+   "list": "EU",
+   "month": "2024-02",
+   "designated": 204
+  },
+  {
+   "list": "EU",
+   "month": "2024-03",
+   "designated": 37
+  },
+  {
+   "list": "EU",
+   "month": "2024-04",
+   "designated": 10
+  },
+  {
+   "list": "EU",
+   "month": "2024-05",
+   "designated": 44
+  },
+  {
+   "list": "EU",
+   "month": "2024-06",
+   "designated": 140
+  },
+  {
+   "list": "EU",
+   "month": "2024-07",
+   "designated": 25
+  },
+  {
+   "list": "EU",
+   "month": "2024-08",
+   "designated": 27
+  },
+  {
+   "list": "EU",
+   "month": "2024-09",
+   "designated": 2
+  },
+  {
+   "list": "EU",
+   "month": "2024-10",
+   "designated": 24
+  },
+  {
+   "list": "EU",
+   "month": "2024-11",
+   "designated": 10
+  },
+  {
+   "list": "EU",
+   "month": "2024-12",
+   "designated": 136
+  },
+  {
+   "list": "EU",
+   "month": "2025-01",
+   "designated": 18
+  },
+  {
+   "list": "EU",
+   "month": "2025-02",
+   "designated": 82
+  },
+  {
+   "list": "EU",
+   "month": "2025-03",
+   "designated": 40
+  },
+  {
+   "list": "EU",
+   "month": "2025-04",
+   "designated": 9
+  },
+  {
+   "list": "EU",
+   "month": "2025-05",
+   "designated": 127
+  },
+  {
+   "list": "EU",
+   "month": "2025-06",
+   "designated": 11
+  },
+  {
+   "list": "EU",
+   "month": "2025-07",
+   "designated": 92
+  },
+  {
+   "list": "EU",
+   "month": "2025-09",
+   "designated": 155
+  },
+  {
+   "list": "EU",
+   "month": "2025-10",
+   "designated": 62
+  },
+  {
+   "list": "EU",
+   "month": "2025-11",
+   "designated": 10
+  },
+  {
+   "list": "EU",
+   "month": "2025-12",
+   "designated": 25
+  },
+  {
+   "list": "EU",
+   "month": "2026-01",
+   "designated": 42
+  },
+  {
+   "list": "EU",
+   "month": "2026-02",
+   "designated": 10
+  },
+  {
+   "list": "EU",
+   "month": "2026-03",
+   "designated": 44
+  },
+  {
+   "list": "EU",
+   "month": "2026-04",
+   "designated": 120
+  },
+  {
+   "list": "EU",
+   "month": "2026-05",
+   "designated": 30
+  },
+  {
+   "list": "EU",
+   "month": "2026-06",
+   "designated": 18
+  },
+  {
+   "list": "EU",
+   "month": "2026-07",
+   "designated": 226
+  },
+  {
+   "list": "EU",
+   "month": "2026-08",
+   "designated": 5
+  },
+  {
+   "list": "EU",
+   "month": "2026-09",
+   "designated": 28
+  },
+  {
+   "list": "EU",
+   "month": "2026-10",
+   "designated": 1
+  },
+  {
+   "list": "UN",
+   "month": "2010-01",
+   "designated": 1
+  },
+  {
+   "list": "UN",
+   "month": "2010-03",
+   "designated": 3
+  },
+  {
+   "list": "UN",
+   "month": "2010-04",
+   "designated": 10
+  },
+  {
+   "list": "UN",
+   "month": "2010-05",
+   "designated": 1
+  },
+  {
+   "list": "UN",
+   "month": "2010-06",
+   "designated": 41
+  },
+  {
+   "list": "UN",
+   "month": "2010-07",
+   "designated": 4
+  },
+  {
+   "list": "UN",
+   "month": "2010-08",
+   "designated": 1
+  },
+  {
+   "list": "UN",
+   "month": "2010-11",
+   "designated": 2
+  },
+  {
+   "list": "UN",
+   "month": "2010-12",
+   "designated": 4
+  },
+  {
+   "list": "UN",
+   "month": "2011-02",
+   "designated": 18
+  },
+  {
+   "list": "UN",
+   "month": "2011-03",
+   "designated": 6
+  },
+  {
+   "list": "UN",
+   "month": "2011-06",
+   "designated": 2
+  },
+  {
+   "list": "UN",
+   "month": "2011-07",
+   "designated": 6
+  },
+  {
+   "list": "UN",
+   "month": "2011-08",
+   "designated": 2
+  },
+  {
+   "list": "UN",
+   "month": "2011-09",
+   "designated": 1
+  },
+  {
+   "list": "UN",
+   "month": "2011-10",
+   "designated": 5
+  },
+  {
+   "list": "UN",
+   "month": "2011-11",
+   "designated": 1
+  },
+  {
+   "list": "UN",
+   "month": "2012-01",
+   "designated": 6
+  },
+  {
+   "list": "UN",
+   "month": "2012-03",
+   "designated": 7
+  },
+  {
+   "list": "UN",
+   "month": "2012-04",
+   "designated": 3
+  },
+  {
+   "list": "UN",
+   "month": "2012-05",
+   "designated": 8
+  },
+  {
+   "list": "UN",
+   "month": "2012-06",
+   "designated": 5
+  },
+  {
+   "list": "UN",
+   "month": "2012-07",
+   "designated": 6
+  },
+  {
+   "list": "UN",
+   "month": "2012-08",
+   "designated": 1
+  },
+  {
+   "list": "UN",
+   "month": "2012-10",
+   "designated": 1
+  },
+  {
+   "list": "UN",
+   "month": "2012-11",
+   "designated": 7
+  },
+  {
+   "list": "UN",
+   "month": "2012-12",
+   "designated": 7
+  },
+  {
+   "list": "UN",
+   "month": "2013-01",
+   "designated": 10
+  },
+  {
+   "list": "UN",
+   "month": "2013-02",
+   "designated": 5
+  },
+  {
+   "list": "UN",
+   "month": "2013-03",
+   "designated": 6
+  },
+  {
+   "list": "UN",
+   "month": "2013-04",
+   "designated": 1
+  },
+  {
+   "list": "UN",
+   "month": "2013-10",
+   "designated": 3
+  },
+  {
+   "list": "UN",
+   "month": "2013-11",
+   "designated": 1
+  },
+  {
+   "list": "UN",
+   "month": "2014-01",
+   "designated": 1
+  },
+  {
+   "list": "UN",
+   "month": "2014-03",
+   "designated": 1
+  },
+  {
+   "list": "UN",
+   "month": "2014-05",
+   "designated": 3
+  },
+  {
+   "list": "UN",
+   "month": "2014-06",
+   "designated": 6
+  },
+  {
+   "list": "UN",
+   "month": "2014-07",
+   "designated": 4
+  },
+  {
+   "list": "UN",
+   "month": "2014-08",
+   "designated": 6
+  },
+  {
+   "list": "UN",
+   "month": "2014-09",
+   "designated": 16
+  },
+  {
+   "list": "UN",
+   "month": "2014-11",
+   "designated": 4
+  },
+  {
+   "list": "UN",
+   "month": "2015-01",
+   "designated": 3
+  },
+  {
+   "list": "UN",
+   "month": "2015-03",
+   "designated": 6
+  },
+  {
+   "list": "UN",
+   "month": "2015-04",
+   "designated": 3
+  },
+  {
+   "list": "UN",
+   "month": "2015-07",
+   "designated": 6
+  },
+  {
+   "list": "UN",
+   "month": "2015-08",
+   "designated": 4
+  },
+  {
+   "list": "UN",
+   "month": "2015-09",
+   "designated": 16
+  },
+  {
+   "list": "UN",
+   "month": "2015-10",
+   "designated": 6
+  },
+  {
+   "list": "UN",
+   "month": "2015-11",
+   "designated": 1
+  },
+  {
+   "list": "UN",
+   "month": "2015-12",
+   "designated": 2
+  },
+  {
+   "list": "UN",
+   "month": "2016-02",
+   "designated": 12
+  },
+  {
+   "list": "UN",
+   "month": "2016-03",
+   "designated": 30
+  },
+  {
+   "list": "UN",
+   "month": "2016-04",
+   "designated": 3
+  },
+  {
+   "list": "UN",
+   "month": "2016-08",
+   "designated": 4
+  },
+  {
+   "list": "UN",
+   "month": "2016-11",
+   "designated": 21
+  },
+  {
+   "list": "UN",
+   "month": "2016-12",
+   "designated": 1
+  },
+  {
+   "list": "UN",
+   "month": "2017-02",
+   "designated": 1
+  },
+  {
+   "list": "UN",
+   "month": "2017-05",
+   "designated": 1
+  },
+  {
+   "list": "UN",
+   "month": "2017-06",
+   "designated": 19
+  },
+  {
+   "list": "UN",
+   "month": "2017-07",
+   "designated": 11
+  },
+  {
+   "list": "UN",
+   "month": "2017-08",
+   "designated": 14
+  },
+  {
+   "list": "UN",
+   "month": "2017-09",
+   "designated": 4
+  },
+  {
+   "list": "UN",
+   "month": "2017-12",
+   "designated": 17
+  },
+  {
+   "list": "UN",
+   "month": "2018-02",
+   "designated": 4
+  },
+  {
+   "list": "UN",
+   "month": "2018-03",
+   "designated": 28
+  },
+  {
+   "list": "UN",
+   "month": "2018-06",
+   "designated": 8
+  },
+  {
+   "list": "UN",
+   "month": "2018-07",
+   "designated": 2
+  },
+  {
+   "list": "UN",
+   "month": "2018-08",
+   "designated": 4
+  },
+  {
+   "list": "UN",
+   "month": "2018-09",
+   "designated": 1
+  },
+  {
+   "list": "UN",
+   "month": "2018-10",
+   "designated": 2
+  },
+  {
+   "list": "UN",
+   "month": "2018-11",
+   "designated": 2
+  },
+  {
+   "list": "UN",
+   "month": "2019-02",
+   "designated": 1
+  },
+  {
+   "list": "UN",
+   "month": "2019-03",
+   "designated": 1
+  },
+  {
+   "list": "UN",
+   "month": "2019-05",
+   "designated": 2
+  },
+  {
+   "list": "UN",
+   "month": "2019-08",
+   "designated": 2
+  },
+  {
+   "list": "UN",
+   "month": "2020-02",
+   "designated": 4
+  },
+  {
+   "list": "UN",
+   "month": "2020-03",
+   "designated": 3
+  },
+  {
+   "list": "UN",
+   "month": "2020-04",
+   "designated": 1
+  },
+  {
+   "list": "UN",
+   "month": "2020-05",
+   "designated": 1
+  },
+  {
+   "list": "UN",
+   "month": "2020-07",
+   "designated": 1
+  },
+  {
+   "list": "UN",
+   "month": "2020-08",
+   "designated": 1
+  },
+  {
+   "list": "UN",
+   "month": "2020-10",
+   "designated": 1
+  },
+  {
+   "list": "UN",
+   "month": "2021-02",
+   "designated": 4
+  },
+  {
+   "list": "UN",
+   "month": "2021-06",
+   "designated": 1
+  },
+  {
+   "list": "UN",
+   "month": "2021-10",
+   "designated": 1
+  },
+  {
+   "list": "UN",
+   "month": "2021-11",
+   "designated": 4
+  },
+  {
+   "list": "UN",
+   "month": "2021-12",
+   "designated": 4
+  },
+  {
+   "list": "UN",
+   "month": "2022-02",
+   "designated": 2
+  },
+  {
+   "list": "UN",
+   "month": "2022-03",
+   "designated": 1
+  },
+  {
+   "list": "UN",
+   "month": "2022-09",
+   "designated": 2
+  },
+  {
+   "list": "UN",
+   "month": "2022-10",
+   "designated": 2
+  },
+  {
+   "list": "UN",
+   "month": "2023-01",
+   "designated": 1
+  },
+  {
+   "list": "UN",
+   "month": "2023-04",
+   "designated": 2
+  },
+  {
+   "list": "UN",
+   "month": "2023-05",
+   "designated": 1
+  },
+  {
+   "list": "UN",
+   "month": "2023-10",
+   "designated": 2
+  },
+  {
+   "list": "UN",
+   "month": "2023-12",
+   "designated": 4
+  },
+  {
+   "list": "UN",
+   "month": "2024-02",
+   "designated": 6
+  },
+  {
+   "list": "UN",
+   "month": "2024-05",
+   "designated": 3
+  },
+  {
+   "list": "UN",
+   "month": "2024-09",
+   "designated": 2
+  },
+  {
+   "list": "UN",
+   "month": "2024-11",
+   "designated": 2
+  },
+  {
+   "list": "UN",
+   "month": "2025-06",
+   "designated": 1
+  },
+  {
+   "list": "UN",
+   "month": "2025-07",
+   "designated": 2
+  },
+  {
+   "list": "UN",
+   "month": "2025-10",
+   "designated": 2
+  },
+  {
+   "list": "UN",
+   "month": "2026-02",
+   "designated": 4
+  },
+  {
+   "list": "UN",
+   "month": "2026-03",
+   "designated": 3
+  },
+  {
+   "list": "UN",
+   "month": "2026-04",
+   "designated": 4
+  },
+  {
+   "list": "UN",
+   "month": "2026-07",
+   "designated": 9
+  },
+  {
+   "list": "UN",
+   "month": "2026-11",
+   "designated": 1
+  }
+ ],
+ "countries": [
+  {
+   "list": "US OFAC SDN",
+   "country": "Russia",
+   "targets": 1668
+  },
+  {
+   "list": "US OFAC SDN",
+   "country": "Iran",
+   "targets": 729
+  },
+  {
+   "list": "US OFAC SDN",
+   "country": "Mexico",
+   "targets": 537
+  },
+  {
+   "list": "US OFAC SDN",
+   "country": "Iraq",
+   "targets": 183
+  },
+  {
+   "list": "US OFAC SDN",
+   "country": "Lebanon",
+   "targets": 158
+  },
+  {
+   "list": "US OFAC SDN",
+   "country": "China",
+   "targets": 153
+  },
+  {
+   "list": "US OFAC SDN",
+   "country": "North Korea",
+   "targets": 141
+  },
+  {
+   "list": "US OFAC SDN",
+   "country": "Belarus",
+   "targets": 140
+  },
+  {
+   "list": "US OFAC SDN",
+   "country": "Syria",
+   "targets": 135
+  },
+  {
+   "list": "US OFAC SDN",
+   "country": "Venezuela",
+   "targets": 99
+  },
+  {
+   "list": "US OFAC SDN",
+   "country": "Myanmar",
+   "targets": 90
+  },
+  {
+   "list": "US OFAC SDN",
+   "country": "Ukraine",
+   "targets": 81
+  },
+  {
+   "list": "US OFAC SDN",
+   "country": "Yemen",
+   "targets": 79
+  },
+  {
+   "list": "US OFAC SDN",
+   "country": "India",
+   "targets": 75
+  },
+  {
+   "list": "US OFAC SDN",
+   "country": "Colombia",
+   "targets": 69
+  },
+  {
+   "list": "US OFAC non-SDN",
+   "country": "Hong Kong",
+   "targets": 8
+  },
+  {
+   "list": "US OFAC non-SDN",
+   "country": "China",
+   "targets": 8
+  },
+  {
+   "list": "US OFAC non-SDN",
+   "country": "Palestinian",
+   "targets": 1
+  },
+  {
+   "list": "US OFAC non-SDN",
+   "country": "Haiti",
+   "targets": 1
+  },
+  {
+   "list": "UK",
+   "country": "Russia",
+   "targets": 1257
+  },
+  {
+   "list": "UK",
+   "country": "Iran",
+   "targets": 181
+  },
+  {
+   "list": "UK",
+   "country": "Syria",
+   "targets": 178
+  },
+  {
+   "list": "UK",
+   "country": "Belarus",
+   "targets": 149
+  },
+  {
+   "list": "UK",
+   "country": "Afghanistan",
+   "targets": 132
+  },
+  {
+   "list": "UK",
+   "country": "North Korea",
+   "targets": 107
+  },
+  {
+   "list": "UK",
+   "country": "Ukraine",
+   "targets": 105
+  },
+  {
+   "list": "UK",
+   "country": "Iraq",
+   "targets": 92
+  },
+  {
+   "list": "UK",
+   "country": "Venezuela",
+   "targets": 47
+  },
+  {
+   "list": "UK",
+   "country": "Myanmar",
+   "targets": 45
+  },
+  {
+   "list": "UK",
+   "country": "Saudi Arabia",
+   "targets": 33
+  },
+  {
+   "list": "UK",
+   "country": "Congo (Democratic Republic)",
+   "targets": 33
+  },
+  {
+   "list": "UK",
+   "country": "Sudan",
+   "targets": 29
+  },
+  {
+   "list": "UK",
+   "country": "Israel",
+   "targets": 27
+  },
+  {
+   "list": "UK",
+   "country": "Indonesia",
+   "targets": 24
+  },
+  {
+   "list": "UN",
+   "country": "Afghanistan",
+   "targets": 131
+  },
+  {
+   "list": "UN",
+   "country": "Iraq",
+   "targets": 81
+  },
+  {
+   "list": "UN",
+   "country": "North Korea",
+   "targets": 79
+  },
+  {
+   "list": "UN",
+   "country": "DR Congo",
+   "targets": 25
+  },
+  {
+   "list": "UN",
+   "country": "Indonesia",
+   "targets": 23
+  },
+  {
+   "list": "UN",
+   "country": "Tunisia",
+   "targets": 21
+  },
+  {
+   "list": "UN",
+   "country": "Algeria",
+   "targets": 17
+  },
+  {
+   "list": "UN",
+   "country": "Yemen",
+   "targets": 16
+  },
+  {
+   "list": "UN",
+   "country": "Philippines",
+   "targets": 15
+  },
+  {
+   "list": "UN",
+   "country": "Rwanda",
+   "targets": 14
+  },
+  {
+   "list": "UN",
+   "country": "Libya",
+   "targets": 14
+  },
+  {
+   "list": "UN",
+   "country": "Egypt",
+   "targets": 13
+  },
+  {
+   "list": "UN",
+   "country": "Somalia",
+   "targets": 13
+  },
+  {
+   "list": "UN",
+   "country": "Pakistan",
+   "targets": 13
+  },
+  {
+   "list": "UN",
+   "country": "Saudi Arabia",
+   "targets": 12
+  }
+ ],
+ "ofac_publications": [
+  {
+   "id": 153,
+   "published": "2024-01-08T15:35:12",
+   "month": "2024-01"
+  },
+  {
+   "id": 154,
+   "published": "2024-01-08T16:05:55",
+   "month": "2024-01"
+  },
+  {
+   "id": 155,
+   "published": "2024-01-08T16:20:58",
+   "month": "2024-01"
+  },
+  {
+   "id": 156,
+   "published": "2024-01-08T16:37:41",
+   "month": "2024-01"
+  },
+  {
+   "id": 157,
+   "published": "2024-01-08T16:57:52",
+   "month": "2024-01"
+  },
+  {
+   "id": 158,
+   "published": "2024-01-08T17:05:39",
+   "month": "2024-01"
+  },
+  {
+   "id": 159,
+   "published": "2024-01-08T17:18:15",
+   "month": "2024-01"
+  },
+  {
+   "id": 160,
+   "published": "2024-01-09T09:48:43",
+   "month": "2024-01"
+  },
+  {
+   "id": 161,
+   "published": "2024-01-09T10:13:30",
+   "month": "2024-01"
+  },
+  {
+   "id": 162,
+   "published": "2024-01-09T10:26:45",
+   "month": "2024-01"
+  },
+  {
+   "id": 163,
+   "published": "2024-01-09T11:01:38",
+   "month": "2024-01"
+  },
+  {
+   "id": 164,
+   "published": "2024-01-09T12:27:40",
+   "month": "2024-01"
+  },
+  {
+   "id": 165,
+   "published": "2024-01-09T13:25:23",
+   "month": "2024-01"
+  },
+  {
+   "id": 166,
+   "published": "2024-01-09T14:05:29",
+   "month": "2024-01"
+  },
+  {
+   "id": 167,
+   "published": "2024-01-09T14:21:37",
+   "month": "2024-01"
+  },
+  {
+   "id": 168,
+   "published": "2024-01-09T14:40:54",
+   "month": "2024-01"
+  },
+  {
+   "id": 169,
+   "published": "2024-01-09T14:49:38",
+   "month": "2024-01"
+  },
+  {
+   "id": 170,
+   "published": "2024-01-09T15:04:20",
+   "month": "2024-01"
+  },
+  {
+   "id": 171,
+   "published": "2024-01-09T15:20:00",
+   "month": "2024-01"
+  },
+  {
+   "id": 172,
+   "published": "2024-01-09T15:35:36",
+   "month": "2024-01"
+  },
+  {
+   "id": 173,
+   "published": "2024-01-09T16:14:31",
+   "month": "2024-01"
+  },
+  {
+   "id": 174,
+   "published": "2024-01-09T16:31:12",
+   "month": "2024-01"
+  },
+  {
+   "id": 175,
+   "published": "2024-01-10T09:56:11",
+   "month": "2024-01"
+  },
+  {
+   "id": 176,
+   "published": "2024-01-10T10:07:38",
+   "month": "2024-01"
+  },
+  {
+   "id": 177,
+   "published": "2024-01-10T10:42:03",
+   "month": "2024-01"
+  },
+  {
+   "id": 178,
+   "published": "2024-01-10T10:51:47",
+   "month": "2024-01"
+  },
+  {
+   "id": 179,
+   "published": "2024-01-10T11:24:09",
+   "month": "2024-01"
+  },
+  {
+   "id": 180,
+   "published": "2024-01-10T11:39:44",
+   "month": "2024-01"
+  },
+  {
+   "id": 181,
+   "published": "2024-01-11T11:52:45",
+   "month": "2024-01"
+  },
+  {
+   "id": 182,
+   "published": "2024-01-12T12:35:47",
+   "month": "2024-01"
+  },
+  {
+   "id": 183,
+   "published": "2024-01-17T11:02:21",
+   "month": "2024-01"
+  },
+  {
+   "id": 184,
+   "published": "2024-01-19T09:25:59",
+   "month": "2024-01"
+  },
+  {
+   "id": 185,
+   "published": "2024-01-22T10:01:08",
+   "month": "2024-01"
+  },
+  {
+   "id": 186,
+   "published": "2024-01-23T10:35:36",
+   "month": "2024-01"
+  },
+  {
+   "id": 192,
+   "published": "2024-02-05T11:43:14",
+   "month": "2024-02"
+  },
+  {
+   "id": 195,
+   "published": "2024-02-05T12:19:39",
+   "month": "2024-02"
+  },
+  {
+   "id": 196,
+   "published": "2024-02-05T12:27:53",
+   "month": "2024-02"
+  },
+  {
+   "id": 197,
+   "published": "2024-02-05T12:38:43",
+   "month": "2024-02"
+  },
+  {
+   "id": 198,
+   "published": "2024-02-05T12:47:20",
+   "month": "2024-02"
+  },
+  {
+   "id": 201,
+   "published": "2024-03-07T15:46:35",
+   "month": "2024-03"
+  },
+  {
+   "id": 202,
+   "published": "2024-03-12T10:57:38",
+   "month": "2024-03"
+  },
+  {
+   "id": 203,
+   "published": "2024-03-12T11:12:02",
+   "month": "2024-03"
+  },
+  {
+   "id": 204,
+   "published": "2024-03-12T11:30:48",
+   "month": "2024-03"
+  },
+  {
+   "id": 205,
+   "published": "2024-03-12T11:43:10",
+   "month": "2024-03"
+  },
+  {
+   "id": 206,
+   "published": "2024-03-12T12:15:52",
+   "month": "2024-03"
+  },
+  {
+   "id": 207,
+   "published": "2024-03-12T12:32:56",
+   "month": "2024-03"
+  },
+  {
+   "id": 208,
+   "published": "2024-03-12T12:41:52",
+   "month": "2024-03"
+  },
+  {
+   "id": 209,
+   "published": "2024-03-12T13:06:41",
+   "month": "2024-03"
+  },
+  {
+   "id": 210,
+   "published": "2024-03-13T09:57:22",
+   "month": "2024-03"
+  },
+  {
+   "id": 211,
+   "published": "2024-03-13T10:22:19",
+   "month": "2024-03"
+  },
+  {
+   "id": 212,
+   "published": "2024-03-13T11:17:37",
+   "month": "2024-03"
+  },
+  {
+   "id": 213,
+   "published": "2024-03-13T12:08:48",
+   "month": "2024-03"
+  },
+  {
+   "id": 214,
+   "published": "2024-03-13T13:05:48",
+   "month": "2024-03"
+  },
+  {
+   "id": 215,
+   "published": "2024-03-13T14:17:11",
+   "month": "2024-03"
+  },
+  {
+   "id": 216,
+   "published": "2024-03-13T14:45:48",
+   "month": "2024-03"
+  },
+  {
+   "id": 217,
+   "published": "2024-03-13T15:02:27",
+   "month": "2024-03"
+  },
+  {
+   "id": 218,
+   "published": "2024-03-13T15:42:10",
+   "month": "2024-03"
+  },
+  {
+   "id": 220,
+   "published": "2024-03-19T13:32:36",
+   "month": "2024-03"
+  },
+  {
+   "id": 221,
+   "published": "2024-03-19T15:49:36",
+   "month": "2024-03"
+  },
+  {
+   "id": 223,
+   "published": "2024-03-20T10:35:25",
+   "month": "2024-03"
+  },
+  {
+   "id": 224,
+   "published": "2024-03-22T09:17:22",
+   "month": "2024-03"
+  },
+  {
+   "id": 225,
+   "published": "2024-03-22T12:11:29",
+   "month": "2024-03"
+  },
+  {
+   "id": 226,
+   "published": "2024-03-25T11:44:04",
+   "month": "2024-03"
+  },
+  {
+   "id": 227,
+   "published": "2024-03-26T10:23:49",
+   "month": "2024-03"
+  },
+  {
+   "id": 229,
+   "published": "2024-03-27T13:38:56",
+   "month": "2024-03"
+  },
+  {
+   "id": 230,
+   "published": "2024-03-27T14:52:00",
+   "month": "2024-03"
+  },
+  {
+   "id": 231,
+   "published": "2024-04-02T15:29:40",
+   "month": "2024-04"
+  },
+  {
+   "id": 232,
+   "published": "2024-04-04T10:31:31",
+   "month": "2024-04"
+  },
+  {
+   "id": 233,
+   "published": "2024-04-12T10:30:12",
+   "month": "2024-04"
+  },
+  {
+   "id": 234,
+   "published": "2024-04-15T14:24:24",
+   "month": "2024-04"
+  },
+  {
+   "id": 235,
+   "published": "2024-04-18T12:14:19",
+   "month": "2024-04"
+  },
+  {
+   "id": 236,
+   "published": "2024-04-19T09:42:32",
+   "month": "2024-04"
+  },
+  {
+   "id": 237,
+   "published": "2024-04-23T13:43:52",
+   "month": "2024-04"
+  },
+  {
+   "id": 238,
+   "published": "2024-04-25T10:39:43",
+   "month": "2024-04"
+  },
+  {
+   "id": 239,
+   "published": "2024-04-26T10:15:44",
+   "month": "2024-04"
+  },
+  {
+   "id": 240,
+   "published": "2024-05-01T13:26:17",
+   "month": "2024-05"
+  },
+  {
+   "id": 241,
+   "published": "2024-05-02T10:07:00",
+   "month": "2024-05"
+  },
+  {
+   "id": 243,
+   "published": "2024-05-03T11:27:49",
+   "month": "2024-05"
+  },
+  {
+   "id": 244,
+   "published": "2024-05-06T10:06:18",
+   "month": "2024-05"
+  },
+  {
+   "id": 245,
+   "published": "2024-05-07T09:44:44",
+   "month": "2024-05"
+  },
+  {
+   "id": 247,
+   "published": "2024-05-14T10:00:07",
+   "month": "2024-05"
+  },
+  {
+   "id": 248,
+   "published": "2024-05-15T10:40:52",
+   "month": "2024-05"
+  },
+  {
+   "id": 249,
+   "published": "2024-05-16T10:45:01",
+   "month": "2024-05"
+  },
+  {
+   "id": 252,
+   "published": "2024-05-24T10:05:08",
+   "month": "2024-05"
+  },
+  {
+   "id": 254,
+   "published": "2024-05-28T13:34:15",
+   "month": "2024-05"
+  },
+  {
+   "id": 256,
+   "published": "2024-05-30T10:14:38",
+   "month": "2024-05"
+  },
+  {
+   "id": 257,
+   "published": "2024-05-31T10:01:29",
+   "month": "2024-05"
+  },
+  {
+   "id": 260,
+   "published": "2024-06-06T10:37:28",
+   "month": "2024-06"
+  },
+  {
+   "id": 261,
+   "published": "2024-06-07T10:03:03",
+   "month": "2024-06"
+  },
+  {
+   "id": 263,
+   "published": "2024-06-10T10:00:41",
+   "month": "2024-06"
+  },
+  {
+   "id": 265,
+   "published": "2024-06-11T10:01:44",
+   "month": "2024-06"
+  },
+  {
+   "id": 267,
+   "published": "2024-06-12T10:14:22",
+   "month": "2024-06"
+  },
+  {
+   "id": 268,
+   "published": "2024-06-14T09:03:26",
+   "month": "2024-06"
+  },
+  {
+   "id": 269,
+   "published": "2024-06-17T10:04:06",
+   "month": "2024-06"
+  },
+  {
+   "id": 270,
+   "published": "2024-06-18T10:06:17",
+   "month": "2024-06"
+  },
+  {
+   "id": 271,
+   "published": "2024-06-20T10:01:01",
+   "month": "2024-06"
+  },
+  {
+   "id": 272,
+   "published": "2024-06-21T10:09:11",
+   "month": "2024-06"
+  },
+  {
+   "id": 273,
+   "published": "2024-06-25T10:01:26",
+   "month": "2024-06"
+  },
+  {
+   "id": 274,
+   "published": "2024-06-27T14:06:44",
+   "month": "2024-06"
+  },
+  {
+   "id": 275,
+   "published": "2024-07-01T10:03:01",
+   "month": "2024-07"
+  },
+  {
+   "id": 278,
+   "published": "2024-07-03T09:54:13",
+   "month": "2024-07"
+  },
+  {
+   "id": 279,
+   "published": "2024-07-08T10:02:59",
+   "month": "2024-07"
+  },
+  {
+   "id": 283,
+   "published": "2024-07-11T10:01:41",
+   "month": "2024-07"
+  },
+  {
+   "id": 285,
+   "published": "2024-07-12T10:06:26",
+   "month": "2024-07"
+  },
+  {
+   "id": 287,
+   "published": "2024-07-15T16:05:27",
+   "month": "2024-07"
+  },
+  {
+   "id": 288,
+   "published": "2024-07-16T10:02:34",
+   "month": "2024-07"
+  },
+  {
+   "id": 289,
+   "published": "2024-07-18T10:08:28",
+   "month": "2024-07"
+  },
+  {
+   "id": 290,
+   "published": "2024-07-19T10:02:25",
+   "month": "2024-07"
+  },
+  {
+   "id": 291,
+   "published": "2024-07-23T11:35:36",
+   "month": "2024-07"
+  },
+  {
+   "id": 292,
+   "published": "2024-07-24T11:01:20",
+   "month": "2024-07"
+  },
+  {
+   "id": 293,
+   "published": "2024-07-25T14:00:56",
+   "month": "2024-07"
+  },
+  {
+   "id": 297,
+   "published": "2024-07-30T11:34:15",
+   "month": "2024-07"
+  },
+  {
+   "id": 298,
+   "published": "2024-07-31T10:02:13",
+   "month": "2024-07"
+  },
+  {
+   "id": 301,
+   "published": "2024-08-06T10:03:27",
+   "month": "2024-08"
+  },
+  {
+   "id": 302,
+   "published": "2024-08-09T10:02:30",
+   "month": "2024-08"
+  },
+  {
+   "id": 304,
+   "published": "2024-08-15T10:01:22",
+   "month": "2024-08"
+  },
+  {
+   "id": 305,
+   "published": "2024-08-20T10:05:23",
+   "month": "2024-08"
+  },
+  {
+   "id": 309,
+   "published": "2024-08-23T10:23:36",
+   "month": "2024-08"
+  },
+  {
+   "id": 311,
+   "published": "2024-08-28T10:11:51",
+   "month": "2024-08"
+  },
+  {
+   "id": 314,
+   "published": "2024-09-04T13:40:51",
+   "month": "2024-09"
+  },
+  {
+   "id": 316,
+   "published": "2024-09-05T13:33:24",
+   "month": "2024-09"
+  },
+  {
+   "id": 321,
+   "published": "2024-09-10T11:39:21",
+   "month": "2024-09"
+  },
+  {
+   "id": 326,
+   "published": "2024-09-11T10:16:15",
+   "month": "2024-09"
+  },
+  {
+   "id": 329,
+   "published": "2024-09-12T10:03:06",
+   "month": "2024-09"
+  },
+  {
+   "id": 330,
+   "published": "2024-09-13T13:58:40",
+   "month": "2024-09"
+  },
+  {
+   "id": 333,
+   "published": "2024-09-16T10:16:12",
+   "month": "2024-09"
+  },
+  {
+   "id": 335,
+   "published": "2024-09-18T10:05:53",
+   "month": "2024-09"
+  },
+  {
+   "id": 337,
+   "published": "2024-09-19T10:02:01",
+   "month": "2024-09"
+  },
+  {
+   "id": 343,
+   "published": "2024-09-24T10:04:25",
+   "month": "2024-09"
+  },
+  {
+   "id": 344,
+   "published": "2024-09-25T13:08:06",
+   "month": "2024-09"
+  },
+  {
+   "id": 346,
+   "published": "2024-09-26T10:01:13",
+   "month": "2024-09"
+  },
+  {
+   "id": 348,
+   "published": "2024-09-27T11:37:17",
+   "month": "2024-09"
+  },
+  {
+   "id": 354,
+   "published": "2024-09-30T11:21:51",
+   "month": "2024-09"
+  },
+  {
+   "id": 355,
+   "published": "2024-09-30T11:33:53",
+   "month": "2024-09"
+  },
+  {
+   "id": 356,
+   "published": "2024-10-01T09:34:01",
+   "month": "2024-10"
+  },
+  {
+   "id": 359,
+   "published": "2024-10-02T10:01:34",
+   "month": "2024-10"
+  },
+  {
+   "id": 363,
+   "published": "2024-10-07T10:02:03",
+   "month": "2024-10"
+  },
+  {
+   "id": 365,
+   "published": "2024-10-08T10:03:42",
+   "month": "2024-10"
+  },
+  {
+   "id": 369,
+   "published": "2024-10-11T13:57:30",
+   "month": "2024-10"
+  },
+  {
+   "id": 371,
+   "published": "2024-10-15T10:02:46",
+   "month": "2024-10"
+  },
+  {
+   "id": 373,
+   "published": "2024-10-16T10:09:35",
+   "month": "2024-10"
+  },
+  {
+   "id": 375,
+   "published": "2024-10-17T10:02:15",
+   "month": "2024-10"
+  },
+  {
+   "id": 379,
+   "published": "2024-10-23T10:09:58",
+   "month": "2024-10"
+  },
+  {
+   "id": 381,
+   "published": "2024-10-24T10:04:46",
+   "month": "2024-10"
+  },
+  {
+   "id": 387,
+   "published": "2024-10-30T10:04:34",
+   "month": "2024-10"
+  },
+  {
+   "id": 389,
+   "published": "2024-10-31T10:06:02",
+   "month": "2024-10"
+  },
+  {
+   "id": 391,
+   "published": "2024-11-06T11:01:20",
+   "month": "2024-11"
+  },
+  {
+   "id": 394,
+   "published": "2024-11-12T10:01:21",
+   "month": "2024-11"
+  },
+  {
+   "id": 403,
+   "published": "2024-11-14T11:01:54",
+   "month": "2024-11"
+  },
+  {
+   "id": 405,
+   "published": "2024-11-18T10:05:02",
+   "month": "2024-11"
+  },
+  {
+   "id": 407,
+   "published": "2024-11-19T10:03:00",
+   "month": "2024-11"
+  },
+  {
+   "id": 416,
+   "published": "2024-11-21T10:06:25",
+   "month": "2024-11"
+  },
+  {
+   "id": 418,
+   "published": "2024-11-26T10:02:19",
+   "month": "2024-11"
+  },
+  {
+   "id": 420,
+   "published": "2024-11-27T10:01:39",
+   "month": "2024-11"
+  },
+  {
+   "id": 422,
+   "published": "2024-12-02T10:03:32",
+   "month": "2024-12"
+  },
+  {
+   "id": 424,
+   "published": "2024-12-03T10:01:22",
+   "month": "2024-12"
+  },
+  {
+   "id": 428,
+   "published": "2024-12-04T10:01:26",
+   "month": "2024-12"
+  },
+  {
+   "id": 444,
+   "published": "2024-12-09T10:02:59",
+   "month": "2024-12"
+  },
+  {
+   "id": 447,
+   "published": "2024-12-10T10:02:36",
+   "month": "2024-12"
+  },
+  {
+   "id": 453,
+   "published": "2024-12-11T11:30:42",
+   "month": "2024-12"
+  },
+  {
+   "id": 460,
+   "published": "2024-12-16T10:05:51",
+   "month": "2024-12"
+  },
+  {
+   "id": 464,
+   "published": "2024-12-17T10:03:20",
+   "month": "2024-12"
+  },
+  {
+   "id": 468,
+   "published": "2024-12-18T10:03:30",
+   "month": "2024-12"
+  },
+  {
+   "id": 470,
+   "published": "2024-12-19T11:34:41",
+   "month": "2024-12"
+  },
+  {
+   "id": 472,
+   "published": "2024-12-27T10:54:13",
+   "month": "2024-12"
+  },
+  {
+   "id": 474,
+   "published": "2024-12-31T10:04:12",
+   "month": "2024-12"
+  },
+  {
+   "id": 478,
+   "published": "2025-01-03T10:01:16",
+   "month": "2025-01"
+  },
+  {
+   "id": 482,
+   "published": "2025-01-07T10:03:49",
+   "month": "2025-01"
+  },
+  {
+   "id": 490,
+   "published": "2025-01-10T09:51:46",
+   "month": "2025-01"
+  },
+  {
+   "id": 511,
+   "published": "2025-01-13T10:05:17",
+   "month": "2025-01"
+  },
+  {
+   "id": 548,
+   "published": "2025-01-15T10:02:34",
+   "month": "2025-01"
+  },
+  {
+   "id": 608,
+   "published": "2025-01-16T12:30:15",
+   "month": "2025-01"
+  },
+  {
+   "id": 609,
+   "published": "2025-01-17T12:33:03",
+   "month": "2025-01"
+  },
+  {
+   "id": 610,
+   "published": "2025-01-24T10:01:06",
+   "month": "2025-01"
+  },
+  {
+   "id": 611,
+   "published": "2025-02-06T10:07:02",
+   "month": "2025-02"
+  },
+  {
+   "id": 612,
+   "published": "2025-02-11T07:42:33",
+   "month": "2025-02"
+  },
+  {
+   "id": 613,
+   "published": "2025-02-13T10:02:10",
+   "month": "2025-02"
+  },
+  {
+   "id": 618,
+   "published": "2025-02-20T10:03:54",
+   "month": "2025-02"
+  },
+  {
+   "id": 619,
+   "published": "2025-02-24T10:03:40",
+   "month": "2025-02"
+  },
+  {
+   "id": 620,
+   "published": "2025-02-26T10:02:19",
+   "month": "2025-02"
+  },
+  {
+   "id": 621,
+   "published": "2025-03-04T10:02:52",
+   "month": "2025-03"
+  },
+  {
+   "id": 622,
+   "published": "2025-03-05T10:04:57",
+   "month": "2025-03"
+  },
+  {
+   "id": 625,
+   "published": "2025-03-12T10:02:45",
+   "month": "2025-03"
+  },
+  {
+   "id": 627,
+   "published": "2025-03-13T10:01:19",
+   "month": "2025-03"
+  },
+  {
+   "id": 628,
+   "published": "2025-03-18T10:04:19",
+   "month": "2025-03"
+  },
+  {
+   "id": 631,
+   "published": "2025-03-20T10:01:27",
+   "month": "2025-03"
+  },
+  {
+   "id": 632,
+   "published": "2025-03-21T10:05:07",
+   "month": "2025-03"
+  },
+  {
+   "id": 634,
+   "published": "2025-03-25T10:01:28",
+   "month": "2025-03"
+  },
+  {
+   "id": 637,
+   "published": "2025-03-28T10:09:58",
+   "month": "2025-03"
+  },
+  {
+   "id": 638,
+   "published": "2025-03-31T12:46:00",
+   "month": "2025-03"
+  },
+  {
+   "id": 639,
+   "published": "2025-04-01T10:01:10",
+   "month": "2025-04"
+  },
+  {
+   "id": 640,
+   "published": "2025-04-02T09:45:49",
+   "month": "2025-04"
+  },
+  {
+   "id": 642,
+   "published": "2025-04-09T10:32:37",
+   "month": "2025-04"
+  },
+  {
+   "id": 643,
+   "published": "2025-04-10T14:33:10",
+   "month": "2025-04"
+  },
+  {
+   "id": 644,
+   "published": "2025-04-15T14:30:44",
+   "month": "2025-04"
+  },
+  {
+   "id": 645,
+   "published": "2025-04-16T09:56:07",
+   "month": "2025-04"
+  },
+  {
+   "id": 646,
+   "published": "2025-04-17T10:00:25",
+   "month": "2025-04"
+  },
+  {
+   "id": 649,
+   "published": "2025-04-22T09:59:53",
+   "month": "2025-04"
+  },
+  {
+   "id": 650,
+   "published": "2025-04-28T10:00:34",
+   "month": "2025-04"
+  },
+  {
+   "id": 652,
+   "published": "2025-04-29T12:34:18",
+   "month": "2025-04"
+  },
+  {
+   "id": 655,
+   "published": "2025-04-30T10:02:17",
+   "month": "2025-04"
+  },
+  {
+   "id": 656,
+   "published": "2025-05-01T10:01:12",
+   "month": "2025-05"
+  },
+  {
+   "id": 657,
+   "published": "2025-05-02T10:00:08",
+   "month": "2025-05"
+  },
+  {
+   "id": 661,
+   "published": "2025-05-05T10:02:02",
+   "month": "2025-05"
+  },
+  {
+   "id": 662,
+   "published": "2025-05-08T09:59:17",
+   "month": "2025-05"
+  },
+  {
+   "id": 664,
+   "published": "2025-05-12T10:31:43",
+   "month": "2025-05"
+  },
+  {
+   "id": 665,
+   "published": "2025-05-13T12:56:13",
+   "month": "2025-05"
+  },
+  {
+   "id": 666,
+   "published": "2025-05-14T14:17:22",
+   "month": "2025-05"
+  },
+  {
+   "id": 667,
+   "published": "2025-05-15T10:01:22",
+   "month": "2025-05"
+  },
+  {
+   "id": 668,
+   "published": "2025-05-21T10:03:26",
+   "month": "2025-05"
+  },
+  {
+   "id": 670,
+   "published": "2025-05-28T12:31:35",
+   "month": "2025-05"
+  },
+  {
+   "id": 672,
+   "published": "2025-05-29T09:59:27",
+   "month": "2025-05"
+  },
+  {
+   "id": 674,
+   "published": "2025-05-29T12:19:28",
+   "month": "2025-05"
+  },
+  {
+   "id": 676,
+   "published": "2025-06-05T15:33:21",
+   "month": "2025-06"
+  },
+  {
+   "id": 677,
+   "published": "2025-06-06T10:02:33",
+   "month": "2025-06"
+  },
+  {
+   "id": 680,
+   "published": "2025-06-09T12:31:52",
+   "month": "2025-06"
+  },
+  {
+   "id": 681,
+   "published": "2025-06-10T10:01:10",
+   "month": "2025-06"
+  },
+  {
+   "id": 682,
+   "published": "2025-06-12T14:30:23",
+   "month": "2025-06"
+  },
+  {
+   "id": 684,
+   "published": "2025-06-18T10:01:33",
+   "month": "2025-06"
+  },
+  {
+   "id": 685,
+   "published": "2025-06-20T10:03:07",
+   "month": "2025-06"
+  },
+  {
+   "id": 686,
+   "published": "2025-06-24T15:04:14",
+   "month": "2025-06"
+  },
+  {
+   "id": 700,
+   "published": "2025-06-30T16:48:36",
+   "month": "2025-06"
+  },
+  {
+   "id": 701,
+   "published": "2025-07-01T10:05:06",
+   "month": "2025-07"
+  },
+  {
+   "id": 702,
+   "published": "2025-07-03T10:10:48",
+   "month": "2025-07"
+  },
+  {
+   "id": 703,
+   "published": "2025-07-08T13:32:16",
+   "month": "2025-07"
+  },
+  {
+   "id": 704,
+   "published": "2025-07-09T10:00:50",
+   "month": "2025-07"
+  },
+  {
+   "id": 705,
+   "published": "2025-07-09T14:01:03",
+   "month": "2025-07"
+  },
+  {
+   "id": 707,
+   "published": "2025-07-17T10:16:52",
+   "month": "2025-07"
+  },
+  {
+   "id": 708,
+   "published": "2025-07-22T10:03:29",
+   "month": "2025-07"
+  },
+  {
+   "id": 709,
+   "published": "2025-07-24T14:30:56",
+   "month": "2025-07"
+  },
+  {
+   "id": 710,
+   "published": "2025-07-25T18:08:31",
+   "month": "2025-07"
+  },
+  {
+   "id": 711,
+   "published": "2025-07-30T12:03:22",
+   "month": "2025-07"
+  },
+  {
+   "id": 712,
+   "published": "2025-07-30T14:40:16",
+   "month": "2025-07"
+  },
+  {
+   "id": 719,
+   "published": "2025-07-31T14:33:03",
+   "month": "2025-07"
+  },
+  {
+   "id": 721,
+   "published": "2025-08-06T10:00:29",
+   "month": "2025-08"
+  },
+  {
+   "id": 722,
+   "published": "2025-08-07T13:34:21",
+   "month": "2025-08"
+  },
+  {
+   "id": 725,
+   "published": "2025-08-11T10:02:41",
+   "month": "2025-08"
+  },
+  {
+   "id": 726,
+   "published": "2025-08-12T14:30:52",
+   "month": "2025-08"
+  },
+  {
+   "id": 727,
+   "published": "2025-08-13T10:05:30",
+   "month": "2025-08"
+  },
+  {
+   "id": 729,
+   "published": "2025-08-14T10:30:59",
+   "month": "2025-08"
+  },
+  {
+   "id": 730,
+   "published": "2025-08-18T10:02:29",
+   "month": "2025-08"
+  },
+  {
+   "id": 731,
+   "published": "2025-08-20T10:01:55",
+   "month": "2025-08"
+  },
+  {
+   "id": 733,
+   "published": "2025-08-21T12:31:01",
+   "month": "2025-08"
+  },
+  {
+   "id": 735,
+   "published": "2025-08-27T10:01:18",
+   "month": "2025-08"
+  },
+  {
+   "id": 736,
+   "published": "2025-09-02T10:08:39",
+   "month": "2025-09"
+  },
+  {
+   "id": 737,
+   "published": "2025-09-03T11:15:25",
+   "month": "2025-09"
+  },
+  {
+   "id": 738,
+   "published": "2025-09-04T14:33:21",
+   "month": "2025-09"
+  },
+  {
+   "id": 740,
+   "published": "2025-09-08T10:01:31",
+   "month": "2025-09"
+  },
+  {
+   "id": 741,
+   "published": "2025-09-11T10:01:59",
+   "month": "2025-09"
+  },
+  {
+   "id": 742,
+   "published": "2025-09-12T14:32:29",
+   "month": "2025-09"
+  },
+  {
+   "id": 743,
+   "published": "2025-09-16T10:01:20",
+   "month": "2025-09"
+  },
+  {
+   "id": 744,
+   "published": "2025-09-17T10:02:09",
+   "month": "2025-09"
+  },
+  {
+   "id": 745,
+   "published": "2025-09-18T08:32:02",
+   "month": "2025-09"
+  },
+  {
+   "id": 746,
+   "published": "2025-09-22T10:00:21",
+   "month": "2025-09"
+  },
+  {
+   "id": 749,
+   "published": "2025-09-23T09:57:31",
+   "month": "2025-09"
+  },
+  {
+   "id": 751,
+   "published": "2025-09-24T10:00:28",
+   "month": "2025-09"
+  },
+  {
+   "id": 752,
+   "published": "2025-09-25T10:01:17",
+   "month": "2025-09"
+  },
+  {
+   "id": 753,
+   "published": "2025-10-01T10:01:24",
+   "month": "2025-10"
+  },
+  {
+   "id": 754,
+   "published": "2025-10-06T10:01:14",
+   "month": "2025-10"
+  },
+  {
+   "id": 755,
+   "published": "2025-10-09T10:01:55",
+   "month": "2025-10"
+  },
+  {
+   "id": 756,
+   "published": "2025-10-09T14:53:16",
+   "month": "2025-10"
+  },
+  {
+   "id": 757,
+   "published": "2025-10-14T09:57:05",
+   "month": "2025-10"
+  },
+  {
+   "id": 758,
+   "published": "2025-10-14T11:30:30",
+   "month": "2025-10"
+  },
+  {
+   "id": 760,
+   "published": "2025-10-17T10:01:35",
+   "month": "2025-10"
+  },
+  {
+   "id": 762,
+   "published": "2025-10-22T17:34:50",
+   "month": "2025-10"
+  },
+  {
+   "id": 763,
+   "published": "2025-10-24T14:31:31",
+   "month": "2025-10"
+  },
+  {
+   "id": 764,
+   "published": "2025-10-29T10:00:54",
+   "month": "2025-10"
+  },
+  {
+   "id": 765,
+   "published": "2025-10-30T10:00:36",
+   "month": "2025-10"
+  },
+  {
+   "id": 767,
+   "published": "2025-11-04T10:01:05",
+   "month": "2025-11"
+  },
+  {
+   "id": 768,
+   "published": "2025-11-06T10:00:53",
+   "month": "2025-11"
+  },
+  {
+   "id": 769,
+   "published": "2025-11-07T12:49:08",
+   "month": "2025-11"
+  },
+  {
+   "id": 771,
+   "published": "2025-11-12T10:31:22",
+   "month": "2025-11"
+  },
+  {
+   "id": 772,
+   "published": "2025-11-13T10:01:59",
+   "month": "2025-11"
+  },
+  {
+   "id": 773,
+   "published": "2025-11-13T12:30:07",
+   "month": "2025-11"
+  },
+  {
+   "id": 776,
+   "published": "2025-11-19T08:31:37",
+   "month": "2025-11"
+  },
+  {
+   "id": 777,
+   "published": "2025-11-19T11:04:52",
+   "month": "2025-11"
+  },
+  {
+   "id": 779,
+   "published": "2025-11-20T15:01:11",
+   "month": "2025-11"
+  },
+  {
+   "id": 780,
+   "published": "2025-11-24T10:03:04",
+   "month": "2025-11"
+  },
+  {
+   "id": 781,
+   "published": "2025-12-03T10:02:13",
+   "month": "2025-12"
+  },
+  {
+   "id": 782,
+   "published": "2025-12-09T10:01:57",
+   "month": "2025-12"
+  },
+  {
+   "id": 784,
+   "published": "2025-12-11T14:00:41",
+   "month": "2025-12"
+  },
+  {
+   "id": 785,
+   "published": "2025-12-12T12:32:23",
+   "month": "2025-12"
+  },
+  {
+   "id": 786,
+   "published": "2025-12-16T10:02:22",
+   "month": "2025-12"
+  },
+  {
+   "id": 787,
+   "published": "2025-12-17T10:01:55",
+   "month": "2025-12"
+  },
+  {
+   "id": 789,
+   "published": "2025-12-18T10:02:05",
+   "month": "2025-12"
+  },
+  {
+   "id": 790,
+   "published": "2025-12-19T14:01:23",
+   "month": "2025-12"
+  },
+  {
+   "id": 792,
+   "published": "2025-12-23T09:45:19",
+   "month": "2025-12"
+  },
+  {
+   "id": 793,
+   "published": "2025-12-30T10:02:18",
+   "month": "2025-12"
+  },
+  {
+   "id": 795,
+   "published": "2025-12-31T14:07:00",
+   "month": "2025-12"
+  },
+  {
+   "id": 796,
+   "published": "2026-01-02T11:39:32",
+   "month": "2026-01"
+  },
+  {
+   "id": 798,
+   "published": "2026-01-08T10:05:51",
+   "month": "2026-01"
+  },
+  {
+   "id": 799,
+   "published": "2026-01-13T10:04:50",
+   "month": "2026-01"
+  },
+  {
+   "id": 802,
+   "published": "2026-01-15T10:00:04",
+   "month": "2026-01"
+  },
+  {
+   "id": 803,
+   "published": "2026-01-16T10:01:44",
+   "month": "2026-01"
+  },
+  {
+   "id": 805,
+   "published": "2026-01-21T10:00:32",
+   "month": "2026-01"
+  },
+  {
+   "id": 806,
+   "published": "2026-01-22T13:04:09",
+   "month": "2026-01"
+  },
+  {
+   "id": 807,
+   "published": "2026-01-23T10:09:08",
+   "month": "2026-01"
+  },
+  {
+   "id": 811,
+   "published": "2026-01-30T10:05:43",
+   "month": "2026-01"
+  },
+  {
+   "id": 814,
+   "published": "2026-02-06T10:02:27",
+   "month": "2026-02"
+  },
+  {
+   "id": 815,
+   "published": "2026-02-10T10:03:13",
+   "month": "2026-02"
+  },
+  {
+   "id": 816,
+   "published": "2026-02-19T10:05:07",
+   "month": "2026-02"
+  },
+  {
+   "id": 819,
+   "published": "2026-02-24T13:36:24",
+   "month": "2026-02"
+  },
+  {
+   "id": 820,
+   "published": "2026-02-25T10:01:12",
+   "month": "2026-02"
+  },
+  {
+   "id": 821,
+   "published": "2026-02-26T10:30:06",
+   "month": "2026-02"
+  },
+  {
+   "id": 822,
+   "published": "2026-02-27T10:01:16",
+   "month": "2026-02"
+  },
+  {
+   "id": 824,
+   "published": "2026-03-02T12:31:37",
+   "month": "2026-03"
+  },
+  {
+   "id": 827,
+   "published": "2026-03-05T10:05:28",
+   "month": "2026-03"
+  },
+  {
+   "id": 828,
+   "published": "2026-03-06T10:02:51",
+   "month": "2026-03"
+  },
+  {
+   "id": 829,
+   "published": "2026-03-09T10:01:18",
+   "month": "2026-03"
+  },
+  {
+   "id": 831,
+   "published": "2026-03-12T12:06:26",
+   "month": "2026-03"
+  },
+  {
+   "id": 832,
+   "published": "2026-03-13T10:02:49",
+   "month": "2026-03"
+  },
+  {
+   "id": 833,
+   "published": "2026-03-18T11:02:31",
+   "month": "2026-03"
+  },
+  {
+   "id": 835,
+   "published": "2026-03-20T11:32:43",
+   "month": "2026-03"
+  },
+  {
+   "id": 838,
+   "published": "2026-03-26T10:02:15",
+   "month": "2026-03"
+  },
+  {
+   "id": 839,
+   "published": "2026-03-27T10:03:33",
+   "month": "2026-03"
+  },
+  {
+   "id": 840,
+   "published": "2026-03-31T10:03:06",
+   "month": "2026-03"
+  },
+  {
+   "id": 841,
+   "published": "2026-04-01T15:40:21",
+   "month": "2026-04"
+  },
+  {
+   "id": 842,
+   "published": "2026-04-03T10:17:07",
+   "month": "2026-04"
+  },
+  {
+   "id": 844,
+   "published": "2026-04-14T10:02:50",
+   "month": "2026-04"
+  },
+  {
+   "id": 845,
+   "published": "2026-04-14T15:03:04",
+   "month": "2026-04"
+  },
+  {
+   "id": 846,
+   "published": "2026-04-15T14:02:55",
+   "month": "2026-04"
+  },
+  {
+   "id": 849,
+   "published": "2026-04-16T14:03:15",
+   "month": "2026-04"
+  },
+  {
+   "id": 850,
+   "published": "2026-04-17T14:00:49",
+   "month": "2026-04"
+  },
+  {
+   "id": 851,
+   "published": "2026-04-21T13:31:31",
+   "month": "2026-04"
+  },
+  {
+   "id": 855,
+   "published": "2026-04-23T10:30:35",
+   "month": "2026-04"
+  },
+  {
+   "id": 857,
+   "published": "2026-04-24T14:01:01",
+   "month": "2026-04"
+  },
+  {
+   "id": 858,
+   "published": "2026-04-28T14:05:49",
+   "month": "2026-04"
+  },
+  {
+   "id": 860,
+   "published": "2026-04-30T13:33:17",
+   "month": "2026-04"
+  },
+  {
+   "id": 862,
+   "published": "2026-05-01T11:05:22",
+   "month": "2026-05"
+  },
+  {
+   "id": 864,
+   "published": "2026-05-07T10:01:18",
+   "month": "2026-05"
+  },
+  {
+   "id": 866,
+   "published": "2026-05-08T15:36:44",
+   "month": "2026-05"
+  },
+  {
+   "id": 867,
+   "published": "2026-05-08T17:41:22",
+   "month": "2026-05"
+  },
+  {
+   "id": 868,
+   "published": "2026-05-11T15:01:26",
+   "month": "2026-05"
+  },
+  {
+   "id": 869,
+   "published": "2026-05-18T14:02:23",
+   "month": "2026-05"
+  },
+  {
+   "id": 870,
+   "published": "2026-05-19T10:02:01",
+   "month": "2026-05"
+  },
+  {
+   "id": 871,
+   "published": "2026-05-20T10:02:27",
+   "month": "2026-05"
+  },
+  {
+   "id": 872,
+   "published": "2026-05-20T17:01:34",
+   "month": "2026-05"
+  },
+  {
+   "id": 873,
+   "published": "2026-05-21T12:36:29",
+   "month": "2026-05"
+  },
+  {
+   "id": 882,
+   "published": "2026-05-27T17:28:53",
+   "month": "2026-05"
+  },
+  {
+   "id": 883,
+   "published": "2026-05-27T21:13:00",
+   "month": "2026-05"
+  },
+  {
+   "id": 884,
+   "published": "2026-05-28T11:34:52",
+   "month": "2026-05"
+  },
+  {
+   "id": 885,
+   "published": "2026-05-28T15:32:51",
+   "month": "2026-05"
+  },
+  {
+   "id": 887,
+   "published": "2026-05-29T16:18:58",
+   "month": "2026-05"
+  },
+  {
+   "id": 890,
+   "published": "2026-06-02T15:00:47",
+   "month": "2026-06"
+  },
+  {
+   "id": 891,
+   "published": "2026-06-04T16:01:38",
+   "month": "2026-06"
+  },
+  {
+   "id": 893,
+   "published": "2026-06-05T11:05:27",
+   "month": "2026-06"
+  },
+  {
+   "id": 895,
+   "published": "2026-06-10T12:31:40",
+   "month": "2026-06"
+  },
+  {
+   "id": 896,
+   "published": "2026-06-11T12:33:27",
+   "month": "2026-06"
+  },
+  {
+   "id": 897,
+   "published": "2026-06-18T12:36:52",
+   "month": "2026-06"
+  },
+  {
+   "id": 898,
+   "published": "2026-06-22T13:01:33",
+   "month": "2026-06"
+  },
+  {
+   "id": 899,
+   "published": "2026-06-23T10:07:39",
+   "month": "2026-06"
+  },
+  {
+   "id": 900,
+   "published": "2026-06-24T10:06:06",
+   "month": "2026-06"
+  },
+  {
+   "id": 902,
+   "published": "2026-06-25T13:34:00",
+   "month": "2026-06"
+  },
+  {
+   "id": 903,
+   "published": "2026-06-26T10:06:29",
+   "month": "2026-06"
+  },
+  {
+   "id": 904,
+   "published": "2026-06-29T10:01:34",
+   "month": "2026-06"
+  },
+  {
+   "id": 906,
+   "published": "2026-06-30T13:01:19",
+   "month": "2026-06"
+  },
+  {
+   "id": 907,
+   "published": "2026-07-01T10:08:32",
+   "month": "2026-07"
+  },
+  {
+   "id": 910,
+   "published": "2026-07-10T14:05:36",
+   "month": "2026-07"
+  },
+  {
+   "id": 911,
+   "published": "2026-07-13T10:03:08",
+   "month": "2026-07"
+  },
+  {
+   "id": 913,
+   "published": "2026-07-14T15:43:12",
+   "month": "2026-07"
+  },
+  {
+   "id": 914,
+   "published": "2026-07-15T11:01:45",
+   "month": "2026-07"
+  },
+  {
+   "id": 917,
+   "published": "2026-07-17T10:08:19",
+   "month": "2026-07"
+  },
+  {
+   "id": 920,
+   "published": "2026-07-20T12:05:53",
+   "month": "2026-07"
+  },
+  {
+   "id": 927,
+   "published": "2026-07-23T14:06:18",
+   "month": "2026-07"
+  },
+  {
+   "id": 928,
+   "published": "2026-07-24T10:13:04",
+   "month": "2026-07"
+  },
+  {
+   "id": 929,
+   "published": "2026-07-27T13:01:50",
+   "month": "2026-07"
+  },
+  {
+   "id": 932,
+   "published": "2026-07-29T10:03:26",
+   "month": "2026-07"
+  },
+  {
+   "id": 933,
+   "published": "2026-07-30T13:07:23",
+   "month": "2026-07"
+  },
+  {
+   "id": 935,
+   "published": "2026-08-05T10:01:25",
+   "month": "2026-08"
+  },
+  {
+   "id": 937,
+   "published": "2026-08-06T11:37:10",
+   "month": "2026-08"
+  },
+  {
+   "id": 941,
+   "published": "2026-08-07T14:36:51",
+   "month": "2026-08"
+  },
+  {
+   "id": 959,
+   "published": "2026-08-18T13:02:30",
+   "month": "2026-08"
+  },
+  {
+   "id": 963,
+   "published": "2026-08-20T13:02:00",
+   "month": "2026-08"
+  },
+  {
+   "id": 964,
+   "published": "2026-08-24T13:09:20",
+   "month": "2026-08"
+  },
+  {
+   "id": 965,
+   "published": "2026-08-26T10:01:50",
+   "month": "2026-08"
+  },
+  {
+   "id": 966,
+   "published": "2026-08-28T10:02:49",
+   "month": "2026-08"
+  },
+  {
+   "id": 968,
+   "published": "2026-09-03T11:37:38",
+   "month": "2026-09"
+  },
+  {
+   "id": 969,
+   "published": "2026-09-04T10:01:40",
+   "month": "2026-09"
+  },
+  {
+   "id": 970,
+   "published": "2026-09-08T10:02:38",
+   "month": "2026-09"
+  },
+  {
+   "id": 971,
+   "published": "2026-09-09T09:31:52",
+   "month": "2026-09"
+  },
+  {
+   "id": 972,
+   "published": "2026-09-10T14:31:49",
+   "month": "2026-09"
+  },
+  {
+   "id": 973,
+   "published": "2026-09-14T14:35:42",
+   "month": "2026-09"
+  },
+  {
+   "id": 974,
+   "published": "2026-09-16T10:03:25",
+   "month": "2026-09"
+  },
+  {
+   "id": 976,
+   "published": "2026-09-17T13:32:59",
+   "month": "2026-09"
+  },
+  {
+   "id": 977,
+   "published": "2026-09-18T10:01:54",
+   "month": "2026-09"
+  },
+  {
+   "id": 984,
+   "published": "2026-09-23T10:07:28",
+   "month": "2026-09"
+  },
+  {
+   "id": 1037,
+   "published": "2026-09-29T13:10:41",
+   "month": "2026-09"
+  },
+  {
+   "id": 1039,
+   "published": "2026-09-30T10:05:00",
+   "month": "2026-09"
+  },
+  {
+   "id": 1041,
+   "published": "2026-10-01T12:36:06",
+   "month": "2026-10"
+  },
+  {
+   "id": 1045,
+   "published": "2026-10-02T11:55:41",
+   "month": "2026-10"
+  },
+  {
+   "id": 1046,
+   "published": "2026-10-05T15:35:06",
+   "month": "2026-10"
+  },
+  {
+   "id": 1047,
+   "published": "2026-10-08T12:47:27",
+   "month": "2026-10"
+  },
+  {
+   "id": 1048,
+   "published": "2026-10-09T10:01:28",
+   "month": "2026-10"
+  },
+  {
+   "id": 1049,
+   "published": "2026-10-13T10:02:04",
+   "month": "2026-10"
+  },
+  {
+   "id": 1050,
+   "published": "2026-10-14T10:02:23",
+   "month": "2026-10"
+  },
+  {
+   "id": 1054,
+   "published": "2026-10-15T12:34:27",
+   "month": "2026-10"
+  },
+  {
+   "id": 1063,
+   "published": "2026-10-19T10:02:09",
+   "month": "2026-10"
+  },
+  {
+   "id": 1075,
+   "published": "2026-10-21T12:35:16",
+   "month": "2026-10"
+  },
+  {
+   "id": 1080,
+   "published": "2026-10-28T10:03:02",
+   "month": "2026-10"
+  },
+  {
+   "id": 1081,
+   "published": "2026-11-04T12:33:06",
+   "month": "2026-11"
+  },
+  {
+   "id": 1100,
+   "published": "2026-11-05T12:30:34",
+   "month": "2026-11"
+  },
+  {
+   "id": 1101,
+   "published": "2026-11-06T14:33:11",
+   "month": "2026-11"
+  },
+  {
+   "id": 1105,
+   "published": "2026-11-09T14:36:11",
+   "month": "2026-11"
+  },
+  {
+   "id": 1107,
+   "published": "2026-11-13T11:32:59",
+   "month": "2026-11"
+  },
+  {
+   "id": 1109,
+   "published": "2026-11-18T12:35:46",
+   "month": "2026-11"
+  },
+  {
+   "id": 1110,
+   "published": "2026-11-19T09:31:54",
+   "month": "2026-11"
+  },
+  {
+   "id": 1112,
+   "published": "2026-11-20T15:32:24",
+   "month": "2026-11"
+  },
+  {
+   "id": 1113,
+   "published": "2026-11-23T12:32:46",
+   "month": "2026-11"
+  },
+  {
+   "id": 1115,
+   "published": "2026-12-02T09:33:12",
+   "month": "2026-12"
+  }
+ ]
+}

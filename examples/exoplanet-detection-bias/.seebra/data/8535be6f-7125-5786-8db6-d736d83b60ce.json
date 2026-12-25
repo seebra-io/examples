@@ -1,0 +1,12 @@
+{
+  "data/id": "8535be6f-7125-5786-8db6-d736d83b60ce",
+  "data/name": "Per discovery method: what it finds and how its masses were obtained",
+  "data/node": {
+    "node/created": 7,
+    "node/x": 1610,
+    "node/y": 1040
+  },
+  "data/parent": ["transformation/id", "6070453e-6221-55e8-bf98-d0a9689e720c"],
+  "data/presentation?": true,
+  "data/type": "json"
+}

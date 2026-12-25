@@ -1,4 +1,5 @@
 {
+  "buttons": [],
   "dashboard/id": "0591d18d-d848-57e0-9972-c47bfa54fa12",
   "datas": [
     ["data/id", "f1dc322d-34a3-553e-951d-ec4658fa62ae"],
@@ -12,11 +13,13 @@
     ["datasource/id", "f9522c9e-2dae-5aea-8a67-78b91d66c7b8"]
   ],
   "description": "Daily precipitation over Copenhagen from 1940 to 2025 (Open-Meteo's ERA5 archive) and each year's wettest day. Statistics idea: extreme values. The maximum of many days follows an extreme-value distribution: a Gumbel fit (method of moments) to the 86 annual maxima gives return levels, the rain expected once in 10, 50 or 100 years on average, with Kite's 95% interval. Caveats: a reanalysis grid cell smooths cloudbursts (2 July 2011: over 100 mm at city stations, 20 mm in ERA5), a 100-year level extrapolates beyond the data, and the fit assumes a stable climate (the two halves of the record are fitted separately to compare).",
+  "fits": [],
   "graphs": [
     ["graph/id", "1c9e7200-201b-5ec9-b4d3-8b2ba1a4176d"],
     ["graph/id", "51f6faff-d9f3-5c2f-8e95-ca87f414fb1f"]
   ],
   "grids": [],
+  "models": [],
   "name": "Copenhagen's wettest days",
   "parameters": [],
   "queries": [

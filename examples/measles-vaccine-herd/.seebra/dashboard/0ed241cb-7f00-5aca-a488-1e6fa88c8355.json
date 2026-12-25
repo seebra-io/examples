@@ -1,0 +1,68 @@
+{
+  "buttons": [
+    ["button/id", "df28574f-e8f4-552c-aac0-feabbd7cb946"]
+  ],
+  "dashboard/id": "0ed241cb-7f00-5aca-a488-1e6fa88c8355",
+  "datas": [
+    ["data/id", "fa615b99-b8ea-5ac9-86fd-81298706da54"],
+    ["data/id", "3f518269-1ab8-5c08-9ae3-5e11eaf4fdf0"],
+    ["data/id", "2ec5f0cb-a675-57d9-8891-6c05e1332f02"],
+    ["data/id", "92f6090c-6ba9-536e-93a3-8e94810933ef"],
+    ["data/id", "3c2306ce-103d-5806-a20f-9466a91b8507"],
+    ["data/id", "a7691475-b44a-5d17-8de1-e97a9fe64ca9"],
+    ["data/id", "7e0d67d4-06db-5b80-853c-c15d25c3fa96"],
+    ["data/id", "910845ff-386f-5bc5-98b3-247de3da237a"],
+    ["data/id", "00936f93-589d-58bc-bae7-2efdc1796ca3"],
+    ["data/id", "3b69b42e-416f-55ff-9d47-3602683e2a37"],
+    ["data/id", "a8e5dc6e-4c5f-5cfe-ae2b-61d09519ab06"],
+    ["data/id", "89a3ff07-a57c-581e-a762-be7878132bbc"],
+    ["data/id", "b652923b-9ee4-5244-98e2-d108f380fe46"],
+    ["data/id", "8e81ce7c-f644-5d7c-b21d-d24715e69943"],
+    ["data/id", "e075308e-4f50-582f-998e-b97a59f43668"],
+    ["data/id", "17e8ddf7-2034-5294-99c5-9d1ea5168b8c"],
+    ["data/id", "71c454db-bfe3-5811-a467-43d710ab4857"]
+  ],
+  "datasources": [
+    ["datasource/id", "09c2f5b0-852c-5521-b26e-fb8d31b83c43"],
+    ["datasource/id", "e38b51a5-7fbf-50bf-9ab4-029b40c2158d"]
+  ],
+  "description": "Question: how close does the world come to herd immunity against measles, who is slipping below it, and what came back after 2019? Idea: with a basic reproduction number R0 of 12–18, measles stops spreading only when 1 − 1/R0 ≈ 92–94% of people are immune; one vaccine dose protects about 93%, two about 97%. Data: WHO's Global Health Observatory (OData API, live): first- and second-dose coverage (WUENIC) and reported cases for every country and the world since 2000, joined in SQL with WHO's country names and the World Bank's population. Steps (SQL and Polars): the estimated immune share of each birth cohort, 0.93·MCV1 + 0.04·MCV2; cases per million; pooled and median incidence per immunity band; each country's change since 2019; the resurgence per WHO region. Findings: the world's MCV1 stalled at 84–86% after 2010 and its estimated immunity peaked at 82.8%, never near the band; cases fell to 132,490 in 2016, then rose to 874,099 in 2019 and, after the 2020–21 lull, 669,083 in 2023. Below 70% immunity the median country-year reports 25 cases per million, above the band 0.27. In 2025, 135 countries sit below 91.7%, 27 of them were above it in 2019 (Moldova, Georgia, Albania...). Romania fell from 98% to 66% MCV1 and had 25,505 cases in 2024. Caveat: reported cases undercount (more in 2020–21), 2025 figures are provisional, national coverage hides districts and older cohorts, and immunity from infection isn't counted. Next: pick a country in the dropdown, change R0 or the base year in the parameters, or bring in WHO's subnational coverage or provisional monthly cases.",
+  "fits": [],
+  "graphs": [
+    ["graph/id", "9677409d-8592-51ea-af53-916b67424587"],
+    ["graph/id", "08b239b8-070f-5def-9831-fdfd6123e942"],
+    ["graph/id", "66bb1e17-36f6-5efb-b550-30050f484edb"],
+    ["graph/id", "9b6fc012-a715-5f17-897d-396353a4e310"],
+    ["graph/id", "a3028205-6107-5c86-9aef-6530697a9f9f"]
+  ],
+  "grids": [],
+  "models": [],
+  "name": "Measles: vaccine coverage, herd immunity and the resurgence",
+  "parameters": [
+    ["data/id", "fa615b99-b8ea-5ac9-86fd-81298706da54"]
+  ],
+  "queries": [
+    ["query/id", "3a94b351-4b23-53b5-9ea4-0563d805f410"],
+    ["query/id", "74b6d35d-5376-5002-acea-349dbb7979e0"],
+    ["query/id", "5f1cdc9c-24e2-5963-8057-15621751d998"],
+    ["query/id", "57a077df-f94c-5954-aecf-879b4d7bf210"],
+    ["query/id", "73740792-a770-500f-ba4f-84e6c610da32"]
+  ],
+  "studies": [],
+  "tables": [],
+  "texts": [],
+  "timers": [],
+  "transformations": [
+    ["transformation/id", "57056c54-ccd5-5272-99a3-c5a9957d8f7d"],
+    ["transformation/id", "c982b3a1-30e8-5da3-8e0a-83b16f07537a"],
+    ["transformation/id", "7807ec2b-fea7-5d62-b194-9676b453f242"],
+    ["transformation/id", "364b8de6-0fce-5240-ab60-ebf4a14e9474"],
+    ["transformation/id", "099f77c0-efa7-5271-9820-bcc7cf199e92"],
+    ["transformation/id", "87e13e2f-b7b4-599f-973c-5dd4655d1205"],
+    ["transformation/id", "cc5f45ba-6cc0-59a5-a585-563ff18a87e3"],
+    ["transformation/id", "6c08369b-4e72-5575-8c82-202d43c7c8fb"],
+    ["transformation/id", "adda5090-c1ac-566a-973d-3267db4f21a3"],
+    ["transformation/id", "e6b69f9c-589f-5e19-832d-f3331317554b"],
+    ["transformation/id", "4f5be6e0-1e03-572f-ba37-7621241814de"]
+  ]
+}

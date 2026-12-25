@@ -1,0 +1,21 @@
+{
+  "transformation/content": {
+    "$file": "transforms/frequency-spectrum-hapax-dis-legomena.polars.py"
+  },
+  "transformation/data-child": ["data/id", "89951ad1-e3df-5173-a4c4-76ad2b37b07d"],
+  "transformation/dynamic?": true,
+  "transformation/environment": "runtime",
+  "transformation/id": "0731af22-49fd-5d10-8a3d-622b27e4e36b",
+  "transformation/inputs": [
+    ["data/id", "862be55d-087b-5c82-9215-491055f8e6cf"]
+  ],
+  "transformation/language": "polars",
+  "transformation/name": "Frequency spectrum: hapax, dis legomena, ...",
+  "transformation/name?": true,
+  "transformation/node": {
+    "node/x": 2380,
+    "node/y": 800
+  },
+  "transformation/parent": ["data/id", "680465e8-06bc-553b-bd5e-81e411669019"],
+  "transformation/units": "{}"
+}

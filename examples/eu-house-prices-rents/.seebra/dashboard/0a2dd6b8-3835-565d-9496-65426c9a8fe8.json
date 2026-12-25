@@ -1,0 +1,59 @@
+{
+  "buttons": [
+    ["button/id", "6497bf16-c60e-5a75-b4c8-7cb9f0a29a10"]
+  ],
+  "dashboard/id": "0a2dd6b8-3835-565d-9496-65426c9a8fe8",
+  "datas": [
+    ["data/id", "98a4541c-cf28-5439-b8b5-9ac019f6dea1"],
+    ["data/id", "6b4b6730-5d7d-59c9-b644-132a8632fa44"],
+    ["data/id", "1fc712bf-5309-5499-82e4-a6fb74b649a4"],
+    ["data/id", "05072c34-cd98-54a7-b698-2706e1941862"],
+    ["data/id", "fc296b3e-a9ff-5982-aa43-c3348a3341b0"],
+    ["data/id", "b4fa9e96-875b-5c2b-a83a-c151c96dcc58"],
+    ["data/id", "62d593fa-3f58-58bb-9a83-cde5ee06f313"],
+    ["data/id", "07bac10c-e7a1-5591-9202-fbd27a0341f4"],
+    ["data/id", "80b85bde-78be-5cb4-9050-94605a856877"],
+    ["data/id", "180fb762-678c-548c-8349-33b4b2a4ffb9"],
+    ["data/id", "126f807e-3617-53e0-a887-6b3e4919a279"],
+    ["data/id", "42260902-e75d-5042-9e50-2ae15f04f36f"],
+    ["data/id", "7e787d6e-34a1-559f-878a-ff46698a2823"]
+  ],
+  "datasources": [
+    ["datasource/id", "1edf9564-14d9-58a0-94d4-6ee28a6deefc"]
+  ],
+  "description": "Question: across the EU, have house prices pulled away from rents and from incomes since 2015, where, and how far? Data, live from Eurostat's SDMX 2.1 API (keyless, CC BY 4.0): the house price index (prc_hpi_q, quarterly, all, new and existing dwellings), the HICP index of actual rents paid by tenants (prc_hicp_minr, CP041, monthly) and median equivalised net household income (EU-SILC ilc_di03, yearly, national currency), for the 26 EU countries with a house price index, the EU-27 and Norway, since 2010. Steps (SQL and Polars): country names, rents averaged to quarters with one-month jumps flagged, the price-to-rent ratio (both indices 2015 = 100), each country's latest value and peak, yearly ratios, and prices against income re-based to 2015 (survey year minus one; kuna and litas converted). Aha: the EU-27 price-to-rent ratio is 136 (2026-Q2), back at its 2022 peak; Portugal (211), Hungary, Bulgaria, Latvia and Spain lead, Finland is the one country below 2015. Germany, Austria, Sweden, Luxembourg and France corrected 14–19% after 2022. Against incomes the map changes: Portugal, Hungary, the Netherlands and Czechia are dear both ways, while in Bulgaria, Croatia and Latvia incomes outran prices and only rents lagged. Parameters: since, country (the dropdown drills into one country's new and existing dwellings). Eurostat's statistics API answers in JSON-stat; this board reads the same data as SDMX-CSV, which arrives one observation per row.",
+  "fits": [],
+  "graphs": [
+    ["graph/id", "3493db68-2db1-5a92-965b-1aa245d4924c"],
+    ["graph/id", "d07a8800-629d-5ad8-bfaf-0ec513fecfe8"],
+    ["graph/id", "2b16b25c-0a8c-55b0-a0be-5f3f06d5bde7"],
+    ["graph/id", "7cc1fa61-3bdf-5955-ba5f-5885710ff97c"],
+    ["graph/id", "51a1f996-cb34-55cb-b4c0-69b8b87ad58d"]
+  ],
+  "grids": [],
+  "models": [],
+  "name": "EU house prices against rents and incomes",
+  "parameters": [
+    ["data/id", "98a4541c-cf28-5439-b8b5-9ac019f6dea1"]
+  ],
+  "queries": [
+    ["query/id", "e9961897-6f8d-5e4c-9c77-683a52825422"],
+    ["query/id", "56d1d6ac-4215-5193-8733-9bf4b3e5d401"],
+    ["query/id", "8f28e096-b390-5784-9746-9b3e86668eba"],
+    ["query/id", "aa58641f-906a-5b94-bfb6-6e26f49a565a"]
+  ],
+  "studies": [],
+  "tables": [],
+  "texts": [],
+  "timers": [],
+  "transformations": [
+    ["transformation/id", "97266669-ac06-5f3c-b111-1561ab283dcc"],
+    ["transformation/id", "50610c99-c03b-5903-9f33-f17db6adca8e"],
+    ["transformation/id", "8d3ee66b-0e17-5c28-b2ce-de629d73e389"],
+    ["transformation/id", "4edfe232-6f54-5e3c-a748-396d08f2e842"],
+    ["transformation/id", "d438d60a-28d4-5461-8a33-201762567581"],
+    ["transformation/id", "a94d7a0a-2106-525d-97bb-8db96dc6b2b3"],
+    ["transformation/id", "04805d1f-1c52-5a5b-aa3f-adf0c8c83222"],
+    ["transformation/id", "04ba4ac9-5d40-556f-ba91-cd79eb651881"]
+  ]
+}

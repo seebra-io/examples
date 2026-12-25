@@ -1,0 +1,10 @@
+{
+  "data/id": "4ccb4bce-c20c-52bc-a8a4-ad853335dcf3",
+  "data/name": "{{pkg}}: the newest releases, day by day data",
+  "data/node": {
+    "node/x": 1610,
+    "node/y": 560
+  },
+  "data/parent": ["transformation/id", "374cdffd-3bf9-52a2-b1d6-8eab640a5e2c"],
+  "data/type": "json"
+}

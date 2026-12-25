@@ -1,0 +1,10 @@
+{
+  "data/id": "f9affd9d-03d8-5c01-b712-b45ae5d7fdd0",
+  "data/name": "Bills share and rates as panels data",
+  "data/node": {
+    "node/x": 1610,
+    "node/y": 80
+  },
+  "data/parent": ["transformation/id", "2e8b33ee-c21b-5523-aab8-f539c0bd0df6"],
+  "data/type": "json"
+}

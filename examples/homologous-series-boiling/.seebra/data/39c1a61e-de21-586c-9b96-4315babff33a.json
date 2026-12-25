@@ -1,0 +1,12 @@
+{
+  "data/id": "39c1a61e-de21-586c-9b96-4315babff33a",
+  "data/name": "The {{group}} isomers",
+  "data/node": {
+    "node/created": 8,
+    "node/x": 1610,
+    "node/y": 1280
+  },
+  "data/parent": ["transformation/id", "07aba53c-ff9b-5c3c-86e0-dae0bd98199b"],
+  "data/presentation?": true,
+  "data/type": "json"
+}

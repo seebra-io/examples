@@ -1,0 +1,10 @@
+{
+  "data/id": "6fdbe78e-b575-562c-936c-b8ffa49cd9c0",
+  "data/name": "Annual growth rate and decade means data",
+  "data/node": {
+    "node/x": 2070,
+    "node/y": 320
+  },
+  "data/parent": ["transformation/id", "c1454406-f31e-5ec7-9dcc-7f0c604922ef"],
+  "data/type": "json"
+}

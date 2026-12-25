@@ -1,0 +1,19 @@
+{
+  "transformation/content": {
+    "$file": "transforms/each-day-since-1932-highest-kp-g-level-storm.polars.py"
+  },
+  "transformation/data-child": ["data/id", "9a606e17-6b8d-53cb-abc6-0511dfe9750b"],
+  "transformation/dynamic?": true,
+  "transformation/environment": "runtime",
+  "transformation/id": "456380f7-67cd-5320-a45e-e19adb2aaacb",
+  "transformation/inputs": [],
+  "transformation/language": "polars",
+  "transformation/name": "Each day since 1932: highest Kp, G level, storm starts",
+  "transformation/name?": true,
+  "transformation/node": {
+    "node/x": 540,
+    "node/y": 1280
+  },
+  "transformation/parent": ["data/id", "37bd549f-903e-5275-8d03-30b2cdbf15bc"],
+  "transformation/units": "{}"
+}

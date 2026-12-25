@@ -1,0 +1,8 @@
+{
+  "file": {
+    "file/example": "keeling-curve-breathing"
+  },
+  "format": 2,
+  "root": ["dashboard/id", "95faa892-e03e-5757-b888-ee101d9f7720"],
+  "seebra": "board"
+}

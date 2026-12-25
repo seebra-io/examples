@@ -1,0 +1,19 @@
+{
+  "transformation/content": {
+    "$file": "transforms/debt-per-month-held-by-the-public-and.polars.py"
+  },
+  "transformation/data-child": ["data/id", "c44e1925-391d-5197-8c9c-baa7ff82170b"],
+  "transformation/dynamic?": true,
+  "transformation/environment": "runtime",
+  "transformation/id": "56d96e7d-08ce-5a25-9a45-f95abb85343d",
+  "transformation/inputs": [],
+  "transformation/language": "polars",
+  "transformation/name": "Debt per month: held by the public and intragovernmental (US$ trillions)",
+  "transformation/name?": true,
+  "transformation/node": {
+    "node/x": 1000,
+    "node/y": 80
+  },
+  "transformation/parent": ["data/id", "6a1caeb8-1856-5c71-a84f-0e68c67de90e"],
+  "transformation/units": "{}"
+}

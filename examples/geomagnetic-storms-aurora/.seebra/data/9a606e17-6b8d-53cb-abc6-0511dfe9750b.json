@@ -1,0 +1,10 @@
+{
+  "data/id": "9a606e17-6b8d-53cb-abc6-0511dfe9750b",
+  "data/name": "Each day since 1932: highest Kp, G level, storm starts data",
+  "data/node": {
+    "node/x": 690,
+    "node/y": 1280
+  },
+  "data/parent": ["transformation/id", "456380f7-67cd-5320-a45e-e19adb2aaacb"],
+  "data/type": "json"
+}

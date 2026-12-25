@@ -1,0 +1,18 @@
+{
+  "graph/caption": "side",
+  "graph/content": {
+    "$file": "graphs/strong-storms-follow-the-sunspots-moderate-ones.js"
+  },
+  "graph/description": "**How late do storms follow the sunspots?** $r$ between the mean sunspot number in year $y$ and storm days in year $y + \\ell$, over 1932–2025.\n\n- **All storm days (G1+)** track the cycle only loosely in the same year ($r$ = 0.43) and best **two years later ($r$ = 0.62)**: many moderate storms come from recurrent high-speed streams in the declining phase.\n- **Strong-storm days (G3+)** follow the sunspots closely, at **0–1 year ($r$ = 0.68–0.69)**: they come from coronal mass ejections, which follow the number of active regions.\n\nTwo storm populations, two timings. **Caveat:** 94 yearly pairs, strongly autocorrelated (cycles are ~11 years long), so these $r$ are descriptive, not tests; a few big cycles (19, 21, 22) weigh heavily. **Next:** the most disturbed days (table), or split by season: storms cluster near the equinoxes (the Russell–McPherron effect).",
+  "graph/dynamic?": false,
+  "graph/id": "d75b17e3-7c41-529f-818d-58ff8007e459",
+  "graph/inputs": [],
+  "graph/language": "javascript",
+  "graph/name": "Strong storms follow the sunspots; moderate ones lag two years",
+  "graph/node": {
+    "node/created": 6,
+    "node/x": 1920,
+    "node/y": 800
+  },
+  "graph/parent": ["data/id", "d0ffadae-a021-576e-96d5-13f4e7749706"]
+}

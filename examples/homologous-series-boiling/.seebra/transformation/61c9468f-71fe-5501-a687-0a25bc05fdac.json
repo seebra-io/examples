@@ -1,0 +1,19 @@
+{
+  "transformation/content": {
+    "$file": "transforms/homologous-series-with-the-ch2-increment.polars.py"
+  },
+  "transformation/data-child": ["data/id", "8227b272-4463-50d5-b1ee-8e196849ca31"],
+  "transformation/dynamic?": true,
+  "transformation/environment": "runtime",
+  "transformation/id": "61c9468f-71fe-5501-a687-0a25bc05fdac",
+  "transformation/inputs": [],
+  "transformation/language": "polars",
+  "transformation/name": "Homologous series with the CH2 increment",
+  "transformation/name?": true,
+  "transformation/node": {
+    "node/x": 1000,
+    "node/y": 560
+  },
+  "transformation/parent": ["data/id", "a098f5e8-ebc2-5860-bb30-597b2b54ae4e"],
+  "transformation/units": "{}"
+}

@@ -1,0 +1,18 @@
+{
+  "graph/caption": "side",
+  "graph/content": {
+    "$file": "graphs/gambits-fade-with-rating.js"
+  },
+  "graph/description": "**Gambits do best where opponents can't refute them, and fade with rating.** White's gambits (King's, Danish, Blackmar-Diemer) score 52.5–56.5% for White from 1000 to 2199, 0.3–4.4 points above White's score in the band's other games; Black's gambits (Englund, Elephant, Latvian, Benko) score 46.2–54.3% for Black, around Black's usual 47.8–48.5%. Together they are 4.7–5.2% of the games from 1200 to 1999 and 2.2% at 2200+. Dots: the gambiteer's score with ±2 standard errors (small dots: under 200 games); grey ticks: that side's usual score in the band; numbers at the bottom: share of the band's games.\n\n**Hover** a dot for games, score, the side's baseline and the edge.\n\n**Caveat:** gambits are counted by family name only; gambit lines inside other families (Smith-Morra, Scotch Gambit, Stafford, Vienna Gambit) are not here. A gambit's score includes the games where it was declined.\n\n**Next:** drill into accepted against declined (King's Gambit Accepted/Declined in the opening dropdown); expand with the masters explorer for the King's Gambit (play=e2e4,e7e5,f2f4).",
+  "graph/dynamic?": false,
+  "graph/id": "659c3d00-0c75-55e7-8f70-46bdbd8933dc",
+  "graph/inputs": [],
+  "graph/language": "javascript",
+  "graph/name": "Gambits fade with rating",
+  "graph/node": {
+    "node/created": 4,
+    "node/x": 1000,
+    "node/y": 1760
+  },
+  "graph/parent": ["data/id", "56ec20f2-4963-5fd0-8444-44e118e3beed"]
+}

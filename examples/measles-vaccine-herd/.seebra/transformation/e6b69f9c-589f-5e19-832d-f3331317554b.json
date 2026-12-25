@@ -1,0 +1,19 @@
+{
+  "transformation/content": {
+    "$file": "transforms/resurgence-per-region-2016-19-against-2022-on.polars.py"
+  },
+  "transformation/data-child": ["data/id", "17e8ddf7-2034-5294-99c5-9d1ea5168b8c"],
+  "transformation/dynamic?": true,
+  "transformation/environment": "runtime",
+  "transformation/id": "e6b69f9c-589f-5e19-832d-f3331317554b",
+  "transformation/inputs": [],
+  "transformation/language": "polars",
+  "transformation/name": "Resurgence per region: 2016-19 against 2022 on",
+  "transformation/name?": true,
+  "transformation/node": {
+    "node/x": 1920,
+    "node/y": 560
+  },
+  "transformation/parent": ["data/id", "e075308e-4f50-582f-998e-b97a59f43668"],
+  "transformation/units": "{}"
+}

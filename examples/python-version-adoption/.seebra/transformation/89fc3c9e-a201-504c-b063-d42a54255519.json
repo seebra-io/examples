@@ -1,0 +1,21 @@
+{
+  "transformation/content": {
+    "$file": "transforms/pkg-weekly-share-per-python-version.polars.py"
+  },
+  "transformation/data-child": ["data/id", "5e37232f-ae3c-5e69-93e4-073036544689"],
+  "transformation/dynamic?": true,
+  "transformation/environment": "runtime",
+  "transformation/id": "89fc3c9e-a201-504c-b063-d42a54255519",
+  "transformation/inputs": [
+    ["data/id", "824c75a8-3261-5cef-a6cc-230afe322c90"]
+  ],
+  "transformation/language": "polars",
+  "transformation/name": "{{pkg}}: weekly share per Python version",
+  "transformation/name?": true,
+  "transformation/node": {
+    "node/x": 1460,
+    "node/y": 320
+  },
+  "transformation/parent": ["data/id", "20e0ea93-da1d-5180-a4c1-fbce17f1e176"],
+  "transformation/units": "{\"share_pc\":\"%\"}"
+}

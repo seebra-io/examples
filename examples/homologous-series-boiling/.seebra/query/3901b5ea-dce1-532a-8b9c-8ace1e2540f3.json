@@ -1,0 +1,19 @@
+{
+  "query/data-child": ["data/id", "c93682cf-b605-51e2-89df-f52c7959fe4a"],
+  "query/datasource": ["datasource/id", "d151e882-91e5-5dd5-a782-f60985b0ef13"],
+  "query/dynamic?": true,
+  "query/format": "",
+  "query/headers": "{}",
+  "query/id": "3901b5ea-dce1-532a-8b9c-8ace1e2540f3",
+  "query/key": "",
+  "query/method": "GET",
+  "query/name": "Formula, molar mass, SMILES and H-bond counts of the 102 compounds",
+  "query/node": {
+    "node/x": 540,
+    "node/y": 320
+  },
+  "query/params": "{}",
+  "query/path": "/compound/cid/263,7844,8005,12371,10992,8142,10977,10899,8174,13381,8129,11610,8103,11597,8914,31285,957,8125,6276,8004,1031,11675,10044,11255,10907,6403,11551,11542,10041,11215,11269,6589,11447,11260,11511,7907,11592,6556,11594,11582,7892,11233,11229,11412,11863,14018,12096,12048,11519,11507,7282,11512,177,176,261,7843,8007,264,6337,6327,8175,15600,2969,8182,6324,702,6341,6325,712,284,8130,8900,8094,8127,11006,6184,8058,8892,8102,297,887,6329,31289,8141,8158,454,356,379,8143,12391,8063,8003,8060,527,6334,1032,7852,8252,12389,12388,14257,7991/property/MolecularFormula,MolecularWeight,IUPACName,SMILES,HBondDonorCount,HBondAcceptorCount,XLogP,TPSA,HeavyAtomCount/JSON",
+  "query/request-body": "",
+  "query/units": "{}"
+}

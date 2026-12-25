@@ -1,0 +1,19 @@
+{
+  "transformation/content": {
+    "$file": "transforms/decaying-starlink-satellites-per-launch-year.polars.py"
+  },
+  "transformation/data-child": ["data/id", "d19038e9-8715-576f-af33-0748391a4fd7"],
+  "transformation/dynamic?": true,
+  "transformation/environment": "runtime",
+  "transformation/id": "13f0d27d-f7f3-58aa-b7c0-3c28032bdd8c",
+  "transformation/inputs": [],
+  "transformation/language": "polars",
+  "transformation/name": "Decaying Starlink satellites per launch year",
+  "transformation/name?": true,
+  "transformation/node": {
+    "node/x": 1920,
+    "node/y": 1040
+  },
+  "transformation/parent": ["data/id", "2b8b0123-7dbb-50b2-89a7-23d57dc244b2"],
+  "transformation/units": "{}"
+}

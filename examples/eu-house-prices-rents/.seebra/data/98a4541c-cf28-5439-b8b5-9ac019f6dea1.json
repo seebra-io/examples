@@ -1,0 +1,13 @@
+{
+  "data/content": "{\"since\":\"2010\",\"country\":\"NL\"}",
+  "data/id": "98a4541c-cf28-5439-b8b5-9ac019f6dea1",
+  "data/name": "Parameters",
+  "data/node": {
+    "node/width": 420,
+    "node/x": 80,
+    "node/y": 80
+  },
+  "data/parameter?": true,
+  "data/render?": true,
+  "data/type": "parameters"
+}

@@ -1,0 +1,10 @@
+{
+  "data/id": "78026bf9-855b-560d-bd7f-f4b1249e2575",
+  "data/name": "Alkane isomers C5-C8 against the straight chain data",
+  "data/node": {
+    "node/x": 1150,
+    "node/y": 800
+  },
+  "data/parent": ["transformation/id", "0e4dd3a1-b210-563b-852a-c8b5f6995936"],
+  "data/type": "json"
+}

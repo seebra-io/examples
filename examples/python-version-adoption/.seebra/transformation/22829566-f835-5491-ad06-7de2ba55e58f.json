@@ -1,0 +1,19 @@
+{
+  "transformation/content": {
+    "$file": "transforms/19-packages-share-on-end-of-life-python.sql"
+  },
+  "transformation/data-child": ["data/id", "18a1c779-f135-55e3-ad41-dcb1b269ea97"],
+  "transformation/dynamic?": true,
+  "transformation/environment": "runtime",
+  "transformation/id": "22829566-f835-5491-ad06-7de2ba55e58f",
+  "transformation/inputs": [],
+  "transformation/language": "sql",
+  "transformation/name": "19 packages: share on end-of-life Python",
+  "transformation/name?": true,
+  "transformation/node": {
+    "node/x": 1000,
+    "node/y": 560
+  },
+  "transformation/parent": ["data/id", "9d70b810-1669-5cfe-af23-da6e22f0ce16"],
+  "transformation/units": "{\"eol_share_pc\":\"%\",\"bugfix_share_pc\":\"%\"}"
+}

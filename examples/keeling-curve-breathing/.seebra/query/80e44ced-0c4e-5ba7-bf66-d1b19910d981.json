@@ -1,0 +1,19 @@
+{
+  "query/data-child": ["data/id", "6fe3334a-d3d4-51ed-a60a-52dc69f7fe1c"],
+  "query/datasource": ["datasource/id", "ccb6a786-2b6d-5d7c-971d-3a754699e931"],
+  "query/dynamic?": true,
+  "query/format": "csv",
+  "query/headers": "{}",
+  "query/id": "80e44ced-0c4e-5ba7-bf66-d1b19910d981",
+  "query/key": "",
+  "query/method": "GET",
+  "query/name": "Global marine-surface monthly CO₂ since 1979 (ppm)",
+  "query/node": {
+    "node/x": 540,
+    "node/y": 320
+  },
+  "query/params": "{}",
+  "query/path": "/co2/co2_mm_gl.csv",
+  "query/request-body": "",
+  "query/units": "{}"
+}

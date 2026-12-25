@@ -1,0 +1,19 @@
+{
+  "query/data-child": ["data/id", "455270bc-58d3-5810-b210-49e9d7e7b26c"],
+  "query/datasource": ["datasource/id", "4beb6036-9548-5271-88eb-3073fc19603d"],
+  "query/dynamic?": true,
+  "query/format": "",
+  "query/headers": "{}",
+  "query/id": "3de52850-64d1-59f9-a242-1558b94d4739",
+  "query/key": "",
+  "query/method": "GET",
+  "query/name": "Python releases: release, bugfix end and end of life",
+  "query/node": {
+    "node/x": 540,
+    "node/y": 560
+  },
+  "query/params": "{}",
+  "query/path": "/products/python",
+  "query/request-body": "",
+  "query/units": "{}"
+}

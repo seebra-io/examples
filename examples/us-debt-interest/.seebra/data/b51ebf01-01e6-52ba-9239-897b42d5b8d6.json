@@ -1,0 +1,13 @@
+{
+  "data/content": "{\"since\":\"2006\"}",
+  "data/id": "b51ebf01-01e6-52ba-9239-897b42d5b8d6",
+  "data/name": "Parameters",
+  "data/node": {
+    "node/width": 420,
+    "node/x": 80,
+    "node/y": 80
+  },
+  "data/parameter?": true,
+  "data/render?": true,
+  "data/type": "parameters"
+}

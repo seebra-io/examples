@@ -1,0 +1,20 @@
+{
+  "graph/caption": "side",
+  "graph/content": {
+    "$file": "graphs/the-solar-wind-that-drives-it.js"
+  },
+  "graph/description": "**The solar wind that drives Kp,** measured by ACE at the L1 point, 1.5 million km sunward, hourly for the last 30 days: speed $V$, the interplanetary field's north–south component $B_z$ (GSM; red where southward) and Newell et al. (2007)'s coupling function\n\n$$\\frac{d\\Phi_{MP}}{dt} = V^{4/3} B_T^{2/3} \\sin^{8/3}(\\theta/2),$$\n\nwith $B_T = \\sqrt{B_y^2 + B_z^2}$ and the clock angle $\\theta$ (shown ÷ 1000). The month's fastest wind was 624 km/s on 28 November (a high-speed stream; Kp reached 5- that evening), and the most southward field −6.3 nT on 4 December.\n\n**Caveat:** hours ACE flags as bad (dsflag ≠ 0) are dropped (512 good hours of the 720); ACE's 1-hour product lags real time by an hour or two, and the newer spacecraft (DSCOVR, SWFO-L1, IMAP) are in SWPC's 1-minute RTSW files, not here. **Next:** the lag correlation on the next slide puts numbers on what the eye sees.",
+  "graph/dynamic?": false,
+  "graph/id": "1ddbd375-804b-52e4-ba94-7219e75d870e",
+  "graph/inputs": [
+    ["data/id", "0a6f9a81-2cbe-5ae7-8e87-9d62bbd7cdae"]
+  ],
+  "graph/language": "javascript",
+  "graph/name": "The solar wind that drives it",
+  "graph/node": {
+    "node/created": 2,
+    "node/x": 1460,
+    "node/y": 1280
+  },
+  "graph/parent": ["data/id", "7f46490b-2700-56ad-83df-a687e7040c2b"]
+}

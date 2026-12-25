@@ -1,0 +1,10 @@
+{
+  "data/id": "5de18e06-b6fc-50e5-8bf8-0962db8ae772",
+  "data/name": "Release calendar with {{pkg}}'s share now data",
+  "data/node": {
+    "node/x": 1610,
+    "node/y": 800
+  },
+  "data/parent": ["transformation/id", "3a8cf64b-556c-59d2-8634-9a0d48e3ef88"],
+  "data/type": "json"
+}

@@ -1,0 +1,19 @@
+{
+  "transformation/content": {
+    "$file": "transforms/gaps-between-zeros-near-the-1021-th.js"
+  },
+  "transformation/data-child": ["data/id", "62d583ae-5eac-5ec0-92b3-b6a13b7f076d"],
+  "transformation/dynamic?": true,
+  "transformation/environment": "js-web-worker",
+  "transformation/id": "00393f6f-82c9-5947-9e1f-7f2b60387874",
+  "transformation/inputs": [],
+  "transformation/language": "javascript",
+  "transformation/name": "Gaps between zeros near the 10²¹-th",
+  "transformation/name?": true,
+  "transformation/node": {
+    "node/x": 1000,
+    "node/y": 560
+  },
+  "transformation/parent": ["data/id", "1c0488ae-b80a-57dc-80b7-9c6b15441525"],
+  "transformation/units": "{}"
+}

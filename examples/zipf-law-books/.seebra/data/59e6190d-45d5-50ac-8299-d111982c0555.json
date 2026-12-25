@@ -1,0 +1,10 @@
+{
+  "data/id": "59e6190d-45d5-50ac-8299-d111982c0555",
+  "data/name": "Rank-frequency curve, thinned, with the fitted line data",
+  "data/node": {
+    "node/x": 2530,
+    "node/y": 320
+  },
+  "data/parent": ["transformation/id", "53d595df-3f22-5cca-9fa7-96138aff9436"],
+  "data/type": "json"
+}

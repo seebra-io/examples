@@ -1,0 +1,10 @@
+{
+  "data/id": "d832d009-2c6b-52dc-82cd-79f024278dd0",
+  "data/name": "Properties, carbon number and branches data",
+  "data/node": {
+    "node/x": 1150,
+    "node/y": 80
+  },
+  "data/parent": ["transformation/id", "47efd78b-c05c-56e8-bcb6-e0712298d2ce"],
+  "data/type": "json"
+}

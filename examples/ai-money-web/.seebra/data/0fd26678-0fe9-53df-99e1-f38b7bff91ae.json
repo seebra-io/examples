@@ -1,0 +1,12 @@
+{
+  "data/id": "0fd26678-0fe9-53df-99e1-f38b7bff91ae",
+  "data/name": "Every deal, with its source",
+  "data/node": {
+    "node/created": 9,
+    "node/x": 690,
+    "node/y": 1040
+  },
+  "data/parent": ["transformation/id", "7767ecc9-939b-5fa6-8763-22a12a39c9d4"],
+  "data/presentation?": true,
+  "data/type": "json"
+}

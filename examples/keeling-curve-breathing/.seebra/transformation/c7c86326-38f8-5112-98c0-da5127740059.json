@@ -1,0 +1,19 @@
+{
+  "transformation/content": {
+    "$file": "transforms/monthly-co2-with-mid-month-time.polars.py"
+  },
+  "transformation/data-child": ["data/id", "1b5bddfc-195e-538f-b387-8677e8e131bc"],
+  "transformation/dynamic?": true,
+  "transformation/environment": "runtime",
+  "transformation/id": "c7c86326-38f8-5112-98c0-da5127740059",
+  "transformation/inputs": [],
+  "transformation/language": "polars",
+  "transformation/name": "Monthly CO₂ with mid-month time",
+  "transformation/name?": true,
+  "transformation/node": {
+    "node/x": 1460,
+    "node/y": 80
+  },
+  "transformation/parent": ["data/id", "7993a008-09c1-54e9-89ad-2da341a1662b"],
+  "transformation/units": "{}"
+}

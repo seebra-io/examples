@@ -1,0 +1,19 @@
+{
+  "transformation/content": {
+    "$file": "transforms/kelvin-per-branch-per-isomer-group.polars.py"
+  },
+  "transformation/data-child": ["data/id", "b3cb8206-e53f-55ae-8b50-1a53e3518ef6"],
+  "transformation/dynamic?": true,
+  "transformation/environment": "runtime",
+  "transformation/id": "19287d5b-adb5-5739-b7df-d9e38e343107",
+  "transformation/inputs": [],
+  "transformation/language": "polars",
+  "transformation/name": "Kelvin per branch, per isomer group",
+  "transformation/name?": true,
+  "transformation/node": {
+    "node/x": 1460,
+    "node/y": 1040
+  },
+  "transformation/parent": ["data/id", "78026bf9-855b-560d-bd7f-f4b1249e2575"],
+  "transformation/units": "{}"
+}

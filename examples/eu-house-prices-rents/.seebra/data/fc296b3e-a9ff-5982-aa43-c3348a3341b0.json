@@ -1,0 +1,10 @@
+{
+  "data/id": "fc296b3e-a9ff-5982-aa43-c3348a3341b0",
+  "data/name": "{{country}}: house prices of new and existing dwellings (prc_hpi_q) data",
+  "data/node": {
+    "node/x": 820,
+    "node/y": 800
+  },
+  "data/parent": ["query/id", "aa58641f-906a-5b94-bfb6-6e26f49a565a"],
+  "data/type": "json"
+}

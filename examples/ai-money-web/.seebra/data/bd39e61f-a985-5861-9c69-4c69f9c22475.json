@@ -1,0 +1,10 @@
+{
+  "data/id": "bd39e61f-a985-5861-9c69-4c69f9c22475",
+  "data/name": "Remaining performance obligations (backlog) at {{quarter}} data",
+  "data/node": {
+    "node/x": 820,
+    "node/y": 800
+  },
+  "data/parent": ["query/id", "102de15f-7532-5f5f-b4c3-5fb1d9a6493b"],
+  "data/type": "json"
+}

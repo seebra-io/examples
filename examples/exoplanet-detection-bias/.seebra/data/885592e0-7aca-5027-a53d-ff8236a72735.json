@@ -1,0 +1,10 @@
+{
+  "data/id": "885592e0-7aca-5027-a53d-ff8236a72735",
+  "data/name": "Small transiting planets per radius bin: all, and those with precise radii data",
+  "data/node": {
+    "node/x": 1610,
+    "node/y": 1520
+  },
+  "data/parent": ["transformation/id", "4f27604a-5bfb-5fe4-b54d-0f3c9490b1ef"],
+  "data/type": "json"
+}

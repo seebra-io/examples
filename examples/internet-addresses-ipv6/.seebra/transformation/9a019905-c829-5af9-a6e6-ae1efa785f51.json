@@ -1,0 +1,19 @@
+{
+  "transformation/content": {
+    "$file": "transforms/ipv4-and-ipv6-delegations-per-year-long.sql"
+  },
+  "transformation/data-child": ["data/id", "d1800398-7d8b-5798-94f0-a25251112711"],
+  "transformation/dynamic?": true,
+  "transformation/environment": "runtime",
+  "transformation/id": "9a019905-c829-5af9-a6e6-ae1efa785f51",
+  "transformation/inputs": [],
+  "transformation/language": "sql",
+  "transformation/name": "IPv4 and IPv6 delegations per year, long",
+  "transformation/name?": true,
+  "transformation/node": {
+    "node/x": 540,
+    "node/y": 1520
+  },
+  "transformation/parent": ["data/id", "81b1f11f-a5c2-5d70-8d9f-28b053c669d8"],
+  "transformation/units": "{}"
+}

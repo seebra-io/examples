@@ -1,4 +1,5 @@
 {
+  "buttons": [],
   "dashboard/id": "6235748e-48e8-5698-9ee0-19d01bb86152",
   "datas": [
     ["data/id", "98e3f6f4-9250-582f-b6b0-603e3f7609fe"],
@@ -10,11 +11,13 @@
     ["datasource/id", "f0e3ea60-c2da-569c-ac75-ce7b32dce5cf"]
   ],
   "description": "What's on Hacker News' front page now, from the Algolia search API: points and comments per story (log scales, click a dot for the thread). Statistics idea: a heavy tail. A few stories hold most of the points, so the mean sits well above the median, the typical story; with 30 stories one hit moves the mean a lot.",
+  "fits": [],
   "graphs": [
     ["graph/id", "4f026da3-f32c-51dd-83f1-d2261b259d64"],
     ["graph/id", "28c6794f-70c5-5de3-b2cb-8bb4209c8dc3"]
   ],
   "grids": [],
+  "models": [],
   "name": "Hacker News front page",
   "parameters": [],
   "queries": [

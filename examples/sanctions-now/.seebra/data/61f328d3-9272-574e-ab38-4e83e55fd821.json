@@ -1,0 +1,10 @@
+{
+  "data/id": "61f328d3-9272-574e-ab38-4e83e55fd821",
+  "data/name": "OFAC list updates in {{year}} data",
+  "data/node": {
+    "node/x": 820,
+    "node/y": 80
+  },
+  "data/parent": ["query/id", "a5c51b82-60cd-5386-8a5c-7e56535a5bac"],
+  "data/type": "json"
+}

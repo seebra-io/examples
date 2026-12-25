@@ -1,0 +1,10 @@
+{
+  "data/id": "8c61c1eb-d74d-5b0f-82c5-4fbf12a9489d",
+  "data/name": "Local trend and the detrended seasonal cycle data",
+  "data/node": {
+    "node/x": 2070,
+    "node/y": 80
+  },
+  "data/parent": ["transformation/id", "c216d4aa-b564-5366-888a-7a79a489b863"],
+  "data/type": "json"
+}

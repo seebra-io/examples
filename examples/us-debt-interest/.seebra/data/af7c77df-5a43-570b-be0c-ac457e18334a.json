@@ -1,0 +1,10 @@
+{
+  "data/id": "af7c77df-5a43-570b-be0c-ac457e18334a",
+  "data/name": "Outlays by function per fiscal year (Monthly Treasury Statement, table 9, September) data",
+  "data/node": {
+    "node/x": 820,
+    "node/y": 1040
+  },
+  "data/parent": ["query/id", "a25ccc6b-c5af-55cc-8690-ba8e3e6faf9a"],
+  "data/type": "json"
+}

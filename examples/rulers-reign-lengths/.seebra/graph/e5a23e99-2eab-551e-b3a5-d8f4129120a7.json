@@ -1,0 +1,18 @@
+{
+  "graph/caption": "side",
+  "graph/content": {
+    "$file": "graphs/the-first-year-is-the-most-dangerous.js"
+  },
+  "graph/description": "The **hazard** of being killed in office: rulers killed while $t$ years into their reign, divided by the reign-years lived at that stage (a rate per person-year, so long and short reigns are weighed fairly).\n\nFor Rome, Byzantium and the Ottomans the first year is the most dangerous: **6.2% per reign-year** (13 killed in 211 reign-years), against 1.2–2.2% in the bands after it and 0.2% beyond 20 years. East Asia's risk stays near 2–3% for the first two years, then falls to under 1%. Europe's crowns carry about 1% in the first year and less after; popes almost none.\n\n**Hover** a dot for the killed, the reign-years and the reigns that reached the band.\n\n*Next:* [Saleh (2019)](https://doi.org/10.1057/s41599-019-0366-y) modelled the same risk for Roman emperors: highest in the first year, falling, then rising again after about a decade; try finer bands for Rome alone (`tradition` filter in `t_hazard`).",
+  "graph/dynamic?": false,
+  "graph/id": "e5a23e99-2eab-551e-b3a5-d8f4129120a7",
+  "graph/inputs": [],
+  "graph/language": "javascript",
+  "graph/name": "The first year is the most dangerous",
+  "graph/node": {
+    "node/created": 4,
+    "node/x": 1920,
+    "node/y": 560
+  },
+  "graph/parent": ["data/id", "45b91ad6-43ea-5b7c-8ce9-c3077b02c67e"]
+}

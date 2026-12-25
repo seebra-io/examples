@@ -1,0 +1,16 @@
+{
+  "datasource/api-key-key": "api_key",
+  "datasource/auth-type": "none",
+  "datasource/headers": "{}",
+  "datasource/id": "26cb5ab0-6ef2-575e-9b0b-8c34151fd747",
+  "datasource/name": "OFAC Sanctions List Service (US Treasury)",
+  "datasource/node": {
+    "inputs": 1,
+    "node/x": 80,
+    "node/y": 560,
+    "outputs": 1
+  },
+  "datasource/params": "{}",
+  "datasource/type": "openapi",
+  "datasource/url": "https://sanctionslistservice.ofac.treas.gov"
+}

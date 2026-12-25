@@ -1,0 +1,10 @@
+{
+  "data/id": "5f07fbcf-75d5-5422-93f3-b60e1450c421",
+  "data/name": "Tokens: one row per word, in order data",
+  "data/node": {
+    "node/x": 1610,
+    "node/y": 320
+  },
+  "data/parent": ["transformation/id", "071fe5e7-d414-5bdc-8ada-1a1f31cea207"],
+  "data/type": "json"
+}

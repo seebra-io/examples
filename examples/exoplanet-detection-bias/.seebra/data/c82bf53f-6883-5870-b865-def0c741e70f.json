@@ -1,0 +1,10 @@
+{
+  "data/id": "c82bf53f-6883-5870-b865-def0c741e70f",
+  "data/name": "Every confirmed planet: method, facility, period, radius, mass and its provenance (pscomppars) data",
+  "data/node": {
+    "node/x": 820,
+    "node/y": 80
+  },
+  "data/parent": ["query/id", "144f62c4-25fd-509f-abe3-cadb038867e6"],
+  "data/type": "json"
+}

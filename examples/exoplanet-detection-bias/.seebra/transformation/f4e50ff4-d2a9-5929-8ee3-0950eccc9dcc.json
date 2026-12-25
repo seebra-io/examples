@@ -1,0 +1,19 @@
+{
+  "transformation/content": {
+    "$file": "transforms/discoveries-per-year-and-facility.polars.py"
+  },
+  "transformation/data-child": ["data/id", "7ff7ed6b-40ac-5ab1-bf02-d7f9c5b45205"],
+  "transformation/dynamic?": true,
+  "transformation/environment": "runtime",
+  "transformation/id": "f4e50ff4-d2a9-5929-8ee3-0950eccc9dcc",
+  "transformation/inputs": [],
+  "transformation/language": "polars",
+  "transformation/name": "Discoveries per year and facility",
+  "transformation/name?": true,
+  "transformation/node": {
+    "node/x": 1460,
+    "node/y": 1280
+  },
+  "transformation/parent": ["data/id", "b73424bd-fd02-5c35-9de0-7e6c635ba542"],
+  "transformation/units": "{}"
+}

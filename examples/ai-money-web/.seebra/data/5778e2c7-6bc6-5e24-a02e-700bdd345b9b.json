@@ -1,0 +1,13 @@
+{
+  "data/description": "Curated on 28 November 2026 from company filings (SEC 10-Q/10-K/8-K/S-1, SoftBank and TSMC investor relations), company announcements and press reports (CNBC, Bloomberg, TechCrunch, The Information, Axios). Every deal and figure carries its source link. Amounts in USD billions; deals run payer → payee, the way money goes or would go, with `certainty` saying whether the amount is firm, a ceiling (up to), conditional, a letter of intent, press-reported or an estimate. Balance sheets are each company's latest quarter; TTM figures are last fiscal year + this year to date − last year to date.",
+  "data/file": {
+    "$file": "data/ai-money.json"
+  },
+  "data/id": "5778e2c7-6bc6-5e24-a02e-700bdd345b9b",
+  "data/name": "Deals, balance sheets, the labs' numbers and projections",
+  "data/node": {
+    "node/x": 80,
+    "node/y": 320
+  },
+  "data/type": "application/json"
+}

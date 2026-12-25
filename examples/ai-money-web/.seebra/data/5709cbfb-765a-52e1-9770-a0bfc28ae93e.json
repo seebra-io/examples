@@ -1,0 +1,10 @@
+{
+  "data/id": "5709cbfb-765a-52e1-9770-a0bfc28ae93e",
+  "data/name": "Round trips: pairs with money both ways data",
+  "data/node": {
+    "node/x": 1150,
+    "node/y": 80
+  },
+  "data/parent": ["transformation/id", "241fd7ba-b898-5fdd-a8f9-1d0259b0df6d"],
+  "data/type": "json"
+}

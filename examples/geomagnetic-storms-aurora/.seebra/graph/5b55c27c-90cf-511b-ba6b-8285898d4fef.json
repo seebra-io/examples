@@ -1,0 +1,20 @@
+{
+  "graph/caption": "side",
+  "graph/content": {
+    "$file": "graphs/kp-now-the-last-month-and-the-next-three-days.js"
+  },
+  "graph/description": "**Kp now and over the last month.** Kp is the planetary geomagnetic index: the 3-hour disturbance of the horizontal field at mid-latitude observatories, on a quasi-log scale 0–9 in thirds (5-, 5o, 5+). NOAA's G scale starts at Kp 5 (G1) and ends at 9 (G5).\n\nIn the 30 days from 12 November to 12 December 2026 GFZ's nowcast peaked at **Kp 5-** twice (19 and 28 November: G1 as SWPC rounds), and averaged Kp 1.3: a quiet month near the end of solar cycle 25's maximum. SWPC forecasts Kp up to 3+ (unsettled) on 13–14 December.\n\n**Two agencies, two Kp:** SWPC's real-time Kp (8 stations) was higher than GFZ's nowcast (13 observatories, the official index) in 32 of 60 shared intervals, by up to a full unit, and lower in 3. **Hover** a bar for both.\n\n**Caveat:** the latest GFZ interval is still running (its value can be 0 until filled); nowcasts become definitive weeks later. **Next:** what drove these values (the solar wind), and where the aurora was.",
+  "graph/dynamic?": false,
+  "graph/id": "5b55c27c-90cf-511b-ba6b-8285898d4fef",
+  "graph/inputs": [
+    ["data/id", "a747aa4f-e31d-5ec0-b25c-8fb578a7679e"]
+  ],
+  "graph/language": "javascript",
+  "graph/name": "Kp now: the last month and the next three days",
+  "graph/node": {
+    "node/created": 1,
+    "node/x": 1460,
+    "node/y": 1040
+  },
+  "graph/parent": ["data/id", "0a6f9a81-2cbe-5ae7-8e87-9d62bbd7cdae"]
+}

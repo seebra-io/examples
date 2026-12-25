@@ -1,0 +1,10 @@
+{
+  "data/id": "bb6e8abc-af64-5858-9bc5-0aeead35983f",
+  "data/name": "Extremes and dates, one row per measure data",
+  "data/node": {
+    "node/x": 2530,
+    "node/y": 80
+  },
+  "data/parent": ["transformation/id", "7a690af2-31aa-5606-9bca-c6b17e254e4e"],
+  "data/type": "json"
+}

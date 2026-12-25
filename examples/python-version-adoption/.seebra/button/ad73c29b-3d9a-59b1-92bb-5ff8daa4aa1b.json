@@ -1,0 +1,15 @@
+{
+  "button/action": "",
+  "button/flipped?": false,
+  "button/id": "ad73c29b-3d9a-59b1-92bb-5ff8daa4aa1b",
+  "button/kind": "select",
+  "button/name": "Package",
+  "button/node": {
+    "node/x": 540,
+    "node/y": 80
+  },
+  "button/options": "numpy\nboto3\nrequests\npandas\nurllib3\ncertifi\ntyping-extensions\nsetuptools\npydantic\ncryptography\nsix\nfastapi\nscikit-learn\nmatplotlib\nflask\nawscli\npolars\ntorch\ndjango",
+  "button/param": "pkg",
+  "button/presentation?": true,
+  "button/value": ""
+}

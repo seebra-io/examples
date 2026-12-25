@@ -1,4 +1,5 @@
 {
+  "buttons": [],
   "dashboard/id": "ff988f9c-3896-587a-aa02-ecc6ffdf7aac",
   "datas": [
     ["data/id", "922359be-9c67-5ad5-b312-dd3502b959d2"],
@@ -16,12 +17,14 @@
     ["datasource/id", "8d5b4c1a-cc25-5628-b1c0-4fdaa1c240c0"]
   ],
   "description": "Every non-bird dinosaur genus in the Paleobiology Database: when each lived (first to last find), how many genera lived in each age of the Mesozoic and how fast they appeared and vanished, and where their fossils are dug up today against where those places were when the animals lived. Mind the third panel: the diversity curve rises and falls with how many fossils each age has. Next: The big five extinctions.",
+  "fits": [],
   "graphs": [
     ["graph/id", "7a6c57c5-8877-5f00-933d-b0e28a751d6e"],
     ["graph/id", "d6691c85-b4b6-5e0a-a4a8-4b768427394a"],
     ["graph/id", "e923e774-8f84-5baa-920c-faf2033eaf37"]
   ],
   "grids": [],
+  "models": [],
   "name": "Dinosaurs through time",
   "parameters": [],
   "queries": [

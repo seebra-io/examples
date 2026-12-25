@@ -1,0 +1,18 @@
+{
+  "graph/caption": "side",
+  "graph/content": {
+    "$file": "graphs/python-s-release-calendar-and-pkg-s-share-per.js"
+  },
+  "graph/description": "**Every Python minor version since 2.7**: bugfix support (green), then security fixes only (amber) until end of life, from endoflife.date (live), with today's line and the package's share of downloads at the right of each bar (red: past end of life). Since 3.13, releases get two years of bugfixes (PEP 602, as amended) and five years in all; 3.15 runs to October 2031. Python **2.7**, out of support since 1 January 2020, still has 0.16% of numpy's downloads: about 60,000 a day.\n\n**Caveat:** end of life means no more security fixes from python.org; Linux distributions (RHEL, Ubuntu LTS, Amazon Linux) patch their own builds for longer. **Next:** click a bar for the latest patch release; the table has every number.",
+  "graph/dynamic?": false,
+  "graph/id": "84b25bff-14b0-5576-82f1-865737a52bde",
+  "graph/inputs": [],
+  "graph/language": "javascript",
+  "graph/name": "Python's release calendar and {{pkg}}'s share per version",
+  "graph/node": {
+    "node/created": 6,
+    "node/x": 1920,
+    "node/y": 1040
+  },
+  "graph/parent": ["data/id", "5de18e06-b6fc-50e5-8bf8-0962db8ae772"]
+}

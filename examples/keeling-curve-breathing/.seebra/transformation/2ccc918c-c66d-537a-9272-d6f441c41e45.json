@@ -1,0 +1,21 @@
+{
+  "transformation/content": {
+    "$file": "transforms/amplitude-relative-to-each-station-s-first.polars.py"
+  },
+  "transformation/data-child": ["data/id", "8c1ce6aa-20ce-58d0-b50a-66a56c61ade3"],
+  "transformation/dynamic?": true,
+  "transformation/environment": "runtime",
+  "transformation/id": "2ccc918c-c66d-537a-9272-d6f441c41e45",
+  "transformation/inputs": [
+    ["data/id", "a445427d-6712-57f9-870e-852e7c3a647c"]
+  ],
+  "transformation/language": "polars",
+  "transformation/name": "Amplitude relative to each station's first decade",
+  "transformation/name?": true,
+  "transformation/node": {
+    "node/x": 2840,
+    "node/y": 320
+  },
+  "transformation/parent": ["data/id", "3ba94fed-bb19-548e-a489-eddf820592f9"],
+  "transformation/units": "{}"
+}

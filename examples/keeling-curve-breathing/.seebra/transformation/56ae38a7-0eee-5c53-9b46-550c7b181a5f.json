@@ -1,0 +1,19 @@
+{
+  "transformation/content": {
+    "$file": "transforms/growth-per-decade-and-station.sql"
+  },
+  "transformation/data-child": ["data/id", "6fcd5ea1-dd91-524c-bc93-d508a33b05bc"],
+  "transformation/dynamic?": true,
+  "transformation/environment": "runtime",
+  "transformation/id": "56ae38a7-0eee-5c53-9b46-550c7b181a5f",
+  "transformation/inputs": [],
+  "transformation/language": "sql",
+  "transformation/name": "Growth per decade and station",
+  "transformation/name?": true,
+  "transformation/node": {
+    "node/x": 2380,
+    "node/y": 320
+  },
+  "transformation/parent": ["data/id", "6fdbe78e-b575-562c-936c-b8ffa49cd9c0"],
+  "transformation/units": "{}"
+}

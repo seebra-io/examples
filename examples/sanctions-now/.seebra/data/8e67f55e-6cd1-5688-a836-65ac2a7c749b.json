@@ -1,0 +1,10 @@
+{
+  "data/id": "8e67f55e-6cd1-5688-a836-65ac2a7c749b",
+  "data/name": "OFAC's latest list update (change file) data",
+  "data/node": {
+    "node/x": 820,
+    "node/y": 320
+  },
+  "data/parent": ["query/id", "dfcb22b9-c209-57cd-ab4e-36efc0ae07cb"],
+  "data/type": "json"
+}

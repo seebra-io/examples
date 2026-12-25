@@ -1,0 +1,10 @@
+{
+  "data/id": "4880d9f8-7c6a-5277-8a62-a2a27164edbd",
+  "data/name": "Kaplan–Meier survival of a reign, per office data",
+  "data/node": {
+    "node/x": 1610,
+    "node/y": 80
+  },
+  "data/parent": ["transformation/id", "2a4978ec-833c-54de-9560-c8e3b0ce2577"],
+  "data/type": "json"
+}

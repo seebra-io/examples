@@ -1,0 +1,18 @@
+{
+  "graph/caption": "side",
+  "graph/content": {
+    "$file": "graphs/holocene-volcanoes-and-their-eruptions-since.js"
+  },
+  "graph/description": "**The world's 1,209 Holocene volcanoes** in the Smithsonian's *Volcanoes of the World*, sized by confirmed eruptions since `since` (parameter, default 1900) and coloured by the largest VEI among them.\n\nSince 1900, 436 volcanoes have had at least one confirmed eruption. The most active by eruption count are **Piton de la Fournaise** (Réunion, 102), **Asosan** (Japan, 75), **Klyuchevskoy** (Kamchatka, 74), Bezymianny (57) and Ruapehu (55): frequent, small eruptions on hotspots and subduction arcs. The large ones are elsewhere: Novarupta 1912, Pinatubo 1991 and Santa María 1902 (VEI 6) erupted once each.\n\n**Hover** a volcano for its record; **click** for its GVP page (eruption history, bulletin reports, photos). **Caveat:** an eruption is counted once however long it lasts (Stromboli's eruption since 1934 is one); 24 volcanoes with Holocene eruptions are not in the Holocene volcano list and are left off the map. **Next:** the frequency of each size (next slide).",
+  "graph/dynamic?": false,
+  "graph/id": "b1f729d4-e624-5de5-9928-f70ff9a48349",
+  "graph/inputs": [],
+  "graph/language": "javascript",
+  "graph/name": "Holocene volcanoes and their eruptions since {{since}}",
+  "graph/node": {
+    "node/created": 1,
+    "node/x": 1460,
+    "node/y": 800
+  },
+  "graph/parent": ["data/id", "46b0ff61-97ec-5071-ad63-b1ae48d7f6b6"]
+}

@@ -1,0 +1,18 @@
+{
+  "graph/caption": "side",
+  "graph/content": {
+    "$file": "graphs/addresses-and-networks-per-person-country-by.js"
+  },
+  "graph/description": "**IPv4 addresses per person (x) against AS numbers per million people (y)**, both on log scales: about 190 countries of 100,000 people or more, sized by population. The spread is four orders of magnitude: the US holds **4.7 addresses per person** and Sweden 2.97, China 0.24, India **0.03** and Nigeria 0.01. Seychelles is off the chart at **73.6 per person** and 766 ASNs per million: address holders registered there (AFRINIC) operate elsewhere. Small open economies (Iceland, Luxembourg, Estonia, Latvia) have the most networks per person, about 175 to 220 ASNs per million against the US's 95.\n\n**Caveat:** the country is where the holder is registered, not where addresses are used; populations are the World Bank's latest year (live). **Next:** click a dot for the country on RIPEstat, choose it in the Country dropdown, or open the table for every value.",
+  "graph/dynamic?": false,
+  "graph/id": "faa56bf4-37b8-54f5-9f6a-aed07bc22443",
+  "graph/inputs": [],
+  "graph/language": "javascript",
+  "graph/name": "Addresses and networks per person, country by country",
+  "graph/node": {
+    "node/created": 3,
+    "node/x": 1000,
+    "node/y": 1280
+  },
+  "graph/parent": ["data/id", "1518d598-08c6-51c4-8f61-1785f46c879a"]
+}

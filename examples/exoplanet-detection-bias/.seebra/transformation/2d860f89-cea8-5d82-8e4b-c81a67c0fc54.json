@@ -1,0 +1,19 @@
+{
+  "transformation/content": {
+    "$file": "transforms/rv-wobble-k-per-method-0-2-dex-bins-transit-and.polars.py"
+  },
+  "transformation/data-child": ["data/id", "9b5f465c-7c41-5b8c-b6cd-e4b79bbf8f98"],
+  "transformation/dynamic?": true,
+  "transformation/environment": "runtime",
+  "transformation/id": "2d860f89-cea8-5d82-8e4b-c81a67c0fc54",
+  "transformation/inputs": [],
+  "transformation/language": "polars",
+  "transformation/name": "RV wobble K per method (0.2-dex bins), transit and RV",
+  "transformation/name?": true,
+  "transformation/node": {
+    "node/x": 1460,
+    "node/y": 800
+  },
+  "transformation/parent": ["data/id", "b73424bd-fd02-5c35-9de0-7e6c635ba542"],
+  "transformation/units": "{}"
+}

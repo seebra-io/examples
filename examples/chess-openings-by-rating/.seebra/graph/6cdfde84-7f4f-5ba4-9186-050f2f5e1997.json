@@ -1,0 +1,18 @@
+{
+  "graph/caption": "side",
+  "graph/content": {
+    "$file": "graphs/replies-to-1-e4-and-1-d4-club-blitz-against.js"
+  },
+  "graph/description": "**Club blitz and master chess disagree about Black's replies.** After 1.e4, White scores 56.9% against the Scandinavian (1...d5) among masters but 50.5–51.0% in Lichess blitz; against the French (1...e6) 55.9% among masters and 50.4–51.5% in blitz. After 1.d4, the Queen's Gambit move 1...d5 gives White 55.5% among masters and 53.2–54.5% in blitz. The Sicilian is near White's normal edge everywhere (49.6–51.2% in blitz, 52.5% among masters). Lines are ordered by how much better White does among masters than among 2000+ blitz players.\n\n**Hover** a dot for the games, White's score and the draw rate.\n\n**Caveat:** blitz is only the first two moves of the game; masters are classical over-the-board games (mean ratings about 2,350–2,400) since the year in parameter `since` (2015), read live from the masters explorer: a different game, not only stronger players.\n\n**Next:** change `since` to see older masters; drill into one reply's second moves (masters?play=e2e4,d7d5).",
+  "graph/dynamic?": false,
+  "graph/id": "6cdfde84-7f4f-5ba4-9186-050f2f5e1997",
+  "graph/inputs": [],
+  "graph/language": "javascript",
+  "graph/name": "Replies to 1.e4 and 1.d4: club blitz against masters",
+  "graph/node": {
+    "node/created": 5,
+    "node/x": 1460,
+    "node/y": 320
+  },
+  "graph/parent": ["data/id", "3f166dc8-4ef6-5963-bc8c-2616d5a8a1cc"]
+}

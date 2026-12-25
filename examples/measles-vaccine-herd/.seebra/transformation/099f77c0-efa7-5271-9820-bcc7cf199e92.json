@@ -1,0 +1,19 @@
+{
+  "transformation/content": {
+    "$file": "transforms/incidence-per-immunity-band.sql"
+  },
+  "transformation/data-child": ["data/id", "a8e5dc6e-4c5f-5cfe-ae2b-61d09519ab06"],
+  "transformation/dynamic?": true,
+  "transformation/environment": "runtime",
+  "transformation/id": "099f77c0-efa7-5271-9820-bcc7cf199e92",
+  "transformation/inputs": [],
+  "transformation/language": "sql",
+  "transformation/name": "Incidence per immunity band",
+  "transformation/name?": true,
+  "transformation/node": {
+    "node/x": 1920,
+    "node/y": 80
+  },
+  "transformation/parent": ["data/id", "3b69b42e-416f-55ff-9d47-3602683e2a37"],
+  "transformation/units": "{}"
+}

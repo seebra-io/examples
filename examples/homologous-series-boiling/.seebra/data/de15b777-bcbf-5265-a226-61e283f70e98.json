@@ -1,0 +1,10 @@
+{
+  "data/id": "de15b777-bcbf-5265-a226-61e283f70e98",
+  "data/name": "Power-law and log fits per series data",
+  "data/node": {
+    "node/x": 1610,
+    "node/y": 80
+  },
+  "data/parent": ["transformation/id", "39cea8a1-0486-5925-b45c-c1456b581083"],
+  "data/type": "json"
+}

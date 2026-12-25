@@ -19,7 +19,7 @@ Queries:
 
 Transformations:
 
-- [Holidays](transforms/holidays.polars.py) (polars)
+- [Holidays](transforms/holidays.js) (javascript)
 - [With country names](transforms/with-country-names.sql) (sql)
 - [Holidays per day](transforms/holidays-per-day.polars.py) (polars)
 - [Against a Poisson rate (dispersion, P(at least))](transforms/against-a-poisson-rate-dispersion-p-at-least.polars.py) (polars)

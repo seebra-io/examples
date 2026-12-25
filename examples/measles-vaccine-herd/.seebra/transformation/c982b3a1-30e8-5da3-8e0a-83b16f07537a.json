@@ -1,0 +1,24 @@
+{
+  "transformation/content": {
+    "$file": "transforms/panel-coverage-cases-population-and-immunity-per.sql"
+  },
+  "transformation/data-child": ["data/id", "910845ff-386f-5bc5-98b3-247de3da237a"],
+  "transformation/dynamic?": true,
+  "transformation/environment": "runtime",
+  "transformation/id": "c982b3a1-30e8-5da3-8e0a-83b16f07537a",
+  "transformation/inputs": [
+    ["data/id", "2ec5f0cb-a675-57d9-8891-6c05e1332f02"],
+    ["data/id", "92f6090c-6ba9-536e-93a3-8e94810933ef"],
+    ["data/id", "3c2306ce-103d-5806-a20f-9466a91b8507"],
+    ["data/id", "7e0d67d4-06db-5b80-853c-c15d25c3fa96"]
+  ],
+  "transformation/language": "sql",
+  "transformation/name": "Panel: coverage, cases, population and immunity per country and year",
+  "transformation/name?": true,
+  "transformation/node": {
+    "node/x": 1000,
+    "node/y": 320
+  },
+  "transformation/parent": ["data/id", "3f518269-1ab8-5c08-9ae3-5e11eaf4fdf0"],
+  "transformation/units": "{\"mcv1\":\"%\",\"mcv2\":\"%\",\"immune\":\"%\",\"herd_low\":\"%\",\"herd_high\":\"%\"}"
+}

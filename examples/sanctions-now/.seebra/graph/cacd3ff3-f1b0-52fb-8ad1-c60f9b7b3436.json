@@ -1,0 +1,18 @@
+{
+  "graph/caption": "side",
+  "graph/content": {
+    "$file": "graphs/what-for-themes-list-by-list.js"
+  },
+  "graph/description": "**Targets per theme**, programmes grouped by what they are about. Russia and Ukraine dominates: about half of the UK's and the EU's lists and a third of OFAC's SDN list. OFAC leans on Iran, terrorism and drugs (cartels, under the counter-narcotics programmes); the UN list is mostly terrorism (ISIL, Al-Qaida, the Taliban), North Korea and Iraq.\n\n**Caveat:** a target under two programmes counts in both. **Drill down:** the programme table names each regime and its theme. **Expand:** the authorities' own regime pages (in the about text).",
+  "graph/dynamic?": false,
+  "graph/id": "cacd3ff3-f1b0-52fb-8ad1-c60f9b7b3436",
+  "graph/inputs": [],
+  "graph/language": "javascript",
+  "graph/name": "What for: themes, list by list",
+  "graph/node": {
+    "node/created": 2,
+    "node/x": 540,
+    "node/y": 1520
+  },
+  "graph/parent": ["data/id", "af15f9b0-5b17-5cc8-9fb0-120d02698cf6"]
+}

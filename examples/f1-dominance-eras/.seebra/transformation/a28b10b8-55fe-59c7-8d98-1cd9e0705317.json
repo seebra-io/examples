@@ -1,0 +1,19 @@
+{
+  "transformation/content": {
+    "$file": "transforms/season-the-points-race-of-the-eight-top-scorers.polars.py"
+  },
+  "transformation/data-child": ["data/id", "f34a5ce5-3bcb-5897-a05c-0670c064b8ca"],
+  "transformation/dynamic?": true,
+  "transformation/environment": "runtime",
+  "transformation/id": "a28b10b8-55fe-59c7-8d98-1cd9e0705317",
+  "transformation/inputs": [],
+  "transformation/language": "polars",
+  "transformation/name": "{{season}}: the points race of the eight top scorers, round by round",
+  "transformation/name?": true,
+  "transformation/node": {
+    "node/x": 1460,
+    "node/y": 320
+  },
+  "transformation/parent": ["data/id", "e4000070-3ef0-5e7b-ac19-683b00beb786"],
+  "transformation/units": "{}"
+}

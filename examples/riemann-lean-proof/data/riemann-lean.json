@@ -1,0 +1,559 @@
+{
+ "about": "Facts about the 2026 Lean proofs of the Riemann hypothesis, as their verification pages and repositories state them on 27 November 2026. Sizes and checks: Andrew Sutherland's pages at MIT (math.mit.edu/~drew/grh and /shortgrh); the short proof's own README and INDEX.md (github.com/lsernau/grh-lean); dates also from the Lean community's joint statement and Wikipedia. Nothing here says a mathematician has read the proofs: they are machine-checked.",
+ "as_of": "2026-11-27",
+ "compute": {
+  "psi_limit": 10000000,
+  "robin_limit": 1000000,
+  "about": "Limits for the board's own computations: Chebyshev's ψ(x) up to psi_limit, divisor sums up to robin_limit. Raise them to look further (both are sieves in the browser: 10⁸ takes seconds and about 100 MB)."
+ },
+ "editions": [
+  {
+   "edition": "Original (Alpöge)",
+   "released": "2026-11-20",
+   "by": "Levent Alpöge, with Claude",
+   "files": 175187,
+   "lines": 17374215,
+   "code_lines": 15531759,
+   "export_bytes": 61570595788,
+   "declarations": 1468418,
+   "lean": "v4.33.1",
+   "mathlib": "0df444a3 (21 Aug 2026)",
+   "checks": "https://math.mit.edu/~drew/grh/",
+   "source": "https://github.com/leanprover-community/riemann-hypothesis",
+   "announcement": "https://alpo.ge/remark.pdf",
+   "note": "Developed 6 Oct to 16 Nov 2026 (Wikipedia). Alpöge on the code: it is full of garbage but it compiles. The Lean community is cleaning it up in leanprover-community/riemann-hypothesis."
+  },
+  {
+   "edition": "Short, readable (grh/)",
+   "released": "2026-11-25",
+   "by": "Luke Sernau and colleagues at Anthropic, with Claude",
+   "files": 803,
+   "lines": 477124,
+   "code_lines": 299902,
+   "lib_code_lines": 177492,
+   "new_code_lines": 122410,
+   "export_bytes": 4485867644,
+   "declarations": 216571,
+   "lean": "v4.35.0",
+   "mathlib": "56a00585 (13 Oct 2026)",
+   "checks": "https://math.mit.edu/~drew/shortgrh/",
+   "source": "https://github.com/lsernau/grh-lean/tree/72fead102f663d5c7a407964a13dc0cf9d977207/grh",
+   "announcement": "https://github.com/lsernau/grh-lean",
+   "note": "Based on Alpöge's proof. Lib: 495 files, 177,492 code lines of results known in the literature but missing from Mathlib; New, Main and Statements: 308 files, 122,410 lines, the argument. Start at grh/GUIDE.md."
+  },
+  {
+   "edition": "Short, compact (grh-compact/)",
+   "released": "2026-11-25",
+   "by": "Luke Sernau and colleagues at Anthropic, with Claude",
+   "files": 794,
+   "lines": 112827,
+   "code_lines": 76149,
+   "export_bytes": 5172274528,
+   "declarations": 204583,
+   "lean": "v4.35.0",
+   "mathlib": "56a00585 (13 Oct 2026)",
+   "checks": "https://math.mit.edu/~drew/shortgrh/",
+   "source": "https://github.com/lsernau/grh-lean/tree/72fead102f663d5c7a407964a13dc0cf9d977207/grh-compact",
+   "announcement": "https://github.com/lsernau/grh-lean",
+   "note": "The same five theorems in a quarter of the lines; its proof terms are larger than the readable edition's (5.2 GB against 4.5 GB exported): fewer lines, more automation."
+  }
+ ],
+ "theorems": [
+  {
+   "theorem": "riemannHypothesis",
+   "states": "RiemannHypothesis, Mathlib's definition: every zero of ζ other than the trivial zeros −2, −4, … has real part 1/2.",
+   "file": "Mathlib/NumberTheory/LSeries/RiemannZeta.lean",
+   "url": "https://leanprover-community.github.io/mathlib4_docs/Mathlib/NumberTheory/LSeries/RiemannZeta.html#RiemannHypothesis"
+  },
+  {
+   "theorem": "riemannZeta_eq_zero_re",
+   "states": "RiemannZetaZerosOnLine: ζ(s) = 0, s not a trivial zero and s ≠ 1 imply re s = 1/2 (the same statement, spelled out in Statements.lean).",
+   "file": "src/Statements.lean",
+   "url": "https://github.com/lsernau/grh-lean/blob/72fead102f663d5c7a407964a13dc0cf9d977207/grh/src/Statements.lean"
+  },
+  {
+   "theorem": "LFunction_ne_zero_of_half_lt_re",
+   "states": "DirichletLNonvanishingRightOfHalf: for every Dirichlet character χ, L(s, χ) ≠ 0 when re s > 1/2 (except s = 1 for the trivial character). GRH for Dirichlet L-functions, half-plane form.",
+   "file": "src/Statements.lean",
+   "url": "https://github.com/lsernau/grh-lean/blob/72fead102f663d5c7a407964a13dc0cf9d977207/grh/src/Statements.lean"
+  },
+  {
+   "theorem": "LFunction_eq_zero_re",
+   "states": "DirichletLZerosOnLine: every zero of L(s, χ) with 0 < re s < 1 has re s = 1/2.",
+   "file": "src/Statements.lean",
+   "url": "https://github.com/lsernau/grh-lean/blob/72fead102f663d5c7a407964a13dc0cf9d977207/grh/src/Statements.lean"
+  },
+  {
+   "theorem": "LFunction_eq_zero_re_of_isPrimitive",
+   "states": "PrimitiveDirichletLZerosOnLine: the same for primitive characters (a special case).",
+   "file": "src/Statements.lean",
+   "url": "https://github.com/lsernau/grh-lean/blob/72fead102f663d5c7a407964a13dc0cf9d977207/grh/src/Statements.lean"
+  }
+ ],
+ "axioms": "#print axioms gives propext, Classical.choice and Quot.sound for all five theorems, in all three editions: Lean's standard axioms, nothing added.",
+ "timeline": [
+  {
+   "date": "1859-11-01",
+   "event": "Riemann's paper on the number of primes below a given size states the hypothesis",
+   "url": "https://en.wikipedia.org/wiki/On_the_Number_of_Primes_Less_Than_a_Given_Magnitude"
+  },
+  {
+   "date": "1976-01-01",
+   "event": "Schoenfeld: RH gives |ψ(x) − x| < √x log²x / 8π for x ≥ 73.2",
+   "url": "https://github.com/AndrewVSutherland/schoenfeld-rh-lean"
+  },
+  {
+   "date": "1984-01-01",
+   "event": "Robin: RH holds if and only if σ(n) < e^γ n log log n for all n > 5040",
+   "url": "https://oeis.org/A067698"
+  },
+  {
+   "date": "2000-05-24",
+   "event": "The Clay Mathematics Institute names RH a Millennium Prize Problem",
+   "url": "https://www.claymath.org/millennium/riemann-hypothesis/"
+  },
+  {
+   "date": "2026-11-20",
+   "event": "Alpöge releases a 17-million-line Lean proof of RH and of GRH for Dirichlet L-functions",
+   "url": "https://alpo.ge/remark.pdf"
+  },
+  {
+   "date": "2026-11-21",
+   "event": "The Lean FRO and the Mathlib Initiative: statement and proof are correct",
+   "url": "https://leanprover-community.github.io/blog/posts/riemann-hypothesis/"
+  },
+  {
+   "date": "2026-11-23",
+   "event": "Lean's paranoid kernel accepts the original export after 72 h 20 min",
+   "url": "https://math.mit.edu/~drew/grh/"
+  },
+  {
+   "date": "2026-11-25",
+   "event": "The short proof is published: a readable 300,000 and a compact 76,000 lines",
+   "url": "https://github.com/lsernau/grh-lean"
+  },
+  {
+   "date": "2026-11-26",
+   "event": "Sutherland's checks of both short editions pass; Schoenfeld's bound proved equivalent to RH in Lean",
+   "url": "https://math.mit.edu/~drew/shortgrh/"
+  }
+ ],
+ "checks": [
+  {
+   "edition": "Original (Alpöge)",
+   "check": "Compile all 175,187 modules (direct lean calls)",
+   "tool": "Lean v4.33.1",
+   "verdict": "pass",
+   "wall_s": null,
+   "finished": "2026-11-20T16:43:21Z",
+   "where": "",
+   "peak_gb": null,
+   "note": "zero errors",
+   "log": "https://math.mit.edu/~drew/grh/"
+  },
+  {
+   "edition": "Original (Alpöge)",
+   "check": "leanchecker replay, module by module",
+   "tool": "leanchecker",
+   "verdict": "pass",
+   "wall_s": null,
+   "finished": "2026-11-20T18:17:00Z",
+   "where": "",
+   "peak_gb": null,
+   "note": "175,187 of 175,187 modules",
+   "log": "https://math.mit.edu/~drew/grh/"
+  },
+  {
+   "edition": "Original (Alpöge)",
+   "check": "nanoda (independent kernel, Rust)",
+   "tool": "nanoda",
+   "verdict": "pass",
+   "wall_s": 1662,
+   "finished": "2026-11-20T19:05:45Z",
+   "where": "80 threads",
+   "peak_gb": null,
+   "note": "",
+   "log": "https://math.mit.edu/~drew/grh/nanoda.log"
+  },
+  {
+   "edition": "Original (Alpöge)",
+   "check": "Sandboxed lake build Main",
+   "tool": "lake",
+   "verdict": "pass",
+   "wall_s": null,
+   "finished": "2026-11-21T18:07:21Z",
+   "where": "",
+   "peak_gb": null,
+   "note": "reproduces the export byte for byte (61,570,595,788 bytes)",
+   "log": "https://math.mit.edu/~drew/grh/sandbox-timeline.txt"
+  },
+  {
+   "edition": "Original (Alpöge)",
+   "check": "Lean default kernel on the export",
+   "tool": "Lean v4.36.0",
+   "verdict": "pass",
+   "wall_s": 172980,
+   "finished": "2026-11-22T18:44:18Z",
+   "where": "",
+   "peak_gb": 82.6,
+   "note": "82.6 GiB peak; 9 h 8 min with a tuned allocator",
+   "log": "https://math.mit.edu/~drew/grh/lean-default-kernel.log"
+  },
+  {
+   "edition": "Original (Alpöge)",
+   "check": "Lean default kernel, tuned allocator",
+   "tool": "Lean v4.36.0",
+   "verdict": "pass",
+   "wall_s": 32880,
+   "finished": "2026-11-23T03:37:42Z",
+   "where": "",
+   "peak_gb": null,
+   "note": "",
+   "log": "https://math.mit.edu/~drew/grh/lean-default-kernel-tuned.log"
+  },
+  {
+   "edition": "Original (Alpöge)",
+   "check": "comparator: statement against Challenge.lean",
+   "tool": "comparator v4.33.0",
+   "verdict": "pass",
+   "wall_s": 230880,
+   "finished": "2026-11-23T09:10:39Z",
+   "where": "",
+   "peak_gb": null,
+   "note": "its lake build step was a stub; the authors compiled Challenge",
+   "log": "https://math.mit.edu/~drew/grh/comparator-v4.33.0.log"
+  },
+  {
+   "edition": "Original (Alpöge)",
+   "check": "Lean paranoid kernel on the export",
+   "tool": "Lean v4.36.0",
+   "verdict": "pass",
+   "wall_s": 260400,
+   "finished": "2026-11-23T19:01:08Z",
+   "where": "",
+   "peak_gb": 98.8,
+   "note": "98.8 GiB peak; 10 h 0 min with a tuned allocator",
+   "log": "https://math.mit.edu/~drew/grh/lean-paranoid-kernel.log"
+  },
+  {
+   "edition": "Original (Alpöge)",
+   "check": "lake comparator (end to end)",
+   "tool": "Lean v4.36.0",
+   "verdict": "pass",
+   "wall_s": 441900,
+   "finished": "2026-11-25T21:49:00Z",
+   "where": "",
+   "peak_gb": null,
+   "note": "Your solution is okay!",
+   "log": "https://math.mit.edu/~drew/grh/lake-comparator-v4.36.0.log"
+  },
+  {
+   "edition": "Original (Alpöge)",
+   "check": "con-leche (independent checker)",
+   "tool": "con-leche cd2eceab",
+   "verdict": "pass",
+   "wall_s": 195,
+   "finished": null,
+   "where": "64 threads",
+   "peak_gb": null,
+   "note": "1,468,418 declarations",
+   "log": "https://math.mit.edu/~drew/grh/con-leche-master.log"
+  },
+  {
+   "edition": "Original (Alpöge)",
+   "check": "con-ron --compare (independent checker)",
+   "tool": "con-ron 3f22699b",
+   "verdict": "pass",
+   "wall_s": 426,
+   "finished": null,
+   "where": "64 threads",
+   "peak_gb": null,
+   "note": "",
+   "log": "https://math.mit.edu/~drew/grh/con-ron-compare.log"
+  },
+  {
+   "edition": "Original (Alpöge)",
+   "check": "lean4lean (kernel written in Lean)",
+   "tool": "lean4lean 67f63b0c",
+   "verdict": "pass",
+   "wall_s": null,
+   "finished": null,
+   "where": "",
+   "peak_gb": null,
+   "note": "175,187 of 175,187 modules; five passed only with a raised fuel limit",
+   "log": "https://math.mit.edu/~drew/grh/lean4lean-raised-fuel.log"
+  },
+  {
+   "edition": "Original (Alpöge)",
+   "check": "con-leche and con-ron bundled with v4.36.0",
+   "tool": "bundled",
+   "verdict": "declined",
+   "wall_s": null,
+   "finished": null,
+   "where": "",
+   "peak_gb": null,
+   "note": "exit 2: the older binaries do not support one reflexive inductive type (a tool limit, not a rejection)",
+   "log": "https://math.mit.edu/~drew/grh/con-leche-bundled-4.36.log"
+  },
+  {
+   "edition": "Short, readable (grh/)",
+   "check": "Sandboxed lake build",
+   "tool": "Lean v4.35.0",
+   "verdict": "pass",
+   "wall_s": 1932,
+   "finished": "2026-11-25T23:05:36Z",
+   "where": "machine A: 16-core AMD Ryzen AI Max+ 395, 128 GB",
+   "peak_gb": null,
+   "note": "9,852 jobs",
+   "log": "https://math.mit.edu/~drew/shortgrh/readable-build.log"
+  },
+  {
+   "edition": "Short, compact (grh-compact/)",
+   "check": "Sandboxed lake build",
+   "tool": "Lean v4.35.0",
+   "verdict": "pass",
+   "wall_s": 2012,
+   "finished": "2026-11-25T23:06:56Z",
+   "where": "machine A: 16-core AMD Ryzen AI Max+ 395, 128 GB",
+   "peak_gb": null,
+   "note": "9,843 jobs",
+   "log": "https://math.mit.edu/~drew/shortgrh/compact-build.log"
+  },
+  {
+   "edition": "Short, readable (grh/)",
+   "check": "leanchecker replay, module by module",
+   "tool": "leanchecker",
+   "verdict": "pass",
+   "wall_s": 720,
+   "finished": "2026-11-25T23:19:24Z",
+   "where": "machine A: 16-core AMD Ryzen AI Max+ 395, 128 GB",
+   "peak_gb": null,
+   "note": "803 of 803 modules",
+   "log": "https://math.mit.edu/~drew/shortgrh/readable-replay-leanchecker.results.txt"
+  },
+  {
+   "edition": "Short, compact (grh-compact/)",
+   "check": "leanchecker replay, module by module",
+   "tool": "leanchecker",
+   "verdict": "pass",
+   "wall_s": 728,
+   "finished": "2026-11-25T23:19:32Z",
+   "where": "machine A: 16-core AMD Ryzen AI Max+ 395, 128 GB",
+   "peak_gb": null,
+   "note": "794 of 794 modules",
+   "log": "https://math.mit.edu/~drew/shortgrh/compact-replay-leanchecker.results.txt"
+  },
+  {
+   "edition": "Short, readable (grh/)",
+   "check": "Lean default kernel on the export",
+   "tool": "Lean v4.35.0",
+   "verdict": "pass",
+   "wall_s": 1769,
+   "finished": "2026-11-25T23:42:24Z",
+   "where": "",
+   "peak_gb": null,
+   "note": "",
+   "log": "https://math.mit.edu/~drew/shortgrh/"
+  },
+  {
+   "edition": "Short, compact (grh-compact/)",
+   "check": "Lean default kernel on the export",
+   "tool": "Lean v4.35.0",
+   "verdict": "pass",
+   "wall_s": 1985,
+   "finished": "2026-11-25T23:46:00Z",
+   "where": "",
+   "peak_gb": null,
+   "note": "",
+   "log": "https://math.mit.edu/~drew/shortgrh/"
+  },
+  {
+   "edition": "Short, readable (grh/)",
+   "check": "lean4lean (kernel written in Lean)",
+   "tool": "lean4lean v4.35.0",
+   "verdict": "pass",
+   "wall_s": 9305,
+   "finished": "2026-11-26T01:49:24Z",
+   "where": "",
+   "peak_gb": 332,
+   "note": "332 GB peak; 2 h 12 min on one definition, New.Variety.tiltTheory",
+   "log": "https://math.mit.edu/~drew/shortgrh/"
+  },
+  {
+   "edition": "Short, compact (grh-compact/)",
+   "check": "lean4lean (kernel written in Lean)",
+   "tool": "lean4lean v4.35.0",
+   "verdict": "pass",
+   "wall_s": 1719,
+   "finished": "2026-11-25T23:42:58Z",
+   "where": "",
+   "peak_gb": 7,
+   "note": "7 GB peak",
+   "log": "https://math.mit.edu/~drew/shortgrh/"
+  },
+  {
+   "edition": "Short, readable (grh/)",
+   "check": "lake comparator, not paranoid",
+   "tool": "Lean v4.35.0",
+   "verdict": "pass",
+   "wall_s": 2343,
+   "finished": "2026-11-26T00:46:56Z",
+   "where": "machine B: 192-core AWS r8a.48xlarge, 1.5 TB",
+   "peak_gb": null,
+   "note": "nanoda and the Lean kernel",
+   "log": "https://math.mit.edu/~drew/shortgrh/"
+  },
+  {
+   "edition": "Short, readable (grh/)",
+   "check": "lake comparator --paranoid",
+   "tool": "Lean v4.35.0",
+   "verdict": "pass",
+   "wall_s": 14999,
+   "finished": "2026-11-26T02:47:54Z",
+   "where": "machine B: 192-core AWS r8a.48xlarge, 1.5 TB",
+   "peak_gb": null,
+   "note": "nanoda, the paranoid and default kernels, lean4lean, con-leche, con-ron all accept",
+   "log": "https://math.mit.edu/~drew/shortgrh/readable-lake-comparator-paranoid-remote.log"
+  },
+  {
+   "edition": "Short, compact (grh-compact/)",
+   "check": "lake comparator --paranoid",
+   "tool": "Lean v4.35.0",
+   "verdict": "pass",
+   "wall_s": 7879,
+   "finished": "2026-11-26T00:49:14Z",
+   "where": "machine B: 192-core AWS r8a.48xlarge, 1.5 TB",
+   "peak_gb": null,
+   "note": "all stages accept",
+   "log": "https://math.mit.edu/~drew/shortgrh/compact-lake-comparator-paranoid-remote.log"
+  },
+  {
+   "edition": "Short, compact (grh-compact/)",
+   "check": "lake comparator --paranoid, second machine",
+   "tool": "Lean v4.35.0",
+   "verdict": "pass",
+   "wall_s": 9138,
+   "finished": "2026-11-26T01:39:22Z",
+   "where": "machine A: 16-core AMD Ryzen AI Max+ 395, 128 GB",
+   "peak_gb": null,
+   "note": "",
+   "log": "https://math.mit.edu/~drew/shortgrh/compact-lake-comparator-paranoid-local.log"
+  },
+  {
+   "edition": "Short, readable (grh/)",
+   "check": "lake comparator --paranoid, second machine",
+   "tool": "Lean v4.35.0",
+   "verdict": "not completed",
+   "wall_s": null,
+   "finished": "2026-11-26T01:34:10Z",
+   "where": "machine A: 16-core AMD Ryzen AI Max+ 395, 128 GB",
+   "peak_gb": null,
+   "note": "lean4lean needs 332 GB, the machine has 128 GB; stopped at 70 GB. The other stages accepted. No verdict.",
+   "log": "https://math.mit.edu/~drew/shortgrh/readable-lake-comparator-paranoid-local.log"
+  },
+  {
+   "edition": "Short, readable (grh/)",
+   "check": "con-leche --compare",
+   "tool": "con-leche 5dc36dc1",
+   "verdict": "pass",
+   "wall_s": null,
+   "finished": "2026-11-25T23:19:06Z",
+   "where": "machine B: 192-core AWS r8a.48xlarge, 1.5 TB",
+   "peak_gb": null,
+   "note": "216,571 solution and 52,173 challenge declarations",
+   "log": "https://math.mit.edu/~drew/shortgrh/"
+  },
+  {
+   "edition": "Short, compact (grh-compact/)",
+   "check": "con-leche --compare",
+   "tool": "con-leche 5dc36dc1",
+   "verdict": "pass",
+   "wall_s": null,
+   "finished": "2026-11-25T23:19:01Z",
+   "where": "machine B: 192-core AWS r8a.48xlarge, 1.5 TB",
+   "peak_gb": null,
+   "note": "204,583 solution and 52,173 challenge declarations",
+   "log": "https://math.mit.edu/~drew/shortgrh/"
+  },
+  {
+   "edition": "Short, readable (grh/)",
+   "check": "con-ron --compare",
+   "tool": "con-ron 3f22699b",
+   "verdict": "pass",
+   "wall_s": null,
+   "finished": "2026-11-25T23:19:16Z",
+   "where": "machine B: 192-core AWS r8a.48xlarge, 1.5 TB",
+   "peak_gb": null,
+   "note": "",
+   "log": "https://math.mit.edu/~drew/shortgrh/"
+  },
+  {
+   "edition": "Short, compact (grh-compact/)",
+   "check": "con-ron --compare",
+   "tool": "con-ron 3f22699b",
+   "verdict": "pass",
+   "wall_s": null,
+   "finished": "2026-11-25T23:19:19Z",
+   "where": "machine B: 192-core AWS r8a.48xlarge, 1.5 TB",
+   "peak_gb": null,
+   "note": "",
+   "log": "https://math.mit.edu/~drew/shortgrh/"
+  },
+  {
+   "edition": "Short, readable (grh/)",
+   "check": "con-leche --verified, bundled",
+   "tool": "con-leche v4.35.0",
+   "verdict": "pass",
+   "wall_s": 76,
+   "finished": null,
+   "where": "",
+   "peak_gb": null,
+   "note": "216,571 declarations",
+   "log": "https://math.mit.edu/~drew/shortgrh/"
+  },
+  {
+   "edition": "Short, compact (grh-compact/)",
+   "check": "con-leche --verified, bundled",
+   "tool": "con-leche v4.35.0",
+   "verdict": "pass",
+   "wall_s": 113,
+   "finished": null,
+   "where": "",
+   "peak_gb": null,
+   "note": "204,583 declarations",
+   "log": "https://math.mit.edu/~drew/shortgrh/"
+  },
+  {
+   "edition": "Short, readable (grh/)",
+   "check": "con-ron, bundled",
+   "tool": "con-ron v4.35.0",
+   "verdict": "pass",
+   "wall_s": 69,
+   "finished": null,
+   "where": "",
+   "peak_gb": null,
+   "note": "",
+   "log": "https://math.mit.edu/~drew/shortgrh/"
+  },
+  {
+   "edition": "Short, compact (grh-compact/)",
+   "check": "con-ron, bundled",
+   "tool": "con-ron v4.35.0",
+   "verdict": "pass",
+   "wall_s": 76,
+   "finished": null,
+   "where": "",
+   "peak_gb": null,
+   "note": "",
+   "log": "https://math.mit.edu/~drew/shortgrh/"
+  }
+ ],
+ "caveats": [
+  "Machine checks establish that Lean's kernels and several independent checkers accept proofs of the five statements from Lean's three standard axioms. They do not say that a mathematician has read the argument; the short proof's README: no mathematician has read it through, and no paper comes with it.",
+  "Whether the statements say what RH and GRH mean is a matter of reading Statements.lean and Mathlib's definitions (riemannZeta, DirichletCharacter.LFunction). The statement files import only Mathlib.",
+  "GRH here is for Dirichlet L-functions only (every modulus, every character); Dedekind, Hecke and automorphic L-functions are not covered.",
+  "The short proof builds on a later Mathlib (56a00585, 13 Oct 2026) than the original (0df444a3, 21 Aug 2026): of 50,232 declarations with the same name in both exports, 10,750 differ. Nobody has shown formally that the two Mathlibs agree on what the statements use.",
+  "Line counts measure source text, not difficulty: the compact edition has a quarter of the readable one's lines but a larger exported proof.",
+  "The board's own computations (zeros, ψ, divisor sums) are numerical checks to a finite height. They illustrate the hypothesis and what it implies; they prove nothing."
+ ]
+}

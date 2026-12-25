@@ -1,0 +1,10 @@
+{
+  "data/id": "bc092d6d-2b63-59f3-9b50-225493015c42",
+  "data/name": "Weekly seasonal cycle of every year data",
+  "data/node": {
+    "node/x": 2070,
+    "node/y": 800
+  },
+  "data/parent": ["transformation/id", "efb3a0d2-5cb1-5c83-af6f-86683bc4de04"],
+  "data/type": "json"
+}

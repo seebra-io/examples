@@ -1,0 +1,12 @@
+{
+  "data/id": "b652923b-9ee4-5244-98e2-d108f380fe46",
+  "data/name": "Every country below the threshold now",
+  "data/node": {
+    "node/created": 8,
+    "node/x": 1610,
+    "node/y": 800
+  },
+  "data/parent": ["transformation/id", "cc5f45ba-6cc0-59a5-a585-563ff18a87e3"],
+  "data/presentation?": true,
+  "data/type": "json"
+}

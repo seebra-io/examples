@@ -1,0 +1,19 @@
+{
+  "transformation/content": {
+    "$file": "transforms/the-oval-s-equatorward-edge-per-longitude.polars.py"
+  },
+  "transformation/data-child": ["data/id", "3c78d9d0-ebc6-5d22-a71f-b872a33d1384"],
+  "transformation/dynamic?": true,
+  "transformation/environment": "runtime",
+  "transformation/id": "eb3ee948-e208-5c3d-81d4-0dad2c34e276",
+  "transformation/inputs": [],
+  "transformation/language": "polars",
+  "transformation/name": "The oval's equatorward edge per longitude",
+  "transformation/name?": true,
+  "transformation/node": {
+    "node/x": 1460,
+    "node/y": 560
+  },
+  "transformation/parent": ["data/id", "a98297c8-e2c4-5042-adb1-36f85baa79e8"],
+  "transformation/units": "{}"
+}

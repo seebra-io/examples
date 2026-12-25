@@ -2,23 +2,25 @@
  "visuals": [
   {
    "n": 3,
-   "file": "3.91b0216c5bd44d0d11e50b903637a422.svg",
+   "file": "3.9aa3ad0e3277e67f39ceef082e4dbf60.svg",
    "kind": "svg",
    "static": true,
-   "at": "2026-11-18T14:41:09.557Z",
+   "at": "2026-12-25T12:03:00.102Z",
    "title": "Images per sol: the same 100 images, different exposures",
    "width": 1000,
-   "height": 500
+   "height": 500,
+   "bundle": "3.4e49fedc0bbb494b70aaa6df0d7ec9ba.json"
   },
   {
    "n": 4,
-   "file": "4.14c118d8c65220553ead38a5b24f49dc.svg",
+   "file": "4.0df0b665c9ebd9ab7f8f4d869416db2d.svg",
    "kind": "svg",
    "static": true,
-   "at": "2026-11-18T14:41:09.557Z",
+   "at": "2026-12-25T12:03:00.102Z",
    "title": "Which cameras took the newest 100 images",
    "width": 1000,
-   "height": 500
+   "height": 500,
+   "bundle": "4.0c7be8b6d6fb19ac8364196f7c84277e.json"
   }
  ]
 }

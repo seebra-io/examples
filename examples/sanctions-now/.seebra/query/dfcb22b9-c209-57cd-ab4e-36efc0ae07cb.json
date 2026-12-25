@@ -1,0 +1,19 @@
+{
+  "query/data-child": ["data/id", "8e67f55e-6cd1-5688-a836-65ac2a7c749b"],
+  "query/datasource": ["datasource/id", "26cb5ab0-6ef2-575e-9b0b-8c34151fd747"],
+  "query/dynamic?": true,
+  "query/format": "text",
+  "query/headers": "{}",
+  "query/id": "dfcb22b9-c209-57cd-ab4e-36efc0ae07cb",
+  "query/key": "",
+  "query/method": "GET",
+  "query/name": "OFAC's latest list update (change file)",
+  "query/node": {
+    "node/x": 540,
+    "node/y": 320
+  },
+  "query/params": "{}",
+  "query/path": "/changes/latest",
+  "query/request-body": "",
+  "query/units": "{}"
+}

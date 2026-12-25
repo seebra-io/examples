@@ -1,0 +1,19 @@
+{
+  "transformation/content": {
+    "$file": "transforms/the-chosen-isomer-group-group.sql"
+  },
+  "transformation/data-child": ["data/id", "39c1a61e-de21-586c-9b96-4315babff33a"],
+  "transformation/dynamic?": true,
+  "transformation/environment": "runtime",
+  "transformation/id": "07aba53c-ff9b-5c3c-86e0-dae0bd98199b",
+  "transformation/inputs": [],
+  "transformation/language": "sql",
+  "transformation/name": "The chosen isomer group: {{group}}",
+  "transformation/name?": true,
+  "transformation/node": {
+    "node/x": 1460,
+    "node/y": 1280
+  },
+  "transformation/parent": ["data/id", "78026bf9-855b-560d-bd7f-f4b1249e2575"],
+  "transformation/units": "{}"
+}

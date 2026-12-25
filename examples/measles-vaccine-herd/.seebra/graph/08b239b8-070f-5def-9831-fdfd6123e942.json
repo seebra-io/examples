@@ -1,0 +1,20 @@
+{
+  "graph/caption": "side",
+  "graph/content": {
+    "$file": "graphs/cases-against-immunity-every-country-year-since.js"
+  },
+  "graph/description": "**Cases against immunity, every country-year since 2010** (2,870 with cases, coverage and population). Below about 70% estimated immunity, measles is endemic: the median country-year reports **25 cases per million**, the pooled rate is **192 per million**. In the 70–80% band the median falls to 3.6, from 80% to the threshold to 1.0, and **above the band to 0.27 per million**: a hundredfold drop across the coverage range.\n\nBut the pooled rate barely moves past 80% (28 → 16 → 15.5 per million): high national coverage does not stop outbreaks. Mongolia (2025: MCV1 97%, 3,880 cases per million), Kyrgyzstan (2024: 91–94%, 1,991 per million) and Iraq (2024: 96%, 706 per million) are among the worst outbreaks since 2022. Older cohorts missed in earlier years and pockets of low coverage inside a country keep the virus going while the national average looks safe.\n\nBlack: the chosen country's path (dropdown), from its first to its last year.\n\n**Caveat:** a national average hides districts; immunity from past infection isn't counted; reported cases depend on surveillance. **Next:** colour by MCV2, or lag the cases by a year against coverage (outbreaks follow the gap).",
+  "graph/dynamic?": false,
+  "graph/id": "08b239b8-070f-5def-9831-fdfd6123e942",
+  "graph/inputs": [
+    ["data/id", "a8e5dc6e-4c5f-5cfe-ae2b-61d09519ab06"]
+  ],
+  "graph/language": "javascript",
+  "graph/name": "Cases against immunity, every country-year since 2010",
+  "graph/node": {
+    "node/created": 2,
+    "node/x": 1920,
+    "node/y": 1040
+  },
+  "graph/parent": ["data/id", "3b69b42e-416f-55ff-9d47-3602683e2a37"]
+}

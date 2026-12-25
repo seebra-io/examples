@@ -1,0 +1,70 @@
+{
+  "buttons": [],
+  "dashboard/id": "931d9d14-cee8-5574-a61b-ccead6c72a08",
+  "datas": [
+    ["data/id", "e01b6a70-93e3-57e5-9883-33ddb230435d"],
+    ["data/id", "45cfc299-f5de-5d29-b459-0a113915e118"],
+    ["data/id", "9870a99c-fa4e-5850-8498-11cc17435f55"],
+    ["data/id", "cb979b44-9876-5286-846b-74d1237f36a9"],
+    ["data/id", "cb318891-353f-5f78-a6de-8531f444587f"],
+    ["data/id", "cb2ee794-5874-5124-a72b-ed664df667e3"],
+    ["data/id", "6ead31a7-98db-5fea-82fc-c6ba18e48454"],
+    ["data/id", "abb3cb24-4ff3-5edf-9d1d-e1d5bed12379"],
+    ["data/id", "862be55d-087b-5c82-9215-491055f8e6cf"],
+    ["data/id", "5f07fbcf-75d5-5422-93f3-b60e1450c421"],
+    ["data/id", "680465e8-06bc-553b-bd5e-81e411669019"],
+    ["data/id", "0dac0eed-1ed2-545a-9cd6-8f0aa7e61ca0"],
+    ["data/id", "59e6190d-45d5-50ac-8299-d111982c0555"],
+    ["data/id", "cf981349-70fd-5cb3-b6dd-825f8790122d"],
+    ["data/id", "d965ebf2-32b0-5eba-8060-6f5438263f68"],
+    ["data/id", "89951ad1-e3df-5173-a4c4-76ad2b37b07d"],
+    ["data/id", "23ea4b25-fc74-5ed8-99a8-1267c909f6b3"],
+    ["data/id", "5a9498ee-e5a5-5883-8fe7-da9e8184868a"]
+  ],
+  "datasources": [
+    ["datasource/id", "ba7022c5-2143-5a04-ad95-f7981c07fe4e"]
+  ],
+  "description": "Question: does Zipf's law hold in every language, and what does a book's vocabulary look like? Five Project Gutenberg texts, read live as plain text from gutenberg.pglaf.org (Austen's Pride and Prejudice, Hugo's Les Misérables I, the Finnish Kalevala, and Kafka's Metamorphosis in English and German), are tokenised in Polars (lowercase, letters only, split, explode), ranked, and fitted. Zipf's exponent s is 1.11–1.16 for the English, French and German books and 0.73 for the Finnish Kalevala; at the same length (19,230 words) the Kalevala has used 7,876 distinct words and Austen 2,928, and Kafka's story has 60% more distinct words in German than in English. Heaps' β runs from 0.54 (Austen) to 0.77 (Kalevala); hapaxes are 39–63% of each vocabulary. Parameters book1–book5 take any Gutenberg id (a table suggests 18 in eight languages), focus picks the book for the word list, zipf_lo and zipf_hi set the fitting window. Caveat: A word here is a run of letters after lowercasing: 'don't' is two words, 'Elizabeth' and 'elizabeth' one, inflected forms (Finnish talossa, talosta) are all different words, and the Gutenberg front matter (title page, contents, illustration captions) inside the START/END markers is counted. Different editions and translators change the counts; the fitted s depends on the rank window (parameters zipf_lo, zipf_hi). Next: the same work in three languages (Pinocchio it/en/fi), a stop-word list, or lemmatised counts.",
+  "fits": [],
+  "graphs": [
+    ["graph/id", "d9d14d06-e0b6-5123-8b93-b67f9a1c3140"],
+    ["graph/id", "52d6d822-f515-555c-9b29-43c201a9cf65"],
+    ["graph/id", "c36d27ec-9ed3-5721-8912-995a3604b86d"],
+    ["graph/id", "3e69a267-15fc-511a-8c0a-a04d5bc52616"],
+    ["graph/id", "fce05028-eca7-51ed-90c5-570e0642465b"]
+  ],
+  "grids": [],
+  "models": [],
+  "name": "Zipf's law in books and languages",
+  "ontology": {
+    "$file": ".seebra/dashboard/931d9d14-cee8-5574-a61b-ccead6c72a08.ontology.json",
+    "$json": true
+  },
+  "parameters": [
+    ["data/id", "e01b6a70-93e3-57e5-9883-33ddb230435d"]
+  ],
+  "queries": [
+    ["query/id", "d299940c-3ba1-5e8c-84ec-5edabdb7d18b"],
+    ["query/id", "5f56c46a-55ef-571f-bff6-3c3003e204f8"],
+    ["query/id", "e93c70f1-7738-5345-ab2f-5655f140442f"],
+    ["query/id", "732bf4a3-6a5f-53e5-b66a-862d6e350c39"],
+    ["query/id", "901a3fdc-901b-5994-91d7-ec0a833469c3"]
+  ],
+  "studies": [],
+  "tables": [],
+  "texts": [],
+  "timers": [],
+  "transformations": [
+    ["transformation/id", "4aed611b-5f93-5e99-a96f-c5f22935dd4e"],
+    ["transformation/id", "466c95b2-cedf-5837-8943-7c663163de95"],
+    ["transformation/id", "071fe5e7-d414-5bdc-8ada-1a1f31cea207"],
+    ["transformation/id", "7a77b68a-fe20-588a-9d96-0d466b7cf0c6"],
+    ["transformation/id", "ea355545-1286-5584-945e-72e537801a86"],
+    ["transformation/id", "53d595df-3f22-5cca-9fa7-96138aff9436"],
+    ["transformation/id", "d0dc3400-a9e2-548d-97cb-1829cf49e743"],
+    ["transformation/id", "b2a0754e-cb49-5a72-9e45-91c2ef861243"],
+    ["transformation/id", "0731af22-49fd-5d10-8a3d-622b27e4e36b"],
+    ["transformation/id", "9e5cf797-08b8-55b1-928f-59843c85a2ac"],
+    ["transformation/id", "0eb6d34d-7115-5ba1-b8a6-11129ea23fd9"]
+  ]
+}

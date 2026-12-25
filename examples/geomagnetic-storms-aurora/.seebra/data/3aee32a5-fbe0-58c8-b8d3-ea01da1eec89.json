@@ -1,0 +1,10 @@
+{
+  "data/id": "3aee32a5-fbe0-58c8-b8d3-ea01da1eec89",
+  "data/name": "GFZ nowcast Kp since {{recent_from}} data",
+  "data/node": {
+    "node/x": 820,
+    "node/y": 320
+  },
+  "data/parent": ["query/id", "f6536f3e-b867-59ff-8447-c93557878dbc"],
+  "data/type": "json"
+}

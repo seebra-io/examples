@@ -1,4 +1,5 @@
 {
+  "buttons": [],
   "dashboard/id": "3182b7be-dcd9-5f00-b29a-69b47136638c",
   "datas": [
     ["data/id", "67299649-4a44-57a1-a7ad-a6ff2f9fc049"],
@@ -33,12 +34,14 @@
     ["datasource/id", "2fb3bd4a-e319-5379-a0ee-f65e75eba0b2"]
   ],
   "description": "Question: what is the state of the Iran conflict, and what do markets give for a nuclear deal, strikes, a leadership change or the Strait of Hormuz by a given month? The map lays Iran's nuclear and military sites (coordinates from Wikipedia, each linked), and USGS's seismic events of the last 30 days (with the distance to the nearest site) on GMRT terrain; a second map counts the aircraft adsb.lol sees within 250 nm of Tehran, of central Iran and of the Gulf: an empty Iran beside busy Gulf skies is what a closed airspace looks like. The odds chart is the ontology's 'outcome by deadline': each Polymarket 'by ...?' event is a probability curve over its deadlines (cumulative), and 'continues through ...?' a survival curve (the Israel-Iran ceasefire); Manifold adds play-money forecasts; UN News and GDELT the diplomacy. Caveats: there is no front line here, so 'who is winning' is read from the markets and the news, not from a map; nearly every seismic event in Iran is an earthquake (USGS labels an explosion only when it knows); adsb.lol's receivers are sparse in Iran, so an empty circle can also be missing coverage. Market prices are not probabilities (fees, thin trading; hollow dots break the ordering). GDELT allows one request every 5 seconds per address and often refuses (its table then stays empty; UN News doesn't depend on it): rerun it.",
+  "fits": [],
   "graphs": [
     ["graph/id", "73c5af08-a7e4-507b-ae34-86ebe806a262"],
     ["graph/id", "719bc51f-fa76-5f22-a952-66d3bad95bb2"],
     ["graph/id", "3536f070-9a16-5aa4-a6ef-d3c260c60ce4"]
   ],
   "grids": [],
+  "models": [],
   "name": "Iran: sites, airspace, odds and diplomacy",
   "ontology": {
     "$file": ".seebra/dashboard/3182b7be-dcd9-5f00-b29a-69b47136638c.ontology.json",

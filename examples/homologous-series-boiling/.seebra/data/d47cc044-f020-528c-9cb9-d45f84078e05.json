@@ -1,0 +1,12 @@
+{
+  "data/id": "d47cc044-f020-528c-9cb9-d45f84078e05",
+  "data/name": "Fits per series: power law and log law",
+  "data/node": {
+    "node/created": 7,
+    "node/x": 1610,
+    "node/y": 320
+  },
+  "data/parent": ["transformation/id", "3b2e1e9a-9985-5cd6-86aa-1ec5288790bc"],
+  "data/presentation?": true,
+  "data/type": "json"
+}

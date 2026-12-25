@@ -1,0 +1,21 @@
+{
+  "transformation/content": {
+    "$file": "transforms/price-to-rent-ratio-per-country-and-quarter-2015.polars.py"
+  },
+  "transformation/data-child": ["data/id", "07bac10c-e7a1-5591-9202-fbd27a0341f4"],
+  "transformation/dynamic?": true,
+  "transformation/environment": "runtime",
+  "transformation/id": "8d3ee66b-0e17-5c28-b2ce-de629d73e389",
+  "transformation/inputs": [
+    ["data/id", "62d593fa-3f58-58bb-9a83-cde5ee06f313"]
+  ],
+  "transformation/language": "polars",
+  "transformation/name": "Price-to-rent ratio per country and quarter (2015 = 100)",
+  "transformation/name?": true,
+  "transformation/node": {
+    "node/x": 1460,
+    "node/y": 80
+  },
+  "transformation/parent": ["data/id", "b4fa9e96-875b-5c2b-a83a-c151c96dcc58"],
+  "transformation/units": "{}"
+}

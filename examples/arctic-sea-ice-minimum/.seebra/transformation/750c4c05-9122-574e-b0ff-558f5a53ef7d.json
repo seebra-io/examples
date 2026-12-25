@@ -1,0 +1,21 @@
+{
+  "transformation/content": {
+    "$file": "transforms/daily-extent-of-both-hemispheres-cleaned.sql"
+  },
+  "transformation/data-child": ["data/id", "3c900a95-5b8e-5eca-8c1e-e027aba4bd4f"],
+  "transformation/dynamic?": true,
+  "transformation/environment": "runtime",
+  "transformation/id": "750c4c05-9122-574e-b0ff-558f5a53ef7d",
+  "transformation/inputs": [
+    ["data/id", "781e5da9-864e-5729-9e17-0e2651087574"]
+  ],
+  "transformation/language": "sql",
+  "transformation/name": "Daily extent of both hemispheres, cleaned",
+  "transformation/name?": true,
+  "transformation/node": {
+    "node/x": 1000,
+    "node/y": 80
+  },
+  "transformation/parent": ["data/id", "ac02a56a-11e4-58d5-943e-b61325697afe"],
+  "transformation/units": "{}"
+}

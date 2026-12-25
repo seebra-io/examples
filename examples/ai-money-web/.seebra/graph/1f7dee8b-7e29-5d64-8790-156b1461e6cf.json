@@ -1,0 +1,18 @@
+{
+  "graph/caption": "side",
+  "graph/content": {
+    "$file": "graphs/who-buys-from-whom-payer-payee-usd-billions.js"
+  },
+  "graph/description": "**The same deals summed per pair**, payers down the side (most paying first), payees across (most receiving first). Each cell is the headline total; **hover** for the firm part and the deals in it.\n\nOpenAI and Anthropic are the two biggest payers by far; Microsoft, Google, Amazon, Oracle and Broadcom the biggest payees. **Caveat:** deals without a disclosed amount (AMD's and Broadcom's chip deals with OpenAI, Meta's Nvidia GPUs, warrants) don't show here though they are large; headline amounts mix contracts over 5–10 years with one-off investments.",
+  "graph/dynamic?": false,
+  "graph/id": "1f7dee8b-7e29-5d64-8790-156b1461e6cf",
+  "graph/inputs": [],
+  "graph/language": "javascript",
+  "graph/name": "Who buys from whom: payer × payee, USD billions",
+  "graph/node": {
+    "node/created": 2,
+    "node/x": 1000,
+    "node/y": 320
+  },
+  "graph/parent": ["data/id", "0fd26678-0fe9-53df-99e1-f38b7bff91ae"]
+}

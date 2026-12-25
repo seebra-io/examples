@@ -1,0 +1,24 @@
+{
+  "transformation/content": {
+    "$file": "transforms/the-five-books-texts-one-row-each.polars.py"
+  },
+  "transformation/data-child": ["data/id", "abb3cb24-4ff3-5edf-9d1d-e1d5bed12379"],
+  "transformation/dynamic?": true,
+  "transformation/environment": "runtime",
+  "transformation/id": "4aed611b-5f93-5e99-a96f-c5f22935dd4e",
+  "transformation/inputs": [
+    ["data/id", "9870a99c-fa4e-5850-8498-11cc17435f55"],
+    ["data/id", "cb979b44-9876-5286-846b-74d1237f36a9"],
+    ["data/id", "cb318891-353f-5f78-a6de-8531f444587f"],
+    ["data/id", "cb2ee794-5874-5124-a72b-ed664df667e3"]
+  ],
+  "transformation/language": "polars",
+  "transformation/name": "The five books' texts, one row each",
+  "transformation/name?": true,
+  "transformation/node": {
+    "node/x": 1000,
+    "node/y": 80
+  },
+  "transformation/parent": ["data/id", "45cfc299-f5de-5d29-b459-0a113915e118"],
+  "transformation/units": "{}"
+}

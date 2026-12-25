@@ -1,0 +1,19 @@
+{
+  "transformation/content": {
+    "$file": "transforms/the-chosen-country-country.sql"
+  },
+  "transformation/data-child": ["data/id", "89a3ff07-a57c-581e-a762-be7878132bbc"],
+  "transformation/dynamic?": true,
+  "transformation/environment": "runtime",
+  "transformation/id": "87e13e2f-b7b4-599f-973c-5dd4655d1205",
+  "transformation/inputs": [],
+  "transformation/language": "sql",
+  "transformation/name": "The chosen country: {{country}}",
+  "transformation/name?": true,
+  "transformation/node": {
+    "node/x": 1460,
+    "node/y": 560
+  },
+  "transformation/parent": ["data/id", "910845ff-386f-5bc5-98b3-247de3da237a"],
+  "transformation/units": "{}"
+}

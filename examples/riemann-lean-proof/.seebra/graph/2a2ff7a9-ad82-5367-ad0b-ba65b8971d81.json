@@ -1,0 +1,20 @@
+{
+  "graph/caption": "side",
+  "graph/content": {
+    "$file": "graphs/the-zeros-make-the-primes-x-rebuilt-from-zeros.js"
+  },
+  "graph/description": "**Why primes care.** Riemann's explicit formula writes Chebyshev's prime-counting staircase $\\psi(x) = \\sum_{p^k \\le x} \\log p$ exactly as a sum over the zeros:\n\n$$\\psi(x) = x - \\sum_{\\rho} \\frac{x^{\\rho}}{\\rho} - \\log 2\\pi - \\tfrac12\\log\\!\\left(1 - x^{-2}\\right).$$\n\nEach pair of zeros adds one wave; with more zeros the waves build the steps at every prime power. A zero with real part $\\beta$ adds a wave of size $x^{\\beta}$: RH, $\\beta = \\tfrac12$ always, is the statement that no wave outgrows $\\sqrt{x}$. **Use the buttons** for 1 to 10,000 pairs of zeros (Gibbs-like overshoot remains at each step); **hover** a dot for its prime power.",
+  "graph/dynamic?": false,
+  "graph/id": "2a2ff7a9-ad82-5367-ad0b-ba65b8971d81",
+  "graph/inputs": [
+    ["data/id", "facd6c63-2b91-50cc-b747-7919f4a543bf"]
+  ],
+  "graph/language": "javascript",
+  "graph/name": "The zeros make the primes: ψ(x) rebuilt from zeros",
+  "graph/node": {
+    "node/created": 7,
+    "node/x": 1460,
+    "node/y": 1280
+  },
+  "graph/parent": ["data/id", "ed088157-1b60-54ec-b042-c331010a85ab"]
+}

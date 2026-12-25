@@ -1,0 +1,16 @@
+{
+  "datasource/api-key-key": "api_key",
+  "datasource/auth-type": "none",
+  "datasource/headers": "{}",
+  "datasource/id": "21b3ac54-7f2e-5028-98d4-51f947dc7e22",
+  "datasource/name": "Andrew Odlyzko's tables of zeros of ζ (University of Minnesota)",
+  "datasource/node": {
+    "inputs": 1,
+    "node/x": 80,
+    "node/y": 560,
+    "outputs": 1
+  },
+  "datasource/params": "{}",
+  "datasource/type": "openapi",
+  "datasource/url": "https://www-users.cse.umn.edu/~odlyzko/zeta_tables"
+}

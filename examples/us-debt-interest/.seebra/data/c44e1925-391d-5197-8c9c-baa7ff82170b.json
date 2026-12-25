@@ -1,0 +1,10 @@
+{
+  "data/id": "c44e1925-391d-5197-8c9c-baa7ff82170b",
+  "data/name": "Debt per month: held by the public and intragovernmental (US$ trillions) data",
+  "data/node": {
+    "node/x": 1150,
+    "node/y": 80
+  },
+  "data/parent": ["transformation/id", "56d96e7d-08ce-5a25-9a45-f95abb85343d"],
+  "data/type": "json"
+}

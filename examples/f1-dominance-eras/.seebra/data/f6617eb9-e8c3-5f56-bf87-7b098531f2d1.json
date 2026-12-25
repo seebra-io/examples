@@ -1,0 +1,10 @@
+{
+  "data/id": "f6617eb9-e8c3-5f56-bf87-7b098531f2d1",
+  "data/name": "Race winners, pages 1–8 (flattened) data",
+  "data/node": {
+    "node/x": 1150,
+    "node/y": 80
+  },
+  "data/parent": ["transformation/id", "1b71f607-727c-51b1-b3cb-bda8a4c7a972"],
+  "data/type": "json"
+}

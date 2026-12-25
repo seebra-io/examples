@@ -1,0 +1,3 @@
+data.filter((col("method") == "Transit") & col("radius_re").is_between(0.7, 6.0) & (col("period_d") < {{max_period}}) & (col("rel_radius_err") < {{max_rad_err}}))
+    .select("pl_name", "hostname", "disc_facility", "period_d", "radius_re", "rel_radius_err", "star_teff", "mass_me", "mass_kind", "link")
+    .with_columns(rel_radius_err = col("rel_radius_err").round(3), radius_re = col("radius_re").round(3), period_d = col("period_d").round(3))

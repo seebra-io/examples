@@ -1,0 +1,16 @@
+{
+  "datasource/api-key-key": "api_key",
+  "datasource/auth-type": "none",
+  "datasource/headers": "{}",
+  "datasource/id": "46d3a7cf-7d9c-5b83-bfb3-58f1a71d888d",
+  "datasource/name": "NOAA GML in-situ CO₂ observatories (text files)",
+  "datasource/node": {
+    "inputs": 1,
+    "node/x": 80,
+    "node/y": 560,
+    "outputs": 1
+  },
+  "datasource/params": "{}",
+  "datasource/type": "openapi",
+  "datasource/url": "https://gml.noaa.gov/aftp/data/trace_gases/co2/in-situ/surface/txt"
+}

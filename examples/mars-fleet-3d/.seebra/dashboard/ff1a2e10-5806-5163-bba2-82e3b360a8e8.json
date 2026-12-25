@@ -1,4 +1,5 @@
 {
+  "buttons": [],
   "dashboard/id": "ff1a2e10-5806-5163-bba2-82e3b360a8e8",
   "datas": [
     ["data/id", "9415a51e-d3f3-5571-93f3-34b7b217e49b"],
@@ -13,10 +14,12 @@
     ["datasource/id", "c448180a-597e-5dde-ac17-7626318a9f5e"]
   ],
   "description": "NASA's own 3D models of four Mars missions side by side: Mars Reconnaissance Orbiter, Mars Global Surveyor, the Opportunity rover and the Ingenuity helicopter, at the scale their files have or all the same size. Hover a spacecraft for what it did and its size in the file; beside them, every Mars model science.nasa.gov lists. Caveat: glTF's unit is the metre, but a model's makers don't always keep to it, so check a size against the mission's published one. Next: Perseverance: who built what, and NASA in 3D for the whole catalog.",
+  "fits": [],
   "graphs": [
     ["graph/id", "58bb6856-d037-5684-8527-f35c48cee9d1"]
   ],
   "grids": [],
+  "models": [],
   "name": "Mars in 3D: the spacecraft",
   "parameters": [],
   "queries": [

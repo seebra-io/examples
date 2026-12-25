@@ -1,0 +1,12 @@
+{
+  "data/id": "a8e5dc6e-4c5f-5cfe-ae2b-61d09519ab06",
+  "data/name": "Cases per million by immunity band, 2010 on",
+  "data/node": {
+    "node/created": 7,
+    "node/x": 2070,
+    "node/y": 80
+  },
+  "data/parent": ["transformation/id", "099f77c0-efa7-5271-9820-bcc7cf199e92"],
+  "data/presentation?": true,
+  "data/type": "json"
+}

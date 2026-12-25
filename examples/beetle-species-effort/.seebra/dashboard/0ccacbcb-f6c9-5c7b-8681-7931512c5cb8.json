@@ -1,4 +1,5 @@
 {
+  "buttons": [],
   "dashboard/id": "0ccacbcb-f6c9-5c7b-8681-7931512c5cb8",
   "datas": [
     ["data/id", "38f420b8-3ab8-5c54-8efa-2c97e99ca15c"],
@@ -16,11 +17,13 @@
     ["datasource/id", "39f16f7e-4b45-59b9-8571-88f2f36f894e"]
   ],
   "description": "Beetle (Coleoptera) records in GBIF from three Swedish provinces in 2024, counted per species. Statistics idea: a species count depends on effort. Rarefaction (Hurlbert's formula, from the binomial coefficients as lgamma) gives the species expected in a random subsample of n records, so provinces compare at equal effort; Chao1 estimates how many species exist from those seen once and twice, and singletons / records is the chance the next record is a new species. Caveats: GBIF records are not a random sample (surveys are clumped, observers chase rarities, provinces differ in size and habitat), and Chao1 is a lower bound.",
+  "fits": [],
   "graphs": [
     ["graph/id", "9a438088-31e2-5d52-a0f5-28d5e6a15b21"],
     ["graph/id", "857af2ee-7326-55ae-b2ae-4bf15fd8c1f2"]
   ],
   "grids": [],
+  "models": [],
   "name": "Beetle species and effort",
   "parameters": [],
   "queries": [

@@ -1,0 +1,18 @@
+{
+  "graph/caption": "side",
+  "graph/content": {
+    "$file": "graphs/gaining-and-losing-five-months-of-pkg.js"
+  },
+  "graph/description": "**Share in the window's first 30 days (circle) against the last 30 (dot)**, about five months apart. For **numpy** the gainers are 3.12 (29.8% → 34.5%) and 3.14 (4.7% → 9.0%, its share growing about 14% a month); 3.11 lost most (22.4% → 17.8%), and 3.10 fell from 13.4% to 10.8% as it reached end of life. In **boto3** (pick it) the end-of-life 3.9 *grew*, from 47% to **57%**, while 3.11 halved: AWS's own images keep 3.9 alive (Amazon Linux 2023's system Python is 3.9).\n\n**Caveat:** shares, not counts: a version can lose share while its downloads grow. **Next:** the launch of 3.15, day by day.",
+  "graph/dynamic?": false,
+  "graph/id": "ce580d8f-d7e0-52e4-91d5-09c8b030632c",
+  "graph/inputs": [],
+  "graph/language": "javascript",
+  "graph/name": "Gaining and losing: five months of {{pkg}}",
+  "graph/node": {
+    "node/created": 3,
+    "node/x": 1920,
+    "node/y": 560
+  },
+  "graph/parent": ["data/id", "824c75a8-3261-5cef-a6cc-230afe322c90"]
+}

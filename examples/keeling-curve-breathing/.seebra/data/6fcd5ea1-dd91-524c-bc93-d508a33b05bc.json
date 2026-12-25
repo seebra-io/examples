@@ -1,0 +1,12 @@
+{
+  "data/id": "6fcd5ea1-dd91-524c-bc93-d508a33b05bc",
+  "data/name": "Growth per decade at each station (ppm/yr)",
+  "data/node": {
+    "node/created": 6,
+    "node/x": 2530,
+    "node/y": 320
+  },
+  "data/parent": ["transformation/id", "56ae38a7-0eee-5c53-9b46-550c7b181a5f"],
+  "data/presentation?": true,
+  "data/type": "json"
+}

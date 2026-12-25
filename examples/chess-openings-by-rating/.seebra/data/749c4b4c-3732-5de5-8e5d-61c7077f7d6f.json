@@ -1,0 +1,10 @@
+{
+  "data/id": "749c4b4c-3732-5de5-8e5d-61c7077f7d6f",
+  "data/name": "Results by rating band, all openings data",
+  "data/node": {
+    "node/x": 690,
+    "node/y": 1040
+  },
+  "data/parent": ["transformation/id", "05061d6e-a115-546a-bb72-37bad44cedf5"],
+  "data/type": "json"
+}

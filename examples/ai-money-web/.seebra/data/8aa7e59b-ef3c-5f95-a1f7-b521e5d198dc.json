@@ -1,0 +1,10 @@
+{
+  "data/id": "8aa7e59b-ef3c-5f95-a1f7-b521e5d198dc",
+  "data/name": "Assets, every US filer, at {{quarter}} data",
+  "data/node": {
+    "node/x": 820,
+    "node/y": 560
+  },
+  "data/parent": ["query/id", "80d1c4ca-075a-55e2-a8a6-99c3f1eb8387"],
+  "data/type": "json"
+}

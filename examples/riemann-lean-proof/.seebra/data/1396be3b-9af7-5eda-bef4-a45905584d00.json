@@ -1,0 +1,13 @@
+{
+  "data/description": "Curated from the verification pages Andrew Sutherland keeps at MIT ([original](https://math.mit.edu/~drew/grh/), [short](https://math.mit.edu/~drew/shortgrh/)), the short proof's [README and INDEX](https://github.com/lsernau/grh-lean), the [Lean community's statement](https://leanprover-community.github.io/blog/posts/riemann-hypothesis/) and [Wikipedia](https://en.wikipedia.org/wiki/Alp%C3%B6ge's_proof_of_the_Riemann_hypothesis), as of 27 November 2026. Also holds the limits of the board's own computations (`compute`).",
+  "data/file": {
+    "$file": "data/riemann-lean.json"
+  },
+  "data/id": "1396be3b-9af7-5eda-bef4-a45905584d00",
+  "data/name": "The proofs: editions, statements, checks and dates",
+  "data/node": {
+    "node/x": 80,
+    "node/y": 320
+  },
+  "data/type": "application/json"
+}

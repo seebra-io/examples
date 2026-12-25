@@ -1,0 +1,19 @@
+{
+  "query/data-child": ["data/id", "04c2a603-5c9a-5f6d-9e49-b7a6a4108f61"],
+  "query/datasource": ["datasource/id", "ab98822a-7bfb-5b85-84b1-94aed035eeaf"],
+  "query/dynamic?": true,
+  "query/format": "json",
+  "query/headers": "{}",
+  "query/id": "9e905f72-936a-5482-8740-3549940368c6",
+  "query/key": "",
+  "query/method": "GET",
+  "query/name": "Qianfan (Spacesail): current element sets",
+  "query/node": {
+    "node/x": 540,
+    "node/y": 800
+  },
+  "query/params": "{\"GROUP\":\"qianfan\",\"FORMAT\":\"json\"}",
+  "query/path": "/NORAD/elements/gp.php",
+  "query/request-body": "",
+  "query/units": "{}"
+}

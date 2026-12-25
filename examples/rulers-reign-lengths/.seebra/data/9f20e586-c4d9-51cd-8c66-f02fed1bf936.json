@@ -1,0 +1,10 @@
+{
+  "data/id": "9f20e586-c4d9-51cd-8c66-f02fed1bf936",
+  "data/name": "Median reign by age at accession data",
+  "data/node": {
+    "node/x": 1610,
+    "node/y": 1280
+  },
+  "data/parent": ["transformation/id", "f0514499-1ab2-51eb-9494-735577157f0d"],
+  "data/type": "json"
+}

@@ -1,0 +1,19 @@
+{
+  "transformation/content": {
+    "$file": "transforms/days-cheshire-underfloor-radiators.polars.py"
+  },
+  "transformation/data-child": ["data/id", "fd561c75-e391-5f57-9d20-10901dc07a22"],
+  "transformation/dynamic?": true,
+  "transformation/environment": "runtime",
+  "transformation/id": "3834fb55-22db-59ff-a235-a9d8b9f5078e",
+  "transformation/inputs": [],
+  "transformation/language": "polars",
+  "transformation/name": "Days: Cheshire (underfloor + radiators)",
+  "transformation/name?": true,
+  "transformation/node": {
+    "node/x": 540,
+    "node/y": 80
+  },
+  "transformation/parent": ["data/id", "d4ff6d83-7324-56b9-acd6-25435f3c1981"],
+  "transformation/units": "{}"
+}

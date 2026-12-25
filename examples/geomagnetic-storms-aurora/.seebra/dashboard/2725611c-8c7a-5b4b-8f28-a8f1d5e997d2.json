@@ -1,0 +1,68 @@
+{
+  "buttons": [],
+  "dashboard/id": "2725611c-8c7a-5b4b-8f28-a8f1d5e997d2",
+  "datas": [
+    ["data/id", "8ccacabd-1541-5c5c-903a-8829fcdef223"],
+    ["data/id", "a747aa4f-e31d-5ec0-b25c-8fb578a7679e"],
+    ["data/id", "3aee32a5-fbe0-58c8-b8d3-ea01da1eec89"],
+    ["data/id", "2dfbd365-f918-5755-85d7-c28ce218bdad"],
+    ["data/id", "613ed0e2-eab6-5f6c-b990-a1812ae20089"],
+    ["data/id", "054c7965-46d0-5959-b2ee-0d716df98162"],
+    ["data/id", "37bd549f-903e-5275-8d03-30b2cdbf15bc"],
+    ["data/id", "0a6f9a81-2cbe-5ae7-8e87-9d62bbd7cdae"],
+    ["data/id", "7f46490b-2700-56ad-83df-a687e7040c2b"],
+    ["data/id", "1a7dfcac-ac5f-5b91-995a-dc0671cc808b"],
+    ["data/id", "48daef0d-e4fe-5c60-88e0-e23ef9078228"],
+    ["data/id", "a98297c8-e2c4-5042-adb1-36f85baa79e8"],
+    ["data/id", "9cab7cc8-1bed-50fb-ab09-e92be2d1f268"],
+    ["data/id", "3c78d9d0-ebc6-5d22-a71f-b872a33d1384"],
+    ["data/id", "9a606e17-6b8d-53cb-abc6-0511dfe9750b"],
+    ["data/id", "de011d40-cb83-5a71-9333-61fd113cfc89"],
+    ["data/id", "d0ffadae-a021-576e-96d5-13f4e7749706"],
+    ["data/id", "de885685-1470-54ae-a57b-485d4dd8cb43"]
+  ],
+  "datasources": [
+    ["datasource/id", "aa23a586-6690-5a37-9d84-7c58e6158c49"],
+    ["datasource/id", "d94c0ca6-a32f-599c-aa28-04995d023c36"]
+  ],
+  "description": "Question: how disturbed is Earth's magnetic field right now, what in the solar wind drives it, how far toward the equator does the aurora reach, and how do geomagnetic storms follow the 11-year solar cycle? Data: NOAA SWPC's Kp (observed, estimated and 3-day forecast), ACE's hourly solar wind at L1 and the OVATION aurora forecast, read live; GFZ Potsdam's nowcast Kp from the `recent_from` parameter, read live; and GFZ's definitive Kp, Ap and sunspot number per day since 1932 (kept file, CC BY 4.0). Steps (all Polars but one JavaScript reshaping of OVATION's array of triples): G levels from Kp in thirds; the solar wind on GFZ's clock with Newell's coupling function; a lag correlation of Kp against the wind 0–24 h earlier; the oval's equatorward edge per longitude; storm days, storms and strong storms per year; and their lag correlation with sunspots. Findings (12 Dec 2026): a quiet month (Kp peaked at 5-); SWPC's real-time Kp ran a third above GFZ's in half the intervals; Newell's coupling predicts Kp best (r = 0.595) two hours after ACE sees it, the field's southward turning, not the speed, sets the timing; the oval's edge dipped to 63°N over Alaska and 49°S south of Australia. Since 1932 storm days peak two years after sunspot maximum (r = 0.62 at +2 yr) while G3+ days track the cycle itself (r = 0.69 at +1 yr); 11 May 2024 was the second most disturbed day since 1932 (Ap 271, after 13 Nov 1960). Caveats: SWPC and GFZ Kp differ; nowcasts change; OVATION is a model; G levels use SWPC's rounding (5- = G1). Next: storms by season (equinox effect), Dst from Kyoto, or DONKI's CME list joined to the storm starts.",
+  "fits": [],
+  "graphs": [
+    ["graph/id", "5b55c27c-90cf-511b-ba6b-8285898d4fef"],
+    ["graph/id", "1ddbd375-804b-52e4-ba94-7219e75d870e"],
+    ["graph/id", "0190b424-60f6-5869-b6f9-7a8853c84de3"],
+    ["graph/id", "df60454b-acfc-5351-9f72-41af70e1dd80"],
+    ["graph/id", "d98fca94-045f-5494-a0d3-c8c1dff8fa92"],
+    ["graph/id", "d75b17e3-7c41-529f-818d-58ff8007e459"]
+  ],
+  "grids": [],
+  "models": [],
+  "name": "Geomagnetic storms and the aurora: Kp, the solar wind and the solar cycle",
+  "parameters": [
+    ["data/id", "8ccacabd-1541-5c5c-903a-8829fcdef223"]
+  ],
+  "queries": [
+    ["query/id", "43e226a7-19d8-59ae-aee8-5269ab0d59ef"],
+    ["query/id", "f6536f3e-b867-59ff-8447-c93557878dbc"],
+    ["query/id", "cc3acf08-e41a-5b7e-a66e-372ff0f864b5"],
+    ["query/id", "c3ba84fc-c34d-5141-a4d2-48fa36d43de8"],
+    ["query/id", "aac7e363-5bc2-5d3f-a826-6549c81293df"]
+  ],
+  "studies": [],
+  "tables": [],
+  "texts": [],
+  "timers": [],
+  "transformations": [
+    ["transformation/id", "eba21a50-7040-5a03-a42e-1e14c8e4b334"],
+    ["transformation/id", "290da0b0-5841-5057-901c-e3dd9c6d4b1b"],
+    ["transformation/id", "785f6a67-3e69-50c8-a267-db31472e8331"],
+    ["transformation/id", "04f3137b-1bd8-57e4-904d-2cafa9258ddc"],
+    ["transformation/id", "b939e47e-f3ad-5b9a-b5d0-baa9f82f7558"],
+    ["transformation/id", "cd186b70-7faf-5eee-b810-3bf927428a38"],
+    ["transformation/id", "eb3ee948-e208-5c3d-81d4-0dad2c34e276"],
+    ["transformation/id", "456380f7-67cd-5320-a45e-e19adb2aaacb"],
+    ["transformation/id", "13fcbbdc-ab15-5dfc-924d-d7d22df6c2a4"],
+    ["transformation/id", "85e99efe-0a4c-56f4-a948-e82497c78d8a"],
+    ["transformation/id", "de1bf837-b658-50f9-b862-4809a2c18d8d"]
+  ]
+}

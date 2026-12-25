@@ -1,0 +1,10 @@
+{
+  "data/id": "a747aa4f-e31d-5ec0-b25c-8fb578a7679e",
+  "data/name": "SWPC Kp: last 7 days observed, today estimated, 3 days forecast data",
+  "data/node": {
+    "node/x": 820,
+    "node/y": 80
+  },
+  "data/parent": ["query/id", "43e226a7-19d8-59ae-aee8-5269ab0d59ef"],
+  "data/type": "json"
+}

@@ -1,0 +1,19 @@
+{
+  "transformation/content": {
+    "$file": "transforms/starlink-launch-cohorts-where-each-launch-s.polars.py"
+  },
+  "transformation/data-child": ["data/id", "6319630c-f7ac-532a-95c5-85a206fb22ff"],
+  "transformation/dynamic?": true,
+  "transformation/environment": "runtime",
+  "transformation/id": "b7f9a05b-ac19-5cec-9fd7-ff4200bb0863",
+  "transformation/inputs": [],
+  "transformation/language": "polars",
+  "transformation/name": "Starlink launch cohorts: where each launch's satellites are now",
+  "transformation/name?": true,
+  "transformation/node": {
+    "node/x": 1920,
+    "node/y": 560
+  },
+  "transformation/parent": ["data/id", "2b8b0123-7dbb-50b2-89a7-23d57dc244b2"],
+  "transformation/units": "{}"
+}

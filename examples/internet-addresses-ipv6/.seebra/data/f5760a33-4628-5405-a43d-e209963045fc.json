@@ -1,0 +1,10 @@
+{
+  "data/id": "f5760a33-4628-5405-a43d-e209963045fc",
+  "data/name": "IPv6-capable users in {{cc}}, daily (APNIC Labs) data",
+  "data/node": {
+    "node/x": 820,
+    "node/y": 560
+  },
+  "data/parent": ["query/id", "3774d8c7-ad77-55fc-b4e4-e0deb9439d21"],
+  "data/type": "json"
+}

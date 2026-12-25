@@ -1,0 +1,24 @@
+{
+  "transformation/content": {
+    "$file": "transforms/five-constellations-in-one-table.sql"
+  },
+  "transformation/data-child": ["data/id", "82b42cbc-81ff-56b0-9e4f-357cd465c7bf"],
+  "transformation/dynamic?": true,
+  "transformation/environment": "runtime",
+  "transformation/id": "5a5aafcf-ed42-59a0-a33b-cbd34377841f",
+  "transformation/inputs": [
+    ["data/id", "bcc3101f-2ae1-57d9-92ab-bbf07eed7326"],
+    ["data/id", "134e1825-9c0b-5f01-8e06-d69af4756b62"],
+    ["data/id", "04c2a603-5c9a-5f6d-9e49-b7a6a4108f61"],
+    ["data/id", "37edd435-7323-5a60-8bb4-97f593d06a30"]
+  ],
+  "transformation/language": "sql",
+  "transformation/name": "Five constellations in one table",
+  "transformation/name?": true,
+  "transformation/node": {
+    "node/x": 1000,
+    "node/y": 80
+  },
+  "transformation/parent": ["data/id", "b5023b2c-a742-55d8-9a71-e472141b213b"],
+  "transformation/units": "{}"
+}

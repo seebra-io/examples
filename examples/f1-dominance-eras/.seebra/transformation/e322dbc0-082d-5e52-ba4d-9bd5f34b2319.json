@@ -1,0 +1,19 @@
+{
+  "transformation/content": {
+    "$file": "transforms/dominance-per-season-top-winner-s-share.sql"
+  },
+  "transformation/data-child": ["data/id", "03236a30-8901-5798-8f65-abb231213186"],
+  "transformation/dynamic?": true,
+  "transformation/environment": "runtime",
+  "transformation/id": "e322dbc0-082d-5e52-ba4d-9bd5f34b2319",
+  "transformation/inputs": [],
+  "transformation/language": "sql",
+  "transformation/name": "Dominance per season: top winner's share, Herfindahl index of wins, pole-to-win",
+  "transformation/name?": true,
+  "transformation/node": {
+    "node/x": 1920,
+    "node/y": 80
+  },
+  "transformation/parent": ["data/id", "58842fc7-ec52-53f1-b85f-ec7eae2f1053"],
+  "transformation/units": "{\"top_driver_share_pct\":\"%\",\"top_team_share_pct\":\"%\",\"pole_to_win_pct\":\"%\"}"
+}

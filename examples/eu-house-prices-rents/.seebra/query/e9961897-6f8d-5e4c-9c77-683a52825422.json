@@ -1,0 +1,19 @@
+{
+  "query/data-child": ["data/id", "6b4b6730-5d7d-59c9-b644-132a8632fa44"],
+  "query/datasource": ["datasource/id", "1edf9564-14d9-58a0-94d4-6ee28a6deefc"],
+  "query/dynamic?": true,
+  "query/format": "",
+  "query/headers": "{}",
+  "query/id": "e9961897-6f8d-5e4c-9c77-683a52825422",
+  "query/key": "",
+  "query/method": "GET",
+  "query/name": "House price index, all dwellings, 2015 = 100 (prc_hpi_q), since {{since}}",
+  "query/node": {
+    "node/x": 540,
+    "node/y": 80
+  },
+  "query/params": "{\"format\":\"SDMX-CSV\",\"startPeriod\":\"{{since}}-Q1\"}",
+  "query/path": "/data/prc_hpi_q/Q.TOTAL.I15_Q.EU27_2020+AT+BE+BG+CY+CZ+DE+DK+EE+ES+FI+FR+HR+HU+IE+IT+LT+LU+LV+MT+NL+PL+PT+RO+SE+SI+SK+NO",
+  "query/request-body": "",
+  "query/units": "{}"
+}

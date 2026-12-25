@@ -1,0 +1,19 @@
+{
+  "transformation/content": {
+    "$file": "transforms/storm-days-and-storms-per-year-with-sunspots.polars.py"
+  },
+  "transformation/data-child": ["data/id", "de011d40-cb83-5a71-9333-61fd113cfc89"],
+  "transformation/dynamic?": true,
+  "transformation/environment": "runtime",
+  "transformation/id": "13fcbbdc-ab15-5dfc-924d-d7d22df6c2a4",
+  "transformation/inputs": [],
+  "transformation/language": "polars",
+  "transformation/name": "Storm days and storms per year, with sunspots",
+  "transformation/name?": true,
+  "transformation/node": {
+    "node/x": 1000,
+    "node/y": 800
+  },
+  "transformation/parent": ["data/id", "9a606e17-6b8d-53cb-abc6-0511dfe9750b"],
+  "transformation/units": "{}"
+}

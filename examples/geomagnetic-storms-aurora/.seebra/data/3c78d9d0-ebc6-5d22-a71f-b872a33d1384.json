@@ -1,0 +1,10 @@
+{
+  "data/id": "3c78d9d0-ebc6-5d22-a71f-b872a33d1384",
+  "data/name": "The oval's equatorward edge per longitude data",
+  "data/node": {
+    "node/x": 1610,
+    "node/y": 560
+  },
+  "data/parent": ["transformation/id", "eb3ee948-e208-5c3d-81d4-0dad2c34e276"],
+  "data/type": "json"
+}

@@ -1,0 +1,59 @@
+{
+  "buttons": [],
+  "dashboard/id": "95faa892-e03e-5757-b888-ee101d9f7720",
+  "datas": [
+    ["data/id", "ebae6c68-4a8d-51bc-89b8-fa7b4415f6fd"],
+    ["data/id", "226acd2e-6f37-552c-9887-9f2f30586f43"],
+    ["data/id", "6fe3334a-d3d4-51ed-a60a-52dc69f7fe1c"],
+    ["data/id", "a672e29a-c535-5df3-aef6-e12319fcdc21"],
+    ["data/id", "edaf4639-97d6-5465-8731-d65b0274ea01"],
+    ["data/id", "7993a008-09c1-54e9-89ad-2da341a1662b"],
+    ["data/id", "1b5bddfc-195e-538f-b387-8677e8e131bc"],
+    ["data/id", "8c61c1eb-d74d-5b0f-82c5-4fbf12a9489d"],
+    ["data/id", "3ba94fed-bb19-548e-a489-eddf820592f9"],
+    ["data/id", "a445427d-6712-57f9-870e-852e7c3a647c"],
+    ["data/id", "8c1ce6aa-20ce-58d0-b50a-66a56c61ade3"],
+    ["data/id", "6fdbe78e-b575-562c-936c-b8ffa49cd9c0"],
+    ["data/id", "6fcd5ea1-dd91-524c-bc93-d508a33b05bc"],
+    ["data/id", "dafa813a-efc4-5cdc-ae8d-47b7868a5ad6"]
+  ],
+  "datasources": [
+    ["datasource/id", "ccb6a786-2b6d-5d7c-971d-3a754699e931"],
+    ["datasource/id", "46d3a7cf-7d9c-5b83-bfb3-58f1a71d888d"]
+  ],
+  "description": "Question: CO₂ rises every year, but it also rises and falls every year: the northern biosphere draws it down each summer and breathes it out each winter. How fast is the trend climbing, and is the breathing getting deeper? Data: NOAA GML's monthly CO₂ at Mauna Loa since 1958 (Scripps until 1974), NOAA's global marine-surface average since 1979, and NOAA's in-situ monthly means at Utqiaġvik (Barrow, Alaska, 71°N) since 1973 and the South Pole since 1975, all live. Steps (Polars and SQL): a local trend from each complete year's mean and its neighbours' slope; the detrended seasonal cycle; per year its peak-to-trough amplitude and the months of peak and trough; a least-squares trend of the amplitude with its p-value; annual growth and each decade's mean growth; the mean cycle per decade for one station (parameter `station`). Findings (data to November 2026): Mauna Loa went from 316.0 ppm (1959) to 427.4 ppm (2025); growth tripled from 0.86 ppm/yr in the 1960s to 2.62 ppm/yr in the 2020s, with 2024 the fastest year (+3.52). The breathing deepens: Barrow's amplitude grew from 14.9 ppm (first ten years) to 18.8 ppm (last ten), +0.97 ± 0.09 ppm per decade (+26%), Mauna Loa's from 6.0 to 6.8 ppm (+13%), the global average's from 4.1 to 4.7 (+14%). The South Pole breathes 1 ppm, six months out of phase (peak in September). Caveats: the last complete year has no detrended amplitude until the next year is complete; Mauna Loa's December 2022 to July 2023 months come from Maunakea after the eruption; growth here is annual mean minus annual mean, not NOAA's December-to-January rate; the amplitude depends on the detrending (at Mauna Loa our amplitudes agree with those from NOAA's trend within 0.02 ppm on average, 0.8 ppm at most). Next: change `station`; drill down to NOAA's daily or hourly in-situ files; expand to NOAA's flask network by latitude (Alert, Mace Head, Samoa) or to growing-season NDVI, the leading explanation (Graven et al. 2013).",
+  "fits": [],
+  "graphs": [
+    ["graph/id", "135c5fcd-3d01-5089-b6b7-c7d8e359787a"],
+    ["graph/id", "c00ddbb8-e6c2-5cf5-b0e0-c8956bdf7140"],
+    ["graph/id", "7300521b-5916-54b1-ae82-f9f3e0feeec5"],
+    ["graph/id", "cbd11c1f-0c5f-546f-b913-515efd7c2f07"]
+  ],
+  "grids": [],
+  "models": [],
+  "name": "The Keeling curve breathing: growth and the deepening seasonal cycle",
+  "parameters": [
+    ["data/id", "ebae6c68-4a8d-51bc-89b8-fa7b4415f6fd"]
+  ],
+  "queries": [
+    ["query/id", "d9f5c8a9-0159-548c-9c47-095850416985"],
+    ["query/id", "80e44ced-0c4e-5ba7-bf66-d1b19910d981"],
+    ["query/id", "6c1a3a6f-c528-56e1-a700-a3ad295f10b1"],
+    ["query/id", "98180090-8ffa-5781-ad13-d10375241184"]
+  ],
+  "studies": [],
+  "tables": [],
+  "texts": [],
+  "timers": [],
+  "transformations": [
+    ["transformation/id", "473c92b4-1e91-5f76-b688-5b3328483715"],
+    ["transformation/id", "c7c86326-38f8-5112-98c0-da5127740059"],
+    ["transformation/id", "c216d4aa-b564-5366-888a-7a79a489b863"],
+    ["transformation/id", "a73511e2-b0df-56fa-bd93-d238ebbd73ab"],
+    ["transformation/id", "0fdefd79-5974-58e1-a6c9-17e8c3cb0fbe"],
+    ["transformation/id", "2ccc918c-c66d-537a-9272-d6f441c41e45"],
+    ["transformation/id", "c1454406-f31e-5ec7-9dcc-7f0c604922ef"],
+    ["transformation/id", "56ae38a7-0eee-5c53-9b46-550c7b181a5f"],
+    ["transformation/id", "437012b5-1076-5075-82b4-46f176f93827"]
+  ]
+}

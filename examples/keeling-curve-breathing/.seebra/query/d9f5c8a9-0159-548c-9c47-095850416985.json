@@ -1,0 +1,19 @@
+{
+  "query/data-child": ["data/id", "226acd2e-6f37-552c-9887-9f2f30586f43"],
+  "query/datasource": ["datasource/id", "ccb6a786-2b6d-5d7c-971d-3a754699e931"],
+  "query/dynamic?": true,
+  "query/format": "csv",
+  "query/headers": "{}",
+  "query/id": "d9f5c8a9-0159-548c-9c47-095850416985",
+  "query/key": "",
+  "query/method": "GET",
+  "query/name": "Mauna Loa monthly CO₂ since 1958 (ppm)",
+  "query/node": {
+    "node/x": 540,
+    "node/y": 80
+  },
+  "query/params": "{}",
+  "query/path": "/co2/co2_mm_mlo.csv",
+  "query/request-body": "",
+  "query/units": "{}"
+}

@@ -1,0 +1,20 @@
+{
+  "graph/caption": "side",
+  "graph/content": {
+    "$file": "graphs/each-vei-step-is-five-times-rarer-a-power-law.js"
+  },
+  "graph/description": "**Frequency against magnitude.** The Volcanic Explosivity Index (Newhall & Self 1982) is a logarithmic size scale: each step is about ten times the erupted tephra. Counting confirmed eruptions from 1900 to 2025 (bars: per class; dots: at least that VEI), the rate falls on a line on log axes from VEI 2 to 6:\n\n$$\\log_{10} N_\\text{per century} = 4.66 - 0.725\\,\\text{VEI}, \\qquad R^2 = 0.994,$$\n\nso each VEI step is **5.3 times rarer** while ten times larger: $N \\propto V^{-0.73}$, a power law in volume, as Gutenberg–Richter is for earthquakes. VEI 2 dominates the counts (1,879 eruptions, 1,491 a century); VEI 0 and 1 fall *below* the line because small eruptions go unreported or unclassified, the catalogue's completeness floor.\n\nThe line predicts a VEI 6 every 48 years (three since 1900: 1902, 1912, 1991) and **a VEI 7 every 257 years**, but the Holocene holds only 7 VEI 7 eruptions, one per 1,718 years (the last, Tambora, began in 1812 and climaxed in 1815), so the largest sizes fall below the power law: a roll-off, or VEI 7s missing from the prehistoric record. **Caveat:** VEI is coarse and often assigned from descriptions (GVP marks 11% of its confirmed eruptions' VEI as uncertain, \"?\"); change `vei_lo`, `vei_hi` and `since` to test the fit. **Next:** which sizes erupt the most material.",
+  "graph/dynamic?": false,
+  "graph/id": "9fb083c0-9953-5ae7-8470-c7d42740dd48",
+  "graph/inputs": [
+    ["data/id", "b5cec45d-31d5-5ee9-8635-edf5f82971ee"]
+  ],
+  "graph/language": "javascript",
+  "graph/name": "Each VEI step is five times rarer: a power law",
+  "graph/node": {
+    "node/created": 2,
+    "node/x": 1920,
+    "node/y": 320
+  },
+  "graph/parent": ["data/id", "869aa68e-f08d-52ae-989c-a45a8f31facd"]
+}

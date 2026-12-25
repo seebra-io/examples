@@ -1,0 +1,10 @@
+{
+  "data/id": "abb3cb24-4ff3-5edf-9d1d-e1d5bed12379",
+  "data/name": "The five books' texts, one row each data",
+  "data/node": {
+    "node/x": 1150,
+    "node/y": 80
+  },
+  "data/parent": ["transformation/id", "4aed611b-5f93-5e99-a96f-c5f22935dd4e"],
+  "data/type": "json"
+}

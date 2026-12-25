@@ -1,0 +1,18 @@
+{
+  "graph/caption": "side",
+  "graph/content": {
+    "$file": "graphs/the-price-to-rent-ratio-over-time.js"
+  },
+  "graph/description": "**The price-to-rent ratio, quarter by quarter since {{since}}** (2015 = 100; grey: every country, black: EU-27, red: the country in the dropdown, now {{country}}). The EU-27 ratio fell from 107.5 (2010) to 98.9 (2014) as southern and Irish prices deflated, rose every year to **135.3 in 2022**, dipped to 131.0 in 2023 as mortgage rates jumped, and is **136.4** again in 2026-Q2.\n\nThe 2022 turn shows where rates bit hardest: from their 2022 peaks the ratio is down **18.6% in Austria, 18.3% in Luxembourg, 17.6% in Sweden, 15.6% in Germany and 13.8% in France**, while Portugal, Spain, Bulgaria, Latvia, Slovakia, Lithuania, Denmark and Poland are at new highs this quarter.\n\n**Caveat:** both indices are chain-linked and revised; a quarter's ratio can move when either is revised. Rents are averaged from three months; hover flags a quarter with a one-month jump over 10%.\n\n**Next:** drill: change `since` to 2005 for the pre-crisis boom (prc_hpi_q starts in 2005 for most countries); expand with housing construction (sts_cobp_q, building permits) to see whether supply answered prices.",
+  "graph/dynamic?": false,
+  "graph/id": "d07a8800-629d-5ad8-bfaf-0ec513fecfe8",
+  "graph/inputs": [],
+  "graph/language": "javascript",
+  "graph/name": "The price-to-rent ratio over time",
+  "graph/node": {
+    "node/created": 2,
+    "node/x": 1920,
+    "node/y": 560
+  },
+  "graph/parent": ["data/id", "07bac10c-e7a1-5591-9202-fbd27a0341f4"]
+}

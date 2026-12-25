@@ -1,4 +1,5 @@
 {
+  "buttons": [],
   "dashboard/id": "bffbe22c-0c65-547b-b16e-ce66dfdc86b1",
   "datas": [
     ["data/id", "5805397d-6f0b-51e4-a0b4-5003e015f18d"],
@@ -12,6 +13,7 @@
     ["datasource/id", "6b9f9c61-5bf2-5840-b864-55ca40d0e058"]
   ],
   "description": "The next 30 orbital launches from The Space Devs' Launch Library 2: when (and how sure the date is), who, which rocket and pad, and what they carry (hover a launch for its record, click for its Launch Library page). Statistics: Poisson waiting times. If launches came at random at a steady rate, the gaps between them would be exponential, a straight line on a log axis; the last 100 launches are compared with that model, with the rate per day and the chance of a day without a launch. The ratio sd / mean of the gaps is 1 for a Poisson process (below: more regular, above: clustered by campaigns, ranges and weather); the 100 launches give only 99 gaps, and they are past launches because upcoming dates known only to the month pile up at its end. The free API allows 15 requests an hour (this dashboard makes two).",
+  "fits": [],
   "graphs": [
     ["graph/id", "ac188264-37c2-5f91-b003-cc632300bf53"],
     ["graph/id", "a65435fc-cd37-5ced-bd77-25fa840b5c08"]
@@ -19,6 +21,7 @@
   "grids": [
     ["grid/id", "2d353e02-2764-59c4-bd4e-d82cc49f6cbf"]
   ],
+  "models": [],
   "name": "Upcoming rocket launches",
   "parameters": [],
   "queries": [

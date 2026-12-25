@@ -1,0 +1,18 @@
+{
+  "graph/caption": "side",
+  "graph/content": {
+    "$file": "graphs/the-world-coverage-stalled-below-the-herd.js"
+  },
+  "graph/description": "**The world since 2000.** Reported measles cases fell from **853,479 in 2000** to **132,490 in 2016**, then came back: **874,099 in 2019**, the most of the century, and after the pandemic lull (123,152 in 2021) **669,083 in 2023**, 476,412 in 2024 and 411,913 in 2025.\n\nCoverage never reached the band. The first dose (MCV1) climbed from 71% to 84–86% by 2010 and **stalled there for a decade**, dropped to 81% in 2021 and is back at 84%. The second dose rose steadily (17% → 77%). Measles needs about 92–94% of people immune, since $p_c = 1 - 1/R_0$ with $R_0 \\approx 12$–$18$; with one dose protecting about 93% and two about 97%, the estimated immune share of each birth cohort is\n\n$$\\text{immune} \\approx 0.93\\,\\text{MCV1} + 0.04\\,\\text{MCV2}$$\n\nwhich peaked at **82.8%** (2018–19) and sank to 78.1% in 2021.\n\n**Caveat:** reported cases are a fraction of the true number (surveillance misses many, more so in 2020–21), and the 2025 figures are provisional. **Drill down:** the country slide. **Expand:** WHO's [measles case indicator](https://www.who.int/data/gho/data/indicators/indicator-details/GHO/measles---number-of-reported-cases) and [WUENIC coverage](https://immunizationdata.who.int/).",
+  "graph/dynamic?": false,
+  "graph/id": "9677409d-8592-51ea-af53-916b67424587",
+  "graph/inputs": [],
+  "graph/language": "javascript",
+  "graph/name": "The world: coverage stalled below the herd-immunity band",
+  "graph/node": {
+    "node/created": 1,
+    "node/x": 1920,
+    "node/y": 800
+  },
+  "graph/parent": ["data/id", "00936f93-589d-58bc-bae7-2efdc1796ca3"]
+}

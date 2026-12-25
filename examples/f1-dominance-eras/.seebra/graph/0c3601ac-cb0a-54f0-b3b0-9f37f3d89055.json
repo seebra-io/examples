@@ -1,0 +1,18 @@
+{
+  "graph/caption": "side",
+  "graph/content": {
+    "$file": "graphs/team-eras-who-won-season-by-season.js"
+  },
+  "graph/description": "**Ferrari wins in every decade; everyone else has an era.** Of the 1,175 winners since 1950, Ferrari has 250 wins, McLaren 202, Mercedes 144 (all but 9 of them since 2012), Red Bull 135 (2009 onward) and Williams 114 (1979–1997). Lotus has three rows (Lotus-Climax, Lotus-Ford and Team Lotus) because the source names a team by chassis and engine before 1970. Cells: a team's share of the season's race wins, darker = more.\n\n**Hover** a cell for the team's wins that season and its career; **click** it for the team on Wikipedia.\n\n**Caveat:** a team is the source's constructor: renamed or bought teams (Tyrrell → BAR → Honda → Brawn → Mercedes; Toleman → Benetton → Renault → Alpine) are separate rows; only teams with 10 or more wins are shown.\n\n**Next:** expand with the constructor standings (/{season}/constructorstandings/) for points, not just wins; drill into an era's drivers with /constructors/<id>/results/1/.",
+  "graph/dynamic?": false,
+  "graph/id": "0c3601ac-cb0a-54f0-b3b0-9f37f3d89055",
+  "graph/inputs": [],
+  "graph/language": "javascript",
+  "graph/name": "Team eras: who won, season by season",
+  "graph/node": {
+    "node/created": 3,
+    "node/x": 2380,
+    "node/y": 800
+  },
+  "graph/parent": ["data/id", "13e23f60-a61c-5d10-9bda-36fc33be40aa"]
+}

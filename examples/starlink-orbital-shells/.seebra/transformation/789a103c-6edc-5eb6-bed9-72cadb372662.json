@@ -1,0 +1,19 @@
+{
+  "transformation/content": {
+    "$file": "transforms/starlink-s-shells-inclination-and-25-km-band-20.polars.py"
+  },
+  "transformation/data-child": ["data/id", "2c83569d-f027-5a51-b013-6c2d5b463462"],
+  "transformation/dynamic?": true,
+  "transformation/environment": "runtime",
+  "transformation/id": "789a103c-6edc-5eb6-bed9-72cadb372662",
+  "transformation/inputs": [],
+  "transformation/language": "polars",
+  "transformation/name": "Starlink's shells: inclination and 25-km band, 20 satellites or more",
+  "transformation/name?": true,
+  "transformation/node": {
+    "node/x": 1920,
+    "node/y": 320
+  },
+  "transformation/parent": ["data/id", "2b8b0123-7dbb-50b2-89a7-23d57dc244b2"],
+  "transformation/units": "{}"
+}

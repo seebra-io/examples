@@ -1,0 +1,19 @@
+{
+  "transformation/content": {
+    "$file": "transforms/countries-below-the-threshold-now-against-base.sql"
+  },
+  "transformation/data-child": ["data/id", "b652923b-9ee4-5244-98e2-d108f380fe46"],
+  "transformation/dynamic?": true,
+  "transformation/environment": "runtime",
+  "transformation/id": "cc5f45ba-6cc0-59a5-a585-563ff18a87e3",
+  "transformation/inputs": [],
+  "transformation/language": "sql",
+  "transformation/name": "Countries below the threshold now, against {{base_year}}",
+  "transformation/name?": true,
+  "transformation/node": {
+    "node/x": 1460,
+    "node/y": 800
+  },
+  "transformation/parent": ["data/id", "910845ff-386f-5bc5-98b3-247de3da237a"],
+  "transformation/units": "{}"
+}

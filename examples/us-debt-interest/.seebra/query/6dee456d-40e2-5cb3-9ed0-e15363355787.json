@@ -1,0 +1,19 @@
+{
+  "query/data-child": ["data/id", "abf4b404-614f-5883-ace1-09381803eaeb"],
+  "query/datasource": ["datasource/id", "dc2f1513-500a-57fc-869c-2c385e520b51"],
+  "query/dynamic?": true,
+  "query/format": "",
+  "query/headers": "{}",
+  "query/id": "6dee456d-40e2-5cb3-9ed0-e15363355787",
+  "query/key": "",
+  "query/method": "GET",
+  "query/name": "Average interest rates on marketable debt, monthly since {{since}}",
+  "query/node": {
+    "node/x": 540,
+    "node/y": 320
+  },
+  "query/params": "{\"fields\":\"record_date,security_desc,avg_interest_rate_amt\",\"filter\":\"security_type_desc:eq:Marketable,record_date:gte:{{since}}-01-01\",\"sort\":\"record_date\",\"page[size]\":\"10000\"}",
+  "query/path": "/v2/accounting/od/avg_interest_rates",
+  "query/request-body": "",
+  "query/units": "{}"
+}

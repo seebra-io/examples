@@ -1,0 +1,8 @@
+{
+  "file": {
+    "file/example": "geomagnetic-storms-aurora"
+  },
+  "format": 2,
+  "root": ["dashboard/id", "2725611c-8c7a-5b4b-8f28-a8f1d5e997d2"],
+  "seebra": "board"
+}

@@ -1,0 +1,12 @@
+{
+  "data/id": "80b85bde-78be-5cb4-9050-94605a856877",
+  "data/name": "Each country now: prices, rents, price-to-rent and its peak",
+  "data/node": {
+    "node/created": 6,
+    "node/x": 2070,
+    "node/y": 80
+  },
+  "data/parent": ["transformation/id", "4edfe232-6f54-5e3c-a748-396d08f2e842"],
+  "data/presentation?": true,
+  "data/type": "json"
+}

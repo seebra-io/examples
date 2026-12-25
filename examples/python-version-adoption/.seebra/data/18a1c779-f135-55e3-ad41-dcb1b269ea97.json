@@ -1,0 +1,10 @@
+{
+  "data/id": "18a1c779-f135-55e3-ad41-dcb1b269ea97",
+  "data/name": "19 packages: share on end-of-life Python data",
+  "data/node": {
+    "node/x": 1150,
+    "node/y": 560
+  },
+  "data/parent": ["transformation/id", "22829566-f835-5491-ad06-7de2ba55e58f"],
+  "data/type": "json"
+}

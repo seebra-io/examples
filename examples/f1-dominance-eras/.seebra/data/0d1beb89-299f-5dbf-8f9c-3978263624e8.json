@@ -1,0 +1,12 @@
+{
+  "data/id": "0d1beb89-299f-5dbf-8f9c-3978263624e8",
+  "data/name": "{{season}}: the leaders' share of the points and the HHI",
+  "data/node": {
+    "node/created": 6,
+    "node/x": 1610,
+    "node/y": 560
+  },
+  "data/parent": ["transformation/id", "7a442a28-28c2-5f45-a6cc-116068d45eb5"],
+  "data/presentation?": true,
+  "data/type": "json"
+}

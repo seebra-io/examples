@@ -1,0 +1,10 @@
+{
+  "data/id": "ec9cd0cb-95e1-56f8-a2af-eafad6537080",
+  "data/name": "Interest expense per month, public issues and trust funds (summed by the API) data",
+  "data/node": {
+    "node/x": 820,
+    "node/y": 800
+  },
+  "data/parent": ["query/id", "19761ef7-b1da-5f73-8964-646bd2bb328d"],
+  "data/type": "json"
+}

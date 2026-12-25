@@ -1,0 +1,18 @@
+{
+  "graph/caption": "side",
+  "graph/content": {
+    "$file": "graphs/the-average-rate-rolls-up-as-cheap-debt-matures.js"
+  },
+  "graph/description": "**Average interest rate on outstanding marketable debt** ([Average Interest Rates on U.S. Treasury Securities](https://fiscaldata.treasury.gov/datasets/average-interest-rates-treasury-securities/)): the average across all marketable debt bottomed at **1.424% in January 2022** and is **3.625% in November 2026** (+0.24 percentage points in a year), still below the 4.46% of January 2006.\n\nIt moves slowly because only the maturing part is refinanced. Bills (under a year) reprice within months: from 0.10% in January 2022 to a peak of 5.45% in November 2023, 4.10% now. Notes average **3.45%** and bonds **3.50%**: notes sold at 1–2% in 2020–21 are still maturing and being replaced at higher coupons, so the average kept climbing through 2025–26 even while the bill rate fell from its peak.\n\n**Caveat:** these are coupon rates on what is outstanding, weighted by amount, not market yields; the TIPS rate (1.24%) is a real coupon, and its inflation compensation is paid on top (see the interest slide). The Federal Financing Bank line is left out.\n\n**Next:** drill into what new debt costs: Treasury's auction results (`/v1/accounting/od/auctions_query`, field `high_yield`) by security term; expand with the daily par yield curve to see where the average is heading.",
+  "graph/dynamic?": false,
+  "graph/id": "fe618ca9-2bcc-547b-a1b8-c5cd54f07506",
+  "graph/inputs": [],
+  "graph/language": "javascript",
+  "graph/name": "The average rate rolls up as cheap debt matures",
+  "graph/node": {
+    "node/created": 2,
+    "node/x": 1460,
+    "node/y": 800
+  },
+  "graph/parent": ["data/id", "dffe84da-8187-59bd-a42f-c9e83ff70385"]
+}

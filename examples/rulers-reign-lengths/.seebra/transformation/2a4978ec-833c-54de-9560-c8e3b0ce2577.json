@@ -1,0 +1,19 @@
+{
+  "transformation/content": {
+    "$file": "transforms/kaplan-meier-survival-of-a-reign-per-office.polars.py"
+  },
+  "transformation/data-child": ["data/id", "4880d9f8-7c6a-5277-8a62-a2a27164edbd"],
+  "transformation/dynamic?": true,
+  "transformation/environment": "runtime",
+  "transformation/id": "2a4978ec-833c-54de-9560-c8e3b0ce2577",
+  "transformation/inputs": [],
+  "transformation/language": "polars",
+  "transformation/name": "Kaplan–Meier survival of a reign, per office",
+  "transformation/name?": true,
+  "transformation/node": {
+    "node/x": 1460,
+    "node/y": 80
+  },
+  "transformation/parent": ["data/id", "dd303804-d7ab-5cc2-90b0-2ce95d4c2915"],
+  "transformation/units": "{}"
+}

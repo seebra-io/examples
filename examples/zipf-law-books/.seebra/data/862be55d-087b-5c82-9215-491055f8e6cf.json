@@ -1,0 +1,10 @@
+{
+  "data/id": "862be55d-087b-5c82-9215-491055f8e6cf",
+  "data/name": "Title, author, language from each book's header data",
+  "data/node": {
+    "node/x": 1610,
+    "node/y": 80
+  },
+  "data/parent": ["transformation/id", "466c95b2-cedf-5837-8943-7c663163de95"],
+  "data/type": "json"
+}

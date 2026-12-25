@@ -1,0 +1,10 @@
+{
+  "data/id": "3b69b42e-416f-55ff-9d47-3602683e2a37",
+  "data/name": "Country-years since 2010 with an immunity band data",
+  "data/node": {
+    "node/x": 1610,
+    "node/y": 320
+  },
+  "data/parent": ["transformation/id", "364b8de6-0fce-5240-ab60-ebf4a14e9474"],
+  "data/type": "json"
+}

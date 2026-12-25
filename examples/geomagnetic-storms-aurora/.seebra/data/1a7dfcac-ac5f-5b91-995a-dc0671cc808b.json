@@ -1,0 +1,10 @@
+{
+  "data/id": "1a7dfcac-ac5f-5b91-995a-dc0671cc808b",
+  "data/name": "Lag correlation: Kp against the solar wind 0–24 h earlier data",
+  "data/node": {
+    "node/x": 1610,
+    "node/y": 80
+  },
+  "data/parent": ["transformation/id", "785f6a67-3e69-50c8-a267-db31472e8331"],
+  "data/type": "json"
+}

@@ -1,0 +1,19 @@
+{
+  "query/data-child": ["data/id", "b69cbe86-62dd-50e6-8c90-58d83311f330"],
+  "query/datasource": ["datasource/id", "ce1ae0aa-caba-5a69-8ae6-55eb2acd3530"],
+  "query/dynamic?": true,
+  "query/format": "",
+  "query/headers": "{}",
+  "query/id": "3da21aa9-75d1-58c9-916b-65dd167314ee",
+  "query/key": "",
+  "query/method": "GET",
+  "query/name": "{{pkg}}: daily downloads by Python version (180 days)",
+  "query/node": {
+    "node/x": 540,
+    "node/y": 320
+  },
+  "query/params": "{}",
+  "query/path": "/packages/{{pkg}}/python_minor",
+  "query/request-body": "",
+  "query/units": "{}"
+}

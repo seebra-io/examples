@@ -1,0 +1,18 @@
+{
+  "graph/caption": "side",
+  "graph/content": {
+    "$file": "graphs/what-rh-says-about-the-primes-checked-to-10.js"
+  },
+  "graph/description": "**The prime number theorem with RH's error term.** Schoenfeld (1976): RH implies\n\n$$|\\psi(x) - x| < \\frac{\\sqrt{x}\\,\\log^2 x}{8\\pi} \\quad (x \\ge 73.2),$$\n\nand on 26 Nov 2026 Andrew Sutherland [proved in Lean](https://github.com/AndrewVSutherland/schoenfeld-rh-lean) that this bound is *equivalent* to RH. The board sieves all 665,134 prime powers below $10^7$ and plots the error as a fraction of the bound (band: each bin's extremes). The closest call is just below $x = 97$, at 92% of the bound; by $10^7$ the error uses 5%. **Caveat:** a finite check; the bound is what RH guarantees for *every* $x$. **Hover** for the raw error. **Next:** raise `compute.psi_limit` in the data file.",
+  "graph/dynamic?": false,
+  "graph/id": "83448a25-b8de-52df-a026-fa208bbd9ecb",
+  "graph/inputs": [],
+  "graph/language": "javascript",
+  "graph/name": "What RH says about the primes, checked to 10 million",
+  "graph/node": {
+    "node/created": 8,
+    "node/x": 1000,
+    "node/y": 1280
+  },
+  "graph/parent": ["data/id", "facd6c63-2b91-50cc-b747-7919f4a543bf"]
+}

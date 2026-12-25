@@ -1,0 +1,10 @@
+{
+  "data/id": "f34a5ce5-3bcb-5897-a05c-0670c064b8ca",
+  "data/name": "{{season}}: the points race of the eight top scorers, round by round data",
+  "data/node": {
+    "node/x": 1610,
+    "node/y": 320
+  },
+  "data/parent": ["transformation/id", "a28b10b8-55fe-59c7-8d98-1cd9e0705317"],
+  "data/type": "json"
+}

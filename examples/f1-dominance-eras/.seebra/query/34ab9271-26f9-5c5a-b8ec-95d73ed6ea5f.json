@@ -1,0 +1,19 @@
+{
+  "query/data-child": ["data/id", "39583066-d798-595d-83e9-dfc5b759980b"],
+  "query/datasource": ["datasource/id", "68791dca-f284-5eb1-92d5-94bd5cd91d47"],
+  "query/dynamic?": false,
+  "query/format": "",
+  "query/headers": "{}",
+  "query/id": "34ab9271-26f9-5c5a-b8ec-95d73ed6ea5f",
+  "query/key": "",
+  "query/method": "GET",
+  "query/name": "Race winners since 1950, page 5 of 12 (rows 401–500)",
+  "query/node": {
+    "node/x": 540,
+    "node/y": 1280
+  },
+  "query/params": "{\"limit\":\"100\",\"offset\":\"400\"}",
+  "query/path": "/results/1/",
+  "query/request-body": "",
+  "query/units": "{}"
+}

@@ -1,0 +1,10 @@
+{
+  "data/id": "1fc712bf-5309-5499-82e4-a6fb74b649a4",
+  "data/name": "HICP actual rentals for housing, monthly, 2015 = 100 (prc_hicp_minr, CP041), since {{since}} data",
+  "data/node": {
+    "node/x": 820,
+    "node/y": 320
+  },
+  "data/parent": ["query/id", "56d1d6ac-4215-5193-8733-9bf4b3e5d401"],
+  "data/type": "json"
+}

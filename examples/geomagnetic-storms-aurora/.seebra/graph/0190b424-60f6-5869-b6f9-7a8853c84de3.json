@@ -1,0 +1,20 @@
+{
+  "graph/caption": "side",
+  "graph/content": {
+    "$file": "graphs/kp-follows-the-southward-field-by-two-hours.js"
+  },
+  "graph/description": "**Which property of the wind predicts Kp, and how late?** Pearson $r$ between Kp in each hour and each driver at L1 $\\ell$ hours earlier, $\\ell$ = 0–24 h, over 512 hours (computed in Polars: a cross join of hours and lags, then moments per lag).\n\n- **Newell's coupling** wins: $r$ = 0.595 at a lag of **2 h** (0.460 at 0 h).\n- $V\\cdot B_s$ and $B_s$ alone peak at the same 2 h (0.531 and 0.479): the field turning south is what opens the magnetosphere (dayside reconnection).\n- **Speed** correlates best at 0 h (0.514) and decays slowly over a day: fast streams last days, so $V$ carries little timing information.\n\nTwo hours is about one hour from L1 to Earth at 400–600 km/s plus the magnetosphere's loading. **Caveat:** a quiet month (Kp ≤ 5-); during storms $r$ rises and the curves sharpen; hourly samples are autocorrelated, so the effective sample is far smaller than 512. **Next:** widen `recent_from` (ACE's file keeps 30 days), or add SWPC's 1-minute RTSW wind for finer lags.",
+  "graph/dynamic?": false,
+  "graph/id": "0190b424-60f6-5869-b6f9-7a8853c84de3",
+  "graph/inputs": [
+    ["data/id", "48daef0d-e4fe-5c60-88e0-e23ef9078228"]
+  ],
+  "graph/language": "javascript",
+  "graph/name": "Kp follows the southward field by two hours",
+  "graph/node": {
+    "node/created": 3,
+    "node/x": 1920,
+    "node/y": 320
+  },
+  "graph/parent": ["data/id", "1a7dfcac-ac5f-5b91-995a-dc0671cc808b"]
+}

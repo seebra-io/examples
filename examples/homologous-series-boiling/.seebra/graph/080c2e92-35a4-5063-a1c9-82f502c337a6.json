@@ -1,0 +1,20 @@
+{
+  "graph/caption": "side",
+  "graph/content": {
+    "$file": "graphs/boiling-point-against-carbon-number-seven-series.js"
+  },
+  "graph/description": "**Boiling point climbs with every CH₂, and the functional group sets the level.** Seven homologous series, 68 compounds. The n-alkanes run from methane at **111.65 K** (−161.5 °C) to hexadecane at **560.05 K**; the 1-alkenes sit just under them. Polar groups lift a series: aldehydes and chloroalkanes moderately, amines more, alcohols and acids most. Formic acid, with one carbon, boils at 374.15 K, above n-heptane (371.53 K) with seven.\n\nThe dashed curves are the power law $T_b = a\\,n^{b}$ fitted per series (from $n = 2$, the parameter `fit_from`): it holds to an RMS of 3–8 K.\n\n**Hover** a dot for its value and source text; **click** for PubChem's boiling-point section. **Caveat:** 24 compounds have no usable PubChem value (heptyl- and octylamine have none on Wikidata either, so the amine series stops at C6). **Expand:** add esters or ketones by CID in the property query, or melting points (they zig-zag with odd and even n).",
+  "graph/dynamic?": false,
+  "graph/id": "080c2e92-35a4-5063-a1c9-82f502c337a6",
+  "graph/inputs": [
+    ["data/id", "94b33997-a3c8-5da7-8c92-187a5d4e7b88"]
+  ],
+  "graph/language": "javascript",
+  "graph/name": "Boiling point against carbon number, seven series",
+  "graph/node": {
+    "node/created": 1,
+    "node/x": 1460,
+    "node/y": 1520
+  },
+  "graph/parent": ["data/id", "8227b272-4463-50d5-b1ee-8e196849ca31"]
+}

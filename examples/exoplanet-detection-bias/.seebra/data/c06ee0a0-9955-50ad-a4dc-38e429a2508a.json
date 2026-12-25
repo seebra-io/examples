@@ -1,0 +1,13 @@
+{
+  "data/content": "{\"max_rad_err\":\"0.1\",\"max_period\":\"100\"}",
+  "data/id": "c06ee0a0-9955-50ad-a4dc-38e429a2508a",
+  "data/name": "Parameters",
+  "data/node": {
+    "node/width": 420,
+    "node/x": 80,
+    "node/y": 80
+  },
+  "data/parameter?": true,
+  "data/render?": true,
+  "data/type": "parameters"
+}

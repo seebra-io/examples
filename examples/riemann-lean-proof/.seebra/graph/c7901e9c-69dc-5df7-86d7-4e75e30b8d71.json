@@ -1,0 +1,20 @@
+{
+  "graph/caption": "side",
+  "graph/content": {
+    "$file": "graphs/how-zeros-space-out-like-eigenvalues-of-random.js"
+  },
+  "graph/description": "**The gaps between neighbouring zeros**, scaled so the mean gap is 1 (by the local density $\\log(\\gamma/2\\pi)/2\\pi$), at two heights from Odlyzko's tables. Independent points would give the grey $e^{-s}$, with many tiny gaps; instead zeros **repel** (almost no tiny gaps), and both histograms follow the GUE curve of random Hermitian matrices (Montgomery 1973, Odlyzko 1987). The small departures are sampling noise (10,000 gaps at $10^{21}$), the Wigner surmise's own approximation of the exact GUE law, and corrections at low height that fade as the zeros climb.\n\nNot part of the proof, but the deepest hint of *why* RH might be true: the zeros behave like the eigenvalues of a self-adjoint operator, whose eigenvalues would be real (Hilbert and Pólya). **Next:** pair correlation and the 10²² table at [Odlyzko's page](https://www-users.cse.umn.edu/~odlyzko/zeta_tables/).",
+  "graph/dynamic?": false,
+  "graph/id": "c7901e9c-69dc-5df7-86d7-4e75e30b8d71",
+  "graph/inputs": [
+    ["data/id", "62d583ae-5eac-5ec0-92b3-b6a13b7f076d"]
+  ],
+  "graph/language": "javascript",
+  "graph/name": "How zeros space out: like eigenvalues of random matrices",
+  "graph/node": {
+    "node/created": 6,
+    "node/x": 1460,
+    "node/y": 1040
+  },
+  "graph/parent": ["data/id", "ed088157-1b60-54ec-b042-c331010a85ab"]
+}

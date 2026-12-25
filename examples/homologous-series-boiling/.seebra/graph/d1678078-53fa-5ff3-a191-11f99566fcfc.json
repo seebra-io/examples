@@ -1,0 +1,18 @@
+{
+  "graph/caption": "side",
+  "graph/content": {
+    "$file": "graphs/pubchem-against-wikidata-and-pubchem-against.js"
+  },
+  "graph/description": "**Where the sources disagree.** For the 76 compounds with both, PubChem's kept value and Wikidata's median agree within **1 K for 73**; the largest gaps are nonanal (4.0 K), decanal (3.5 K) and 1-decanol (−2.1 K).\n\nPubChem's *own* sources disagree far more: **3-methylpentane** spans 237 K because OSHA's entry reads 572 °F, which is no boiling point of a C6 alkane (another property filed under the heading); formaldehyde spans 122 K (98 °C and 214 °F are for formalin, its aqueous solution); methylamine 54.5 K (ICSC's 48 °C is for an aqueous solution); heptanoic acid 11.4 K (a CAMEO range). The board keeps HSDB's value first, which is the measured pure compound in every one of these cases.\n\n**Click** a bar for PubChem's section, a dot for the Wikidata item. **Caveat:** values are parsed from free text; a value at another pressure is dropped. **Next:** check the snapshot's `pubchem_text` before trusting a single number.",
+  "graph/dynamic?": false,
+  "graph/id": "d1678078-53fa-5ff3-a191-11f99566fcfc",
+  "graph/inputs": [],
+  "graph/language": "javascript",
+  "graph/name": "PubChem against Wikidata, and PubChem against itself",
+  "graph/node": {
+    "node/created": 6,
+    "node/x": 1460,
+    "node/y": 2480
+  },
+  "graph/parent": ["data/id", "1e52aea5-7a9e-5ddd-9b3e-5f58c3c6a7c6"]
+}

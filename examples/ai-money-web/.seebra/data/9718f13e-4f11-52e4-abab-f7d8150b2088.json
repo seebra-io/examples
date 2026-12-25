@@ -1,0 +1,13 @@
+{
+  "data/content": "{\"quarter\":\"CY2026Q3I\",\"life\":\"5\"}",
+  "data/id": "9718f13e-4f11-52e4-abab-f7d8150b2088",
+  "data/name": "Parameters",
+  "data/node": {
+    "node/width": 420,
+    "node/x": 80,
+    "node/y": 80
+  },
+  "data/parameter?": true,
+  "data/render?": true,
+  "data/type": "parameters"
+}

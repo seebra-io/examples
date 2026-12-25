@@ -1,0 +1,19 @@
+{
+  "transformation/content": {
+    "$file": "transforms/killed-in-office-century-by-century.polars.py"
+  },
+  "transformation/data-child": ["data/id", "3aea02b2-39cb-5c77-90fc-e2af639c6c36"],
+  "transformation/dynamic?": true,
+  "transformation/environment": "runtime",
+  "transformation/id": "38b4fdcf-0c15-54ad-aaa3-900ab7dd3129",
+  "transformation/inputs": [],
+  "transformation/language": "polars",
+  "transformation/name": "Killed in office, century by century",
+  "transformation/name?": true,
+  "transformation/node": {
+    "node/x": 1460,
+    "node/y": 1040
+  },
+  "transformation/parent": ["data/id", "dd303804-d7ab-5cc2-90b0-2ce95d4c2915"],
+  "transformation/units": "{}"
+}

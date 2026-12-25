@@ -1,0 +1,10 @@
+{
+  "data/id": "48daef0d-e4fe-5c60-88e0-e23ef9078228",
+  "data/name": "Best lag per driver data",
+  "data/node": {
+    "node/x": 2070,
+    "node/y": 80
+  },
+  "data/parent": ["transformation/id", "04f3137b-1bd8-57e4-904d-2cafa9258ddc"],
+  "data/type": "json"
+}

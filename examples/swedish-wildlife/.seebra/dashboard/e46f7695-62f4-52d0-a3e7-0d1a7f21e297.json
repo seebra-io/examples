@@ -1,4 +1,5 @@
 {
+  "buttons": [],
   "dashboard/id": "e46f7695-62f4-52d0-a3e7-0d1a7f21e297",
   "datas": [
     ["data/id", "954b25dd-ef16-5e96-ac67-b497ee7534cf"],
@@ -14,6 +15,7 @@
     ["datasource/id", "b35cb9b7-98f7-5f8c-aa72-c390c971a140"]
   ],
   "description": "Recent photographed sightings in Sweden from GBIF (many from iNaturalist): the photos as a grid, which classes of life they show and who took them. Statistics: a count of sightings is not abundance, it follows observer effort. Bird records per province are divided by all photographed records there (the exposure) into a share with a 95% interval; the big provinces lead in counts, not in share. Caveats: a share is still not abundance, and GBIF's province names mix counties and historical provinces.",
+  "fits": [],
   "graphs": [
     ["graph/id", "e378cffe-d6af-5299-b814-80f63aef64fb"],
     ["graph/id", "a38a77e2-77ed-56d1-9ccc-b444cb5062aa"]
@@ -21,6 +23,7 @@
   "grids": [
     ["grid/id", "5c40d568-d844-5de6-9378-d829ad114ace"]
   ],
+  "models": [],
   "name": "Wildlife seen in Sweden",
   "parameters": [],
   "queries": [

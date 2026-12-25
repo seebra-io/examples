@@ -1,0 +1,8 @@
+{
+  "file": {
+    "file/example": "f1-dominance-eras"
+  },
+  "format": 2,
+  "root": ["dashboard/id", "34b9d632-65cb-58ee-83d1-affb61438ef3"],
+  "seebra": "board"
+}

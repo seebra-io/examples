@@ -1,0 +1,19 @@
+{
+  "query/data-child": ["data/id", "781e5da9-864e-5729-9e17-0e2651087574"],
+  "query/datasource": ["datasource/id", "dd434bd5-7237-5164-8925-859dcd7b21d0"],
+  "query/dynamic?": true,
+  "query/format": "csv",
+  "query/headers": "{}",
+  "query/id": "2ff0146f-145c-5d43-b303-26c086c8ad4e",
+  "query/key": "",
+  "query/method": "GET",
+  "query/name": "Antarctic daily sea-ice extent since 1978 (million km²)",
+  "query/node": {
+    "node/x": 540,
+    "node/y": 320
+  },
+  "query/params": "{}",
+  "query/path": "/south/daily/data/S_seaice_extent_daily_v4.0.csv",
+  "query/request-body": "",
+  "query/units": "{}"
+}

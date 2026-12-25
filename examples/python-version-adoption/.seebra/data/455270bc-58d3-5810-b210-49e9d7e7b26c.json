@@ -1,0 +1,10 @@
+{
+  "data/id": "455270bc-58d3-5810-b210-49e9d7e7b26c",
+  "data/name": "Python releases: release, bugfix end and end of life data",
+  "data/node": {
+    "node/x": 820,
+    "node/y": 560
+  },
+  "data/parent": ["query/id", "3de52850-64d1-59f9-a242-1558b94d4739"],
+  "data/type": "json"
+}

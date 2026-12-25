@@ -1,0 +1,50 @@
+{
+  "buttons": [],
+  "dashboard/id": "756d0d1f-02c3-59d0-805c-4983d65c24eb",
+  "datas": [
+    ["data/id", "06500c46-6b21-584c-a186-df68714bda12"],
+    ["data/id", "af15f9b0-5b17-5cc8-9fb0-120d02698cf6"],
+    ["data/id", "61f328d3-9272-574e-ab38-4e83e55fd821"],
+    ["data/id", "8e67f55e-6cd1-5688-a836-65ac2a7c749b"],
+    ["data/id", "99f7935b-818a-5783-9708-e0e8e4d23618"],
+    ["data/id", "37369cab-b4f8-5841-8a89-8ee47a3c50f6"],
+    ["data/id", "1126abb8-df8c-57ea-a09f-346e39d0146b"],
+    ["data/id", "e1a6d227-53c7-5c76-b7d4-5800cced1164"],
+    ["data/id", "e3eeaf83-a0c9-5caa-9299-4847792cb432"]
+  ],
+  "datasources": [
+    ["datasource/id", "26cb5ab0-6ef2-575e-9b0b-8c34151fd747"]
+  ],
+  "description": "Question: who do the four big sanctions authorities list today, what for, and how fast do the lists move? Data: OFAC's SDN and non-SDN lists, the UK Sanctions List, the EU's Financial Sanctions Files and the UN Security Council's consolidated list, counted on 2 December 2026 (34,000 targets: people, companies, ships, aircraft); OFAC's list updates and its latest change, read live. Method: one target per list id, programmes grouped into themes, designation dates where a list gives them. Watch: OFAC's update history is a watchable query, so a new designation reaches you as it is published. Caveat: the lists are not matched to each other, and this is not a screening tool.",
+  "fits": [],
+  "graphs": [
+    ["graph/id", "8cb9fea0-661e-5846-b26d-3b500fd495a8"],
+    ["graph/id", "cacd3ff3-f1b0-52fb-8ad1-c60f9b7b3436"],
+    ["graph/id", "8bf24225-3ec3-5fb4-aa42-1913a5b2dd6f"],
+    ["graph/id", "7e8769d6-02ba-5005-8642-00d3585eabf8"],
+    ["graph/id", "21671778-7ec5-57b2-935d-342d92d63078"]
+  ],
+  "grids": [],
+  "models": [],
+  "name": "Sanctions now: who the US, UK, EU and UN list, and what changed",
+  "parameters": [
+    ["data/id", "06500c46-6b21-584c-a186-df68714bda12"]
+  ],
+  "queries": [
+    ["query/id", "a5c51b82-60cd-5386-8a5c-7e56535a5bac"],
+    ["query/id", "dfcb22b9-c209-57cd-ab4e-36efc0ae07cb"],
+    ["query/id", "fbd80615-5aa1-5fc6-8f3e-570ba8d2a9ac"]
+  ],
+  "studies": [],
+  "tables": [],
+  "texts": [
+    ["text/id", "7c0fb505-cff8-5bae-90f7-e0105f2052b1"]
+  ],
+  "timers": [],
+  "transformations": [
+    ["transformation/id", "9bf675de-b73b-5a51-a19b-a63dae954a62"],
+    ["transformation/id", "8f6faba7-27aa-5a65-8985-89f520b5a139"],
+    ["transformation/id", "def6cd8d-0138-5cc7-bac5-5751dc445595"],
+    ["transformation/id", "f24b0c6f-238f-5552-ac9b-9f48dbc6ab06"]
+  ]
+}

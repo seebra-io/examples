@@ -1,0 +1,12 @@
+{
+  "data/id": "86f0af62-6ef7-537e-a8ae-6579c003b804",
+  "data/name": "Trends: extremes and dates, both hemispheres",
+  "data/node": {
+    "node/created": 5,
+    "node/x": 2990,
+    "node/y": 80
+  },
+  "data/parent": ["transformation/id", "e6d135f9-482c-5d29-bb99-5f745c135e5f"],
+  "data/presentation?": true,
+  "data/type": "json"
+}

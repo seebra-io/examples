@@ -1,0 +1,19 @@
+{
+  "transformation/content": {
+    "$file": "transforms/extremes-and-dates-one-row-per-measure.sql"
+  },
+  "transformation/data-child": ["data/id", "bb6e8abc-af64-5858-9bc5-0aeead35983f"],
+  "transformation/dynamic?": true,
+  "transformation/environment": "runtime",
+  "transformation/id": "7a690af2-31aa-5606-9bca-c6b17e254e4e",
+  "transformation/inputs": [],
+  "transformation/language": "sql",
+  "transformation/name": "Extremes and dates, one row per measure",
+  "transformation/name?": true,
+  "transformation/node": {
+    "node/x": 2380,
+    "node/y": 80
+  },
+  "transformation/parent": ["data/id", "481a277f-1841-5e4f-ab23-176543f6a960"],
+  "transformation/units": "{}"
+}

@@ -1,0 +1,19 @@
+{
+  "query/data-child": ["data/id", "6350b75b-ed77-5ab1-908f-c057e946cdae"],
+  "query/datasource": ["datasource/id", "8fdde127-9e0f-5c60-92f3-ab22ae3fd78c"],
+  "query/dynamic?": true,
+  "query/format": "csv",
+  "query/headers": "{}",
+  "query/id": "e50fa8a7-10de-5441-bf27-0a053d9d92f7",
+  "query/key": "",
+  "query/method": "GET",
+  "query/name": "Holocene volcanoes (Volcanoes of the World), CSV",
+  "query/node": {
+    "node/x": 540,
+    "node/y": 320
+  },
+  "query/params": "{\"service\":\"WFS\",\"version\":\"2.0.0\",\"request\":\"GetFeature\",\"outputFormat\":\"csv\",\"typeName\":\"GVP-VOTW:Smithsonian_VOTW_Holocene_Volcanoes\",\"propertyName\":\"Volcano_Number,Volcano_Name,Primary_Volcano_Type,Last_Eruption_Year,Country,Region,Latitude,Longitude,Elevation,Tectonic_Setting\"}",
+  "query/path": "/ows",
+  "query/request-body": "",
+  "query/units": "{\"Elevation\":\"m\",\"Latitude\":\"deg\",\"Longitude\":\"deg\"}"
+}

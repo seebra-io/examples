@@ -1,0 +1,19 @@
+{
+  "transformation/content": {
+    "$file": "transforms/interest-per-fiscal-year-and-the-effective-rate.polars.py"
+  },
+  "transformation/data-child": ["data/id", "68d7ccca-3218-5076-a019-901b85958ef7"],
+  "transformation/dynamic?": true,
+  "transformation/environment": "runtime",
+  "transformation/id": "37696829-157e-543f-b9be-6fa3cacb0d6e",
+  "transformation/inputs": [],
+  "transformation/language": "polars",
+  "transformation/name": "Interest per fiscal year and the effective rate",
+  "transformation/name?": true,
+  "transformation/node": {
+    "node/x": 1460,
+    "node/y": 320
+  },
+  "transformation/parent": ["data/id", "88645586-c122-59d5-8dc0-ff25429c69de"],
+  "transformation/units": "{}"
+}

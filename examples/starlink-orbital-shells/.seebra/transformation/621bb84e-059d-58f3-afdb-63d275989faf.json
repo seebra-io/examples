@@ -1,0 +1,19 @@
+{
+  "transformation/content": {
+    "$file": "transforms/low-starlink-satellites-height-and-how-fast-they.polars.py"
+  },
+  "transformation/data-child": ["data/id", "8ae47b26-dc09-5aa5-b44f-74cde913cd8d"],
+  "transformation/dynamic?": true,
+  "transformation/environment": "runtime",
+  "transformation/id": "621bb84e-059d-58f3-afdb-63d275989faf",
+  "transformation/inputs": [],
+  "transformation/language": "polars",
+  "transformation/name": "Low Starlink satellites: height and how fast they fall",
+  "transformation/name?": true,
+  "transformation/node": {
+    "node/x": 1920,
+    "node/y": 800
+  },
+  "transformation/parent": ["data/id", "2b8b0123-7dbb-50b2-89a7-23d57dc244b2"],
+  "transformation/units": "{}"
+}

@@ -1,0 +1,19 @@
+{
+  "transformation/content": {
+    "$file": "transforms/who-regions-year-by-year.sql"
+  },
+  "transformation/data-child": ["data/id", "e075308e-4f50-582f-998e-b97a59f43668"],
+  "transformation/dynamic?": true,
+  "transformation/environment": "runtime",
+  "transformation/id": "adda5090-c1ac-566a-973d-3267db4f21a3",
+  "transformation/inputs": [],
+  "transformation/language": "sql",
+  "transformation/name": "WHO regions, year by year",
+  "transformation/name?": true,
+  "transformation/node": {
+    "node/x": 1460,
+    "node/y": 1040
+  },
+  "transformation/parent": ["data/id", "910845ff-386f-5bc5-98b3-247de3da237a"],
+  "transformation/units": "{}"
+}

@@ -1,0 +1,10 @@
+{
+  "data/id": "dffe84da-8187-59bd-a42f-c9e83ff70385",
+  "data/name": "Average rate per kind of marketable security (%) data",
+  "data/node": {
+    "node/x": 1150,
+    "node/y": 320
+  },
+  "data/parent": ["transformation/id", "bf0f4d28-cc80-541a-9f3b-16a6027e2bb8"],
+  "data/type": "json"
+}

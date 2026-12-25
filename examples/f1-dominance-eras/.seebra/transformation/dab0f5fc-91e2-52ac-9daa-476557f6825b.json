@@ -1,0 +1,19 @@
+{
+  "transformation/content": {
+    "$file": "transforms/season-championship-points-and-each-driver-s.polars.py"
+  },
+  "transformation/data-child": ["data/id", "259fd4fa-e55c-5c53-83fb-9ac4087f0a14"],
+  "transformation/dynamic?": true,
+  "transformation/environment": "runtime",
+  "transformation/id": "dab0f5fc-91e2-52ac-9daa-476557f6825b",
+  "transformation/inputs": [],
+  "transformation/language": "polars",
+  "transformation/name": "{{season}}: championship points and each driver's share",
+  "transformation/name?": true,
+  "transformation/node": {
+    "node/x": 1000,
+    "node/y": 800
+  },
+  "transformation/parent": ["data/id", "31ffdad7-8d8b-5a85-968a-111319124c99"],
+  "transformation/units": "{\"share_pct\":\"%\"}"
+}

@@ -1,4 +1,5 @@
 {
+  "buttons": [],
   "dashboard/id": "6e56d599-2ff2-56e8-86d4-f97ec204ec3d",
   "datas": [
     ["data/id", "f0e8e7c6-4085-5609-b442-eed6891c8251"],
@@ -13,11 +14,13 @@
     ["datasource/id", "88beddc4-5f72-5b79-a494-57bfe1e3a03a"]
   ],
   "description": "Open-Meteo's hourly forecast for Stockholm, summed per day, and each day's mean temperature as an anomaly against the 1991–2020 normal for that calendar day from Open-Meteo's ERA5 archive: a z-score, the difference in standard deviations of that day's 30 years. Forecast (modelled) against reanalysis (modelled from observations); 30 values per calendar day make the spread itself uncertain.",
+  "fits": [],
   "graphs": [
     ["graph/id", "f674dd22-55c5-59c1-b38d-7c91714b0794"],
     ["graph/id", "4a0159bb-a692-5e71-8741-ecd94e29e760"]
   ],
   "grids": [],
+  "models": [],
   "name": "Stockholm: the week's weather",
   "parameters": [],
   "queries": [

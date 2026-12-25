@@ -1,0 +1,16 @@
+{
+  "datasource/api-key-key": "api_key",
+  "datasource/auth-type": "none",
+  "datasource/headers": "{}",
+  "datasource/id": "8fdde127-9e0f-5c60-92f3-ab22ae3fd78c",
+  "datasource/name": "Smithsonian Global Volcanism Program (GeoServer WFS)",
+  "datasource/node": {
+    "inputs": 1,
+    "node/x": 80,
+    "node/y": 320,
+    "outputs": 1
+  },
+  "datasource/params": "{}",
+  "datasource/type": "openapi",
+  "datasource/url": "https://webservices.volcano.si.edu/geoserver/GVP-VOTW"
+}

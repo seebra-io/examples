@@ -1,4 +1,5 @@
 {
+  "buttons": [],
   "dashboard/id": "57155ecc-0020-5769-8f18-fafb28a405d1",
   "datas": [
     ["data/id", "6e1e2974-4e5c-59e5-ab67-8afc3d38cdbb"],
@@ -14,6 +15,7 @@
     ["datasource/id", "a025bf4a-602a-5ad7-bc72-82d7905a2064"]
   ],
   "description": "Two weeks of 15-minute discharge at two USGS gauges on the Colorado River (October 2025): Lees Ferry, below Glen Canyon Dam, and near Grand Canyon (Phantom Ranch), about 141 km (87.5 river miles) downstream; USGS Water Data OGC API, no key. Signals idea: time-delay estimation by cross-correlation. Slide one record over the other and correlate at every lag; the lag where they agree best is the delay, the method behind GPS, radar, sonar and seismic location. The steps put both gauges on one clock (Polars), correlate the flows and their 15-minute changes at every lag from 0 to 48 h (a cross join of records and lags, then Pearson r per lag), pick the best lag and the runner-up, and line the records up. The aha: the dam's daily hydropeaking pulse needs about 21 hours to reach Phantom Ranch (a wave speed of about 6.6 km/h), but because the pulse repeats every day, the correlation has nearly as high a peak a day later: a periodic signal only fixes a delay modulo its period (radar's range ambiguity), and only causality and the non-periodic day-to-day changes decide. Caveats: provisional and approved USGS data mixed; tributaries (the Paria, the Little Colorado) add water, most after rain; the wave speed is the pulse's (celerity), faster than the water itself; the river distance is from the river-mile system, not measured here. Change the time range in both queries for other weeks (low-flow weekends and the spring high-flow experiments are good tests).",
+  "fits": [],
   "graphs": [
     ["graph/id", "499896d2-a66f-57a0-b743-a59ee9bccb24"],
     ["graph/id", "9407f37e-72b7-596f-a687-fd14a4ebe11d"],
@@ -21,6 +23,7 @@
     ["graph/id", "80483527-d8d4-5a40-9909-6b89ae94d931"]
   ],
   "grids": [],
+  "models": [],
   "name": "Cross-correlation: a dam's pulse down the Grand Canyon",
   "ontology": {
     "$file": ".seebra/dashboard/57155ecc-0020-5769-8f18-fafb28a405d1.ontology.json",

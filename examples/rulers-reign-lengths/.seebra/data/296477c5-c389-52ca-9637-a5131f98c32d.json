@@ -1,0 +1,13 @@
+{
+  "data/content": "{\"office\":\"Roman emperor\",\"as_of_year\":\"2026.95\"}",
+  "data/id": "296477c5-c389-52ca-9637-a5131f98c32d",
+  "data/name": "Parameters",
+  "data/node": {
+    "node/width": 420,
+    "node/x": 80,
+    "node/y": 80
+  },
+  "data/parameter?": true,
+  "data/render?": true,
+  "data/type": "parameters"
+}

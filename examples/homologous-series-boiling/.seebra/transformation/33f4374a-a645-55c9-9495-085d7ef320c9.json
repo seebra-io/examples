@@ -1,0 +1,19 @@
+{
+  "transformation/content": {
+    "$file": "transforms/pubchem-against-wikidata.sql"
+  },
+  "transformation/data-child": ["data/id", "1e52aea5-7a9e-5ddd-9b3e-5f58c3c6a7c6"],
+  "transformation/dynamic?": true,
+  "transformation/environment": "runtime",
+  "transformation/id": "33f4374a-a645-55c9-9495-085d7ef320c9",
+  "transformation/inputs": [],
+  "transformation/language": "sql",
+  "transformation/name": "PubChem against Wikidata",
+  "transformation/name?": true,
+  "transformation/node": {
+    "node/x": 1000,
+    "node/y": 1040
+  },
+  "transformation/parent": ["data/id", "a098f5e8-ebc2-5860-bb30-597b2b54ae4e"],
+  "transformation/units": "{}"
+}

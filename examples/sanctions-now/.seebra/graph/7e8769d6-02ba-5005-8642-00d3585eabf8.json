@@ -1,0 +1,20 @@
+{
+  "graph/caption": "side",
+  "graph/content": {
+    "$file": "graphs/ofac-s-rhythm-list-updates-per-month-live.js"
+  },
+  "graph/description": "**How often OFAC updates its lists**: 166 updates in 2024, 123 in 2025 and 120 by 2 December 2026. The year in parameter `year` is read **live** from OFAC (red), so a new update shows up here the day it is published.\n\n**Watch it:** Watch → Discover → *This board's queries* → **OFAC list updates in {{year}}**, key `publicationID`: you're told of each new update. **Next:** the latest update, entry by entry.",
+  "graph/dynamic?": false,
+  "graph/id": "7e8769d6-02ba-5005-8642-00d3585eabf8",
+  "graph/inputs": [
+    ["data/id", "61f328d3-9272-574e-ab38-4e83e55fd821"]
+  ],
+  "graph/language": "javascript",
+  "graph/name": "OFAC's rhythm: list updates per month, live",
+  "graph/node": {
+    "node/created": 4,
+    "node/x": 540,
+    "node/y": 2000
+  },
+  "graph/parent": ["data/id", "af15f9b0-5b17-5cc8-9fb0-120d02698cf6"]
+}

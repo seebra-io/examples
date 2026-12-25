@@ -1,0 +1,12 @@
+{
+  "data/id": "c40d1c37-0581-5c38-99ef-460aa94505cf",
+  "data/name": "Thirteen offices compared",
+  "data/node": {
+    "node/created": 8,
+    "node/x": 1610,
+    "node/y": 320
+  },
+  "data/parent": ["transformation/id", "73322fbe-3e2f-59e8-a269-6dcc316f69b7"],
+  "data/presentation?": true,
+  "data/type": "json"
+}

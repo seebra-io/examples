@@ -1,4 +1,5 @@
 {
+  "buttons": [],
   "dashboard/id": "6f009630-0f93-566d-800c-8ac30cb816fd",
   "datas": [
     ["data/id", "1fedc298-5ff2-556f-b232-36fbb6cae166"],
@@ -15,11 +16,13 @@
     ["datasource/id", "3dacb18d-f4b9-5ba0-bc95-dbae79d2f5d3"]
   ],
   "description": "Population, land area, GDP and CO₂ emissions of every country from the World Bank, and the first significant digit of each value. Statistics idea: Benford's law. Quantities that grow multiplicatively and span several orders of magnitude start with 1 about 30% of the time and with 9 under 5% (share log10(1 + 1/d)); a chi-square test with 8 degrees of freedom and the mean absolute deviation (MAD) say how close each quantity comes. Caveats: about 215 countries per quantity is a small sample for a digit test, values are each country's latest year, and conformity is not proof that numbers are honest (nor nonconformity proof of fraud).",
+  "fits": [],
   "graphs": [
     ["graph/id", "f9426872-db77-57f9-a0aa-c77b0ca34f33"],
     ["graph/id", "5473d7ef-72cd-51ed-ae2e-1db8c0597da6"]
   ],
   "grids": [],
+  "models": [],
   "name": "Benford's law in country statistics",
   "parameters": [],
   "queries": [

@@ -1,0 +1,19 @@
+{
+  "query/data-child": ["data/id", "3895843a-cf7d-527d-b642-142b48fb3b6c"],
+  "query/datasource": ["datasource/id", "22db0da4-cf55-5d0a-8bbf-007b30d0d5f6"],
+  "query/dynamic?": true,
+  "query/format": "text",
+  "query/headers": "{}",
+  "query/id": "b1c29b78-1a0a-57eb-85dd-741cec85367f",
+  "query/key": "",
+  "query/method": "GET",
+  "query/name": "The readable edition's table of contents (CONTENTS.md)",
+  "query/node": {
+    "node/x": 540,
+    "node/y": 560
+  },
+  "query/params": "{}",
+  "query/path": "/grh/CONTENTS.md",
+  "query/request-body": "",
+  "query/units": "{}"
+}

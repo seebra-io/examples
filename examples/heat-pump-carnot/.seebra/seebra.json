@@ -3,6 +3,6 @@
     "file/example": "heat-pump-carnot"
   },
   "format": 2,
-  "root": ["dashboard/id", "65590155-eb87-56a3-ab0b-d9fed4954a34"],
+  "root": ["dashboard/id", "341424d4-5fc3-5a3f-b0d0-6ac8ef31247d"],
   "seebra": "board"
 }

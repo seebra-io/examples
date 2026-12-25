@@ -1,0 +1,18 @@
+{
+  "graph/caption": "side",
+  "graph/content": {
+    "$file": "graphs/price-to-rent-every-country-and-year.js"
+  },
+  "graph/description": "**The price-to-rent ratio per country and year** (mean of the year's quarters, 2015 = 100; red above, blue below). In 2014 only **9 of 27** countries were above their 2015 ratio; by 2018 it was 24, and in **2025 all but Finland (83.6)**. The widest spread is now: from 83.6 to 193.4 (Portugal) in 2025, against 89.7 to 114.4 in 2014.\n\nRead across a row for a country's cycle: Spain and Ireland start near 133–134 in 2010, fall to 94 and 90 by 2013 (the bust), and climb again; Italy falls from 124 to 100 and stays flat. A dot marks a year with fewer than four quarters (2026 so far).\n\n**Caveat:** a 2015 base makes every row pass 100 in 2015 by construction, so compare shapes and recent levels, not the crossing. Norway is outside the EU-27 aggregate but shown.\n\n**Next:** drill into a row with the dropdown; expand with Eurostat's own house price-to-income ratio (tipsho60, unit PTIR_I25, from national accounts income rather than a survey) to check the next slide.",
+  "graph/dynamic?": false,
+  "graph/id": "2b16b25c-0a8c-55b0-a0be-5f3f06d5bde7",
+  "graph/inputs": [],
+  "graph/language": "javascript",
+  "graph/name": "Price-to-rent, every country and year",
+  "graph/node": {
+    "node/created": 3,
+    "node/x": 2380,
+    "node/y": 560
+  },
+  "graph/parent": ["data/id", "180fb762-678c-548c-8349-33b4b2a4ffb9"]
+}

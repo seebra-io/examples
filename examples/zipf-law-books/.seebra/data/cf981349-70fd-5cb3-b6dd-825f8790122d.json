@@ -1,0 +1,10 @@
+{
+  "data/id": "cf981349-70fd-5cb3-b6dd-825f8790122d",
+  "data/name": "Where each word first appears data",
+  "data/node": {
+    "node/x": 2070,
+    "node/y": 320
+  },
+  "data/parent": ["transformation/id", "d0dc3400-a9e2-548d-97cb-1829cf49e743"],
+  "data/type": "json"
+}

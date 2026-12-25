@@ -1,0 +1,10 @@
+{
+  "data/id": "ce341b9c-3db5-5a10-aa78-f057f5433261",
+  "data/name": "Eruptions per century since 1000 CE, by VEI class data",
+  "data/node": {
+    "node/x": 1610,
+    "node/y": 320
+  },
+  "data/parent": ["transformation/id", "cc96e71e-71ac-58f0-a366-318731a02e9f"],
+  "data/type": "json"
+}

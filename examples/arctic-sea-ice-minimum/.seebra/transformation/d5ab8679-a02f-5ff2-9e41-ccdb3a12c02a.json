@@ -1,0 +1,19 @@
+{
+  "transformation/content": {
+    "$file": "transforms/monthly-anomalies-against-a-day-of-year-baseline.polars.py"
+  },
+  "transformation/data-child": ["data/id", "2f5fb17b-25fb-51a1-b98f-a2ae14ae5a8d"],
+  "transformation/dynamic?": true,
+  "transformation/environment": "runtime",
+  "transformation/id": "d5ab8679-a02f-5ff2-9e41-ccdb3a12c02a",
+  "transformation/inputs": [],
+  "transformation/language": "polars",
+  "transformation/name": "Monthly anomalies against a day-of-year baseline",
+  "transformation/name?": true,
+  "transformation/node": {
+    "node/x": 1920,
+    "node/y": 560
+  },
+  "transformation/parent": ["data/id", "fc02b05c-34ec-5021-ac42-13db5fff6bc0"],
+  "transformation/units": "{}"
+}

@@ -1,0 +1,10 @@
+{
+  "data/id": "a3810a84-3598-5b05-b27d-af59a0ad2241",
+  "data/name": "Masters: Black's replies to 1.e4, games since {{since}} data",
+  "data/node": {
+    "node/x": 820,
+    "node/y": 320
+  },
+  "data/parent": ["query/id", "8a6821b7-9e3a-5b92-875a-0b42aa9cb2b7"],
+  "data/type": "json"
+}

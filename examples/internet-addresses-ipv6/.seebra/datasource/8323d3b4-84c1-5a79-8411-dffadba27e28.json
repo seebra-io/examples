@@ -1,0 +1,16 @@
+{
+  "datasource/api-key-key": "api_key",
+  "datasource/auth-type": "none",
+  "datasource/headers": "{}",
+  "datasource/id": "8323d3b4-84c1-5a79-8411-dffadba27e28",
+  "datasource/name": "RIPEstat Data API (RIPE NCC)",
+  "datasource/node": {
+    "inputs": 1,
+    "node/x": 80,
+    "node/y": 1520,
+    "outputs": 1
+  },
+  "datasource/params": "{\"sourceapp\":\"seebra-explore\"}",
+  "datasource/type": "openapi",
+  "datasource/url": "https://stat.ripe.net/data"
+}

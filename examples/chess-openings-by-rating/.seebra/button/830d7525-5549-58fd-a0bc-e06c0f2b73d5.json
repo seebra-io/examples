@@ -1,0 +1,15 @@
+{
+  "button/action": "",
+  "button/flipped?": false,
+  "button/id": "830d7525-5549-58fd-a0bc-e06c0f2b73d5",
+  "button/kind": "select",
+  "button/name": "Opening",
+  "button/node": {
+    "node/x": 540,
+    "node/y": 80
+  },
+  "button/options": "Sicilian Defense\nFrench Defense\nCaro-Kann Defense\nScandinavian Defense\nItalian Game\nRuy Lopez\nScotch Game\nPetrov's Defense\nPhilidor Defense\nVienna Game\nFour Knights Game\nBishop's Opening\nKing's Gambit Accepted\nKing's Gambit Declined\nDanish Gambit Accepted\nElephant Gambit\nEnglund Gambit\nBlackmar-Diemer Gambit\nPirc Defense\nModern Defense\nAlekhine Defense\nQueen's Gambit Declined\nQueen's Gambit Accepted\nSlav Defense\nKing's Indian Defense\nNimzo-Indian Defense\nDutch Defense\nBenoni Defense\nEnglish Opening\nZukertort Opening\nBird Opening\nQueen's Pawn Game\nKing's Pawn Game",
+  "button/param": "opening",
+  "button/presentation?": true,
+  "button/value": ""
+}

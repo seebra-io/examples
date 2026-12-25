@@ -1,0 +1,19 @@
+{
+  "transformation/content": {
+    "$file": "transforms/country-years-since-2010-with-an-immunity-band.sql"
+  },
+  "transformation/data-child": ["data/id", "3b69b42e-416f-55ff-9d47-3602683e2a37"],
+  "transformation/dynamic?": true,
+  "transformation/environment": "runtime",
+  "transformation/id": "364b8de6-0fce-5240-ab60-ebf4a14e9474",
+  "transformation/inputs": [],
+  "transformation/language": "sql",
+  "transformation/name": "Country-years since 2010 with an immunity band",
+  "transformation/name?": true,
+  "transformation/node": {
+    "node/x": 1460,
+    "node/y": 320
+  },
+  "transformation/parent": ["data/id", "910845ff-386f-5bc5-98b3-247de3da237a"],
+  "transformation/units": "{}"
+}

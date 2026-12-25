@@ -1,0 +1,13 @@
+{
+  "data/content": "{\"station\":\"BRW\"}",
+  "data/id": "ebae6c68-4a8d-51bc-89b8-fa7b4415f6fd",
+  "data/name": "Parameters",
+  "data/node": {
+    "node/width": 420,
+    "node/x": 80,
+    "node/y": 80
+  },
+  "data/parameter?": true,
+  "data/render?": true,
+  "data/type": "parameters"
+}

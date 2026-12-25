@@ -1,0 +1,15 @@
+{
+  "button/action": "",
+  "button/flipped?": false,
+  "button/id": "6497bf16-c60e-5a75-b4c8-7cb9f0a29a10",
+  "button/kind": "select",
+  "button/name": "Country to drill into (Eurostat code)",
+  "button/node": {
+    "node/x": 540,
+    "node/y": 1040
+  },
+  "button/options": "EU27_2020\nAT\nBE\nBG\nCY\nCZ\nDE\nDK\nEE\nES\nFI\nFR\nHR\nHU\nIE\nIT\nLT\nLU\nLV\nMT\nNL\nPL\nPT\nRO\nSE\nSI\nSK\nNO",
+  "button/param": "country",
+  "button/presentation?": true,
+  "button/value": ""
+}

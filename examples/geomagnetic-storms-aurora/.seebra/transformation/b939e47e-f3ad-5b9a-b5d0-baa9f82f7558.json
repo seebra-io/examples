@@ -1,0 +1,19 @@
+{
+  "transformation/content": {
+    "$file": "transforms/ovation-grid-as-rows-lon-lat.polars.py"
+  },
+  "transformation/data-child": ["data/id", "a98297c8-e2c4-5042-adb1-36f85baa79e8"],
+  "transformation/dynamic?": true,
+  "transformation/environment": "runtime",
+  "transformation/id": "b939e47e-f3ad-5b9a-b5d0-baa9f82f7558",
+  "transformation/inputs": [],
+  "transformation/language": "polars",
+  "transformation/name": "OVATION grid as rows (lon, lat, %)",
+  "transformation/name?": true,
+  "transformation/node": {
+    "node/x": 1000,
+    "node/y": 560
+  },
+  "transformation/parent": ["data/id", "054c7965-46d0-5959-b2ee-0d716df98162"],
+  "transformation/units": "{}"
+}

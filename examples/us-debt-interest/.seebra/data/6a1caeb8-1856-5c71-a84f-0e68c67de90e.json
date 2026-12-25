@@ -1,0 +1,10 @@
+{
+  "data/id": "6a1caeb8-1856-5c71-a84f-0e68c67de90e",
+  "data/name": "Debt to the Penny, every business day since {{since}} data",
+  "data/node": {
+    "node/x": 820,
+    "node/y": 80
+  },
+  "data/parent": ["query/id", "3741d2fb-e893-566a-972a-bc9a9ec8df0d"],
+  "data/type": "json"
+}

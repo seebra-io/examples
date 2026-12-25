@@ -1,0 +1,19 @@
+{
+  "transformation/content": {
+    "$file": "transforms/ipv6-capable-users-in-cc-weekly-30-day-smoothing.polars.py"
+  },
+  "transformation/data-child": ["data/id", "15907adf-4377-5ac8-bb68-5c8efefd0b5b"],
+  "transformation/dynamic?": true,
+  "transformation/environment": "runtime",
+  "transformation/id": "ef3a54e5-e29d-5e90-a0ca-5a67a16a6703",
+  "transformation/inputs": [],
+  "transformation/language": "polars",
+  "transformation/name": "IPv6-capable users in {{cc}}, weekly (30-day smoothing)",
+  "transformation/name?": true,
+  "transformation/node": {
+    "node/x": 1000,
+    "node/y": 560
+  },
+  "transformation/parent": ["data/id", "f5760a33-4628-5405-a43d-e209963045fc"],
+  "transformation/units": "{\"capable_pc\":\"%\",\"preferred_pc\":\"%\"}"
+}

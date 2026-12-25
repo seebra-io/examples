@@ -1,0 +1,10 @@
+{
+  "data/id": "2dfbd365-f918-5755-85d7-c28ce218bdad",
+  "data/name": "ACE solar wind plasma, hourly, 30 days (SWEPAM) data",
+  "data/node": {
+    "node/x": 820,
+    "node/y": 560
+  },
+  "data/parent": ["query/id", "cc3acf08-e41a-5b7e-a66e-372ff0f864b5"],
+  "data/type": "json"
+}

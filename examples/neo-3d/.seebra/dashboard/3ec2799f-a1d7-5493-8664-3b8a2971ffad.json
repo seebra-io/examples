@@ -1,4 +1,5 @@
 {
+  "buttons": [],
   "dashboard/id": "3ec2799f-a1d7-5493-8664-3b8a2971ffad",
   "datas": [
     ["data/id", "6eac3e31-1dd1-5d51-afd2-494c496f89b6"],
@@ -17,6 +18,7 @@
     ["datasource/id", "8bc12484-a3c5-5d4e-b673-7df7ba3d1541"]
   ],
   "description": "The asteroids passing Earth in the coming week (NASA NeoWs), around Earth in 3D: each at its real miss distance on a log scale with the Moon's orbit for reference, sized by estimated diameter, red when potentially hazardous (hover for the record, click for its JPL page). NeoWs gives no approach direction, so directions are illustrative. Statistics: the empirical cumulative distribution (ECDF) of miss distance on a log axis, so you can read off the median and the share within the Moon's distance, 10× and 100× it. A week is a few dozen objects, and the feed only lists approaches within about 0.5 au (195 lunar distances), so the curve reaching 100% there is the list's cut-off. DEMO_KEY allows 30 requests an hour. Trajectories: JPL's close approaches of the coming month (within 0.05 au, 19.5 LD) joined to their orbits from JPL's small-body database, each flyby estimated by two-body Kepler motion of the object and Earth, 4 days either side, as paths past Earth in 3D and as distance curves. The check step compares each estimate with JPL's integrated distance (most agree within a few percent) and distrusts slow flybys, which Earth's own pull bends and the estimate leaves out. The orbit query reads about 23,000 near-Earth orbits (1.8 MB) to find the month's few dozen.",
+  "fits": [],
   "graphs": [
     ["graph/id", "07820cd8-c44f-58a8-86d4-66f200fb9609"],
     ["graph/id", "1cb8500c-765a-5078-8623-fd3b626032b5"],
@@ -24,6 +26,7 @@
     ["graph/id", "2d54e034-0928-552c-bc6d-1c6936749ebe"]
   ],
   "grids": [],
+  "models": [],
   "name": "Near-Earth objects in 3D",
   "parameters": [],
   "queries": [

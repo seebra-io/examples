@@ -1,0 +1,10 @@
+{
+  "data/id": "e3eeaf83-a0c9-5caa-9299-4847792cb432",
+  "data/name": "About, sources, how to watch, caveats data",
+  "data/node": {
+    "node/x": 690,
+    "node/y": 1040
+  },
+  "data/parent": ["transformation/id", "f24b0c6f-238f-5552-ac9b-9f48dbc6ab06"],
+  "data/type": "json"
+}

@@ -1,0 +1,18 @@
+{
+  "graph/caption": "side",
+  "graph/content": {
+    "$file": "graphs/the-life-cycle-of-a-python-version-in-pkg-s.js"
+  },
+  "graph/description": "**Each Python version's share of the last 30 days' downloads (y) against its age (x)**: read left to right, it is the life of a release. For **numpy** the share climbs for three years (3.15 at 2 months: 0.8%, 3.14 at 1.2 years: 9%) and peaks at **3.12, 3.2 years old: 34%**; 3.11 (4.1 years) has fallen to 18%, and the curve does not drop to zero at end of life (5 years, dashed): 3.10 holds 11% two months after it, 3.9 8% a year after.\n\n**Caveat:** one snapshot of many cohorts, not one version followed over time; pypistats keeps only 180 days. **Next:** the next slide for the direction each version is moving; the release calendar for the exact dates.",
+  "graph/dynamic?": false,
+  "graph/id": "2b54973d-a6ef-5280-8f60-f533265a55d4",
+  "graph/inputs": [],
+  "graph/language": "javascript",
+  "graph/name": "The life cycle of a Python version, in {{pkg}}'s downloads",
+  "graph/node": {
+    "node/created": 2,
+    "node/x": 1920,
+    "node/y": 320
+  },
+  "graph/parent": ["data/id", "824c75a8-3261-5cef-a6cc-230afe322c90"]
+}

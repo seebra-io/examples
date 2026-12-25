@@ -1,0 +1,23 @@
+{
+  "transformation/content": {
+    "$file": "transforms/monthly-means-of-the-four-records-stacked.sql"
+  },
+  "transformation/data-child": ["data/id", "7993a008-09c1-54e9-89ad-2da341a1662b"],
+  "transformation/dynamic?": true,
+  "transformation/environment": "runtime",
+  "transformation/id": "473c92b4-1e91-5f76-b688-5b3328483715",
+  "transformation/inputs": [
+    ["data/id", "6fe3334a-d3d4-51ed-a60a-52dc69f7fe1c"],
+    ["data/id", "a672e29a-c535-5df3-aef6-e12319fcdc21"],
+    ["data/id", "edaf4639-97d6-5465-8731-d65b0274ea01"]
+  ],
+  "transformation/language": "sql",
+  "transformation/name": "Monthly means of the four records, stacked",
+  "transformation/name?": true,
+  "transformation/node": {
+    "node/x": 1000,
+    "node/y": 80
+  },
+  "transformation/parent": ["data/id", "226acd2e-6f37-552c-9887-9f2f30586f43"],
+  "transformation/units": "{}"
+}

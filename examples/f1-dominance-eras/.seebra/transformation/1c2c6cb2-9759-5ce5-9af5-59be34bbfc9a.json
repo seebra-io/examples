@@ -1,0 +1,21 @@
+{
+  "transformation/content": {
+    "$file": "transforms/every-formula-1-race-winner-since-1950.sql"
+  },
+  "transformation/data-child": ["data/id", "58842fc7-ec52-53f1-b85f-ec7eae2f1053"],
+  "transformation/dynamic?": true,
+  "transformation/environment": "runtime",
+  "transformation/id": "1c2c6cb2-9759-5ce5-9af5-59be34bbfc9a",
+  "transformation/inputs": [
+    ["data/id", "a1e4b8ea-2a4e-5356-aae5-2086f795e9b8"]
+  ],
+  "transformation/language": "sql",
+  "transformation/name": "Every Formula 1 race winner since 1950",
+  "transformation/name?": true,
+  "transformation/node": {
+    "node/x": 1460,
+    "node/y": 80
+  },
+  "transformation/parent": ["data/id", "f6617eb9-e8c3-5f56-bf87-7b098531f2d1"],
+  "transformation/units": "{}"
+}

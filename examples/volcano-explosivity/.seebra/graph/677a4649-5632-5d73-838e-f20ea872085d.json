@@ -1,0 +1,18 @@
+{
+  "graph/caption": "side",
+  "graph/content": {
+    "$file": "graphs/frequency-magnitude-the-rare-large-eruptions.js"
+  },
+  "graph/description": "**Frequency × magnitude.** Multiply each class's rate by a typical tephra volume (the class's geometric middle, $10^{\\text{VEI}+5.5}$ m³): since each VEI step is 10 times the volume but only 5.3 times rarer, the product grows with size.\n\nSince 1900, VEI 2 eruptions are **77% of the VEI ≥ 2 eruptions but 3% of the tephra**; the three VEI 6 eruptions, 0.1% of the eruptions, are **55%** of it. Like the energy of earthquakes, the erupted mass of a century is set by its few largest eruptions, so a century's total depends on whether one happened.\n\n**Caveat:** class-middle volumes are a rough stand-in (a VEI 6 can be 10 or 100 km³); dense-rock equivalent is about a third to a half of bulk tephra; effusive (lava) eruptions such as Hawaiian ones have low VEI but large volumes and are not counted here. **Next:** how complete the record is for each size.",
+  "graph/dynamic?": false,
+  "graph/id": "677a4649-5632-5d73-838e-f20ea872085d",
+  "graph/inputs": [],
+  "graph/language": "javascript",
+  "graph/name": "Frequency × magnitude: the rare large eruptions erupt most tephra",
+  "graph/node": {
+    "node/created": 3,
+    "node/x": 1920,
+    "node/y": 560
+  },
+  "graph/parent": ["data/id", "869aa68e-f08d-52ae-989c-a45a8f31facd"]
+}

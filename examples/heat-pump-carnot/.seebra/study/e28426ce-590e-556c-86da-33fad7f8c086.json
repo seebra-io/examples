@@ -1,0 +1,18 @@
+{
+  "study/hypothesis": "Daily COP decreases with the lift, and the measured COP is a roughly constant fraction of the Carnot COP.",
+  "study/id": "e28426ce-590e-556c-86da-33fad7f8c086",
+  "study/name": "Does a smaller lift give a higher COP?",
+  "study/node": {
+    "node/x": 540,
+    "node/y": 1040
+  },
+  "study/plan": {
+    "$file": ".seebra/study/e28426ce-590e-556c-86da-33fad7f8c086.plan.json",
+    "$json": true
+  },
+  "study/question": "Across four houses with the same heat pump model, does the daily COP of space heating fall as the temperature lift (flow minus outdoor) grows?",
+  "study/state": {
+    "$file": ".seebra/study/e28426ce-590e-556c-86da-33fad7f8c086.state.json",
+    "$json": true
+  }
+}

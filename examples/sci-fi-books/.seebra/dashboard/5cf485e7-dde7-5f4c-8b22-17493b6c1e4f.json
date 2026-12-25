@@ -1,4 +1,5 @@
 {
+  "buttons": [],
   "dashboard/id": "5cf485e7-dde7-5f4c-8b22-17493b6c1e4f",
   "datas": [
     ["data/id", "a1c08195-858c-5569-8768-5f65d8b3face"],
@@ -11,6 +12,7 @@
     ["datasource/id", "b10d2c7c-91a2-54c2-af5f-f2243f7768b0"]
   ],
   "description": "Open Library's science-fiction subject: the 48 works with the most editions, their covers, when they first appeared and how often they were reprinted, and which decades they come from. Statistics: a rate needs an exposure, and the sample is selected on the outcome. Ranked by editions, old works win because they have had longer to collect reprints; editions per year in print (counted to 2026) reorders the list. A few works carry no usable first-publication year (Open Library records 0); they stay in the table but are left out of the charts. Edition counts include translations and reprints that Open Library merged into one work, so they are a rough measure.",
+  "fits": [],
   "graphs": [
     ["graph/id", "f46e1e10-0e48-5f7f-bedb-0b739f6ff115"],
     ["graph/id", "bff00902-c1de-5e71-ada5-f6544da0884a"],
@@ -19,6 +21,7 @@
   "grids": [
     ["grid/id", "2cc67e0d-8ebc-5b55-9ddd-a759103b6c95"]
   ],
+  "models": [],
   "name": "The most-edited science fiction",
   "parameters": [],
   "queries": [

@@ -1,0 +1,67 @@
+{
+  "buttons": [],
+  "dashboard/id": "a24b8922-d6f0-5a9b-bc3c-8307e3c9c5c6",
+  "datas": [
+    ["data/id", "ba5837aa-de18-5893-bb92-86a702844871"],
+    ["data/id", "1396be3b-9af7-5eda-bef4-a45905584d00"],
+    ["data/id", "e73cfb1e-5d54-5036-a077-e93355bac5be"],
+    ["data/id", "1c0488ae-b80a-57dc-80b7-9c6b15441525"],
+    ["data/id", "3895843a-cf7d-527d-b642-142b48fb3b6c"],
+    ["data/id", "2a6d1706-9ea5-5baa-8879-b189ca3aebc4"],
+    ["data/id", "0e94b246-8e8b-50e5-a10d-82a65bbc4cf5"],
+    ["data/id", "b5f25e21-9f3b-5abf-a82f-d8303303b3d4"],
+    ["data/id", "95660dfb-c6c6-5a95-bc03-74b72cdcdf7f"],
+    ["data/id", "b35be451-2fac-597a-baaf-6bbc800a6a30"],
+    ["data/id", "ed088157-1b60-54ec-b042-c331010a85ab"],
+    ["data/id", "ed5c3c96-7d31-5f65-a7cc-5d91e5070430"],
+    ["data/id", "62d583ae-5eac-5ec0-92b3-b6a13b7f076d"],
+    ["data/id", "facd6c63-2b91-50cc-b747-7919f4a543bf"],
+    ["data/id", "486d5fd9-a0f7-5abb-b600-c016ad011c16"]
+  ],
+  "datasources": [
+    ["datasource/id", "21b3ac54-7f2e-5028-98d4-51f947dc7e22"],
+    ["datasource/id", "22db0da4-cf55-5d0a-8bbf-007b30d0d5f6"]
+  ],
+  "description": "Question: on 20 November 2026 Levent Alpöge released a Lean proof of the Riemann hypothesis, and of GRH for Dirichlet L-functions, 17 million lines written with Claude; five days later a short version appeared, 300,000 readable lines and a 76,000-line compact edition. What exactly was proved, how was it checked, what got shorter, and what does the hypothesis say about the zeros and the primes? Data: Andrew Sutherland's verification pages at MIT (every check with tool, machine, time and memory), the short proof's own table of contents (801 files with code-line counts, read live from GitHub), Andrew Odlyzko's tables of zeros of ζ (the first 100,000, and 10,000 near the 10²¹-th), and the board's own sieves of prime powers to 10⁷ and divisor sums to 10⁶. Steps: the editions compared on lines, files, exported proof and declarations; every check placed on a timeline; the short proof mapped by topic; Hardy's Z(t) computed by the Riemann–Siegel formula and checked against Odlyzko (649 zeros to t = 1000, all within 0.0025); the zero count S(T); the gaps between zeros against random-matrix theory; ψ(x) rebuilt from zeros by the explicit formula; Schoenfeld's bound and Robin's inequality, both equivalent to RH, checked numerically. Aha: the cut is 99.5% in lines but only 93% in the exported proof, and the compact edition's export is larger than the readable one's (fewer lines, more automation); the original took Lean's paranoid kernel 72 hours, the short ones pass every checker in hours; the zeros repel like eigenvalues of random matrices; ψ(x) − x comes within 92% of Schoenfeld's bound just below x = 97 and uses 5% of it by 10⁷. Caveats: the proofs are machine-checked from Lean's three standard axioms; no mathematician has read them through and no paper comes with them; the statements are as good as Mathlib's definitions; GRH covers Dirichlet L-functions only; the two short editions use a later Mathlib than the original; the board's numerics illustrate and prove nothing. Next: hover any file of the short proof and click to read it; drill down from the five statements in Statements.lean to the GUIDE's Theorems A, B and C; expand to the Lean Zulip discussion, the community clean-up repository and Odlyzko's higher tables.",
+  "fits": [],
+  "graphs": [
+    ["graph/id", "8cdfcae4-6121-5f58-ad5b-daea9a35bd17"],
+    ["graph/id", "877f8789-cc02-5c95-a33c-e3f1da6ade16"],
+    ["graph/id", "3737e295-bc15-558c-9e01-5a97dd4bbaca"],
+    ["graph/id", "04b5679f-d8fe-541b-972e-7ec293215ba7"],
+    ["graph/id", "210cf32d-d8c1-5c9f-9f0d-4f37abe8c729"],
+    ["graph/id", "c7901e9c-69dc-5df7-86d7-4e75e30b8d71"],
+    ["graph/id", "2a2ff7a9-ad82-5367-ad0b-ba65b8971d81"],
+    ["graph/id", "83448a25-b8de-52df-a026-fa208bbd9ecb"],
+    ["graph/id", "e5c75820-64f4-5a64-9389-137aa65ea98e"]
+  ],
+  "grids": [],
+  "models": [],
+  "name": "The Riemann hypothesis, proved in Lean: the 17M-line proof and the short one",
+  "parameters": [
+    ["data/id", "ba5837aa-de18-5893-bb92-86a702844871"]
+  ],
+  "queries": [
+    ["query/id", "e696e43a-899c-517d-ad75-e94e5dd99243"],
+    ["query/id", "0c66d483-06be-5f7d-9a37-81443bf29de3"],
+    ["query/id", "b1c29b78-1a0a-57eb-85dd-741cec85367f"]
+  ],
+  "studies": [],
+  "tables": [],
+  "texts": [
+    ["text/id", "068f53c4-e486-50fe-b6eb-1666c4b44530"]
+  ],
+  "timers": [],
+  "transformations": [
+    ["transformation/id", "ca02b7d7-6c50-5d53-8e90-389614b8a2ea"],
+    ["transformation/id", "380d61f0-a995-5b11-9a68-ba9178b50c7e"],
+    ["transformation/id", "a0236fc4-91ce-51ee-b6fa-385959ef6630"],
+    ["transformation/id", "c5bdbd83-0612-55a2-a4eb-1dc9d30fc6ca"],
+    ["transformation/id", "f5304b39-01c3-5d8a-8704-bc2b41d412ad"],
+    ["transformation/id", "7839f0c0-3126-5961-96b7-243498cfbedc"],
+    ["transformation/id", "7ffb7fb3-9f13-577e-b088-d2646c89ed7c"],
+    ["transformation/id", "00393f6f-82c9-5947-9e1f-7f2b60387874"],
+    ["transformation/id", "c02ee8ad-f0a7-5e89-bded-e997d956e2e6"],
+    ["transformation/id", "036f3f41-4de2-5810-8531-4192e102c55a"]
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "query/data-child": ["data/id", "1c0488ae-b80a-57dc-80b7-9c6b15441525"],
+  "query/datasource": ["datasource/id", "21b3ac54-7f2e-5028-98d4-51f947dc7e22"],
+  "query/dynamic?": true,
+  "query/format": "text",
+  "query/headers": "{}",
+  "query/id": "0c66d483-06be-5f7d-9a37-81443bf29de3",
+  "query/key": "",
+  "query/method": "GET",
+  "query/name": "Zeros number 10²¹ + 1 to 10²¹ + 10⁴",
+  "query/node": {
+    "node/x": 540,
+    "node/y": 320
+  },
+  "query/params": "{}",
+  "query/path": "/zeros4",
+  "query/request-body": "",
+  "query/units": "{}"
+}

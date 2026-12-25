@@ -1,0 +1,12 @@
+{
+  "data/id": "ed5c3c96-7d31-5f65-a7cc-5d91e5070430",
+  "data/name": "Our zeros against Odlyzko's (to t = 1000)",
+  "data/node": {
+    "node/created": 13,
+    "node/x": 1610,
+    "node/y": 80
+  },
+  "data/parent": ["transformation/id", "7ffb7fb3-9f13-577e-b088-d2646c89ed7c"],
+  "data/presentation?": true,
+  "data/type": "json"
+}

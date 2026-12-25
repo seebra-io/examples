@@ -1,4 +1,5 @@
 {
+  "buttons": [],
   "dashboard/id": "fcd92dd7-61aa-5e18-9ea0-9c23ee6f5c58",
   "datas": [
     ["data/id", "15e81a4f-198b-561b-9cae-c05234ebb174"],
@@ -12,11 +13,13 @@
     ["datasource/id", "a29fd06b-576b-5563-870a-ebed21377388"]
   ],
   "description": "What is new in US recalls, with where each record came from: openFDA's drug and food enforcement reports and device recalls, newest first, one row per recall with its key (recall number), class, firm, reason, and its provenance: the record's own query at openFDA, the feed, when openFDA last updated it and when this board read it. openFDA publishes weekly, so new means in a feed's latest report; device recalls post daily. Next step: watch a feed (Source watch → Discover) to be told what is new since the last check, with a SHA-256 of each answer and a Wayback Machine copy, and verify a record against the source before you publish. A recall is the firm's or FDA's action, not proof of harm; openFDA data are not for medical decisions.",
+  "fits": [],
   "graphs": [
     ["graph/id", "2102baeb-b41f-5d13-a2ee-a72eabb39b86"],
     ["graph/id", "415c6371-73d1-5997-bfc9-0423aac3478e"]
   ],
   "grids": [],
+  "models": [],
   "name": "What's new in recalls",
   "parameters": [],
   "queries": [

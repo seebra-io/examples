@@ -1,0 +1,19 @@
+{
+  "transformation/content": {
+    "$file": "transforms/largest-programmes-per-list-with-their-theme.js"
+  },
+  "transformation/data-child": ["data/id", "e1a6d227-53c7-5c76-b7d4-5800cced1164"],
+  "transformation/dynamic?": true,
+  "transformation/environment": "js-web-worker",
+  "transformation/id": "def6cd8d-0138-5cc7-bac5-5751dc445595",
+  "transformation/inputs": [],
+  "transformation/language": "javascript",
+  "transformation/name": "Largest programmes per list, with their theme",
+  "transformation/name?": true,
+  "transformation/node": {
+    "node/x": 540,
+    "node/y": 800
+  },
+  "transformation/parent": ["data/id", "af15f9b0-5b17-5cc8-9fb0-120d02698cf6"],
+  "transformation/units": "{}"
+}

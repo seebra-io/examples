@@ -1,0 +1,93 @@
+{
+  "buttons": [
+    ["button/id", "a684a012-3753-5f5e-9864-45b91ee98859"]
+  ],
+  "dashboard/id": "34b9d632-65cb-58ee-83d1-affb61438ef3",
+  "datas": [
+    ["data/id", "a258076e-efb8-5901-8825-f0c5e9486c61"],
+    ["data/id", "58a83da4-1c63-5b0d-ba1c-758401559e80"],
+    ["data/id", "8e788be7-488d-5e90-a58a-3012923f9953"],
+    ["data/id", "b6b0474f-98ac-5c0b-ae7e-7eb54a305927"],
+    ["data/id", "33a239a6-c4c7-55ad-a9db-b7b7baed9c88"],
+    ["data/id", "39583066-d798-595d-83e9-dfc5b759980b"],
+    ["data/id", "5e3655e6-1438-5376-851e-63e4bbd54ee2"],
+    ["data/id", "f8783ee0-97bc-5212-b67a-44dbb93f206e"],
+    ["data/id", "632f919b-f665-510c-aa3d-f881f3efebe1"],
+    ["data/id", "ce4eb97b-00b2-50ca-ae39-f0adf74bb8a6"],
+    ["data/id", "b56f38f7-42c9-5889-8eec-0ab5421d00a4"],
+    ["data/id", "5573190b-37d9-537b-8459-7fa5a71f7234"],
+    ["data/id", "99b09cad-e44e-5436-b64a-3bbc55caa06c"],
+    ["data/id", "0c250202-3c64-5529-a110-b4148c09a59c"],
+    ["data/id", "88173069-935c-5e38-8411-aa1bcd4bff4d"],
+    ["data/id", "a36329f3-2f0f-56fc-a2d6-7c0181ca9da9"],
+    ["data/id", "8f2a0144-904e-5330-a2ba-7dbb5a8ee0ce"],
+    ["data/id", "24661140-c229-5de4-9170-464b235a77d4"],
+    ["data/id", "09db1d6a-df1f-551c-83e5-5b099ffdf3b7"],
+    ["data/id", "31ffdad7-8d8b-5a85-968a-111319124c99"],
+    ["data/id", "f6617eb9-e8c3-5f56-bf87-7b098531f2d1"],
+    ["data/id", "a1e4b8ea-2a4e-5356-aae5-2086f795e9b8"],
+    ["data/id", "58842fc7-ec52-53f1-b85f-ec7eae2f1053"],
+    ["data/id", "03236a30-8901-5798-8f65-abb231213186"],
+    ["data/id", "d024ee7f-a249-58c4-803d-4c1bb1d64181"],
+    ["data/id", "13e23f60-a61c-5d10-9bda-36fc33be40aa"],
+    ["data/id", "e4000070-3ef0-5e7b-ac19-683b00beb786"],
+    ["data/id", "f34a5ce5-3bcb-5897-a05c-0670c064b8ca"],
+    ["data/id", "259fd4fa-e55c-5c53-83fb-9ac4087f0a14"],
+    ["data/id", "0d1beb89-299f-5dbf-8f9c-3978263624e8"]
+  ],
+  "datasources": [
+    ["datasource/id", "68791dca-f284-5eb1-92d5-94bd5cd91d47"]
+  ],
+  "description": "Question: how one-sided is Formula 1, season by season, and is it getting worse? Data: every race winner since 1950 (1,175, read live from the Jolpica F1 API, the Ergast successor) and, for the season picked in the dropdown, every race result and the final championship standings. Findings: 2023 was the most dominant season (Verstappen 19 of 22 wins, Red Bull 21 of 22, teams' HHI of wins 9,132), ahead of 1988 McLaren (15 of 16) and 1952 Ascari (6 of 8); 1982 was the most open (11 winners, no one above 2 wins); wins concentrate in team eras (Ferrari 250 wins across all decades, Mercedes 135 of its 144 since 2012, Red Bull from 2009); races won from pole rose from 28% in the 1980s to 57% in the 2020s. The Herfindahl index is computed in SQL from the wins (history) and from the points (picked season). Caveats: concentration of wins, not points, for the history; 1950–1960 include the Indianapolis 500; constructors are named by chassis and engine before 1970, and renamed teams are separate; Jolpica's data is CC BY-NC-SA 4.0 and rate-limited (4 requests a second, 500 an hour), so the board reads 19 pages and keeps nothing. Next: constructor standings for points; qualifying for pole proper; sprints for the full points race.",
+  "fits": [],
+  "graphs": [
+    ["graph/id", "bb7e13aa-7ab4-51b8-8ccc-cd8ad0499b0f"],
+    ["graph/id", "b641bb84-6cbb-5583-a6a9-59393f7af099"],
+    ["graph/id", "0c3601ac-cb0a-54f0-b3b0-9f37f3d89055"],
+    ["graph/id", "6ef7d29b-0435-5b78-869d-d6978a8a3758"],
+    ["graph/id", "80ad3ee8-9d7c-5680-989b-9d13912aaf46"]
+  ],
+  "grids": [],
+  "models": [],
+  "name": "F1 dominance and eras: who won, how much, and from where",
+  "parameters": [
+    ["data/id", "a258076e-efb8-5901-8825-f0c5e9486c61"]
+  ],
+  "queries": [
+    ["query/id", "e832c1ca-6231-5776-9e3b-ecf9fee73a35"],
+    ["query/id", "9b8b433f-ba02-515c-ae96-d1041e0b226a"],
+    ["query/id", "fb3964e4-641c-52ee-b759-0e8650bb843d"],
+    ["query/id", "1cb8700b-fff3-5599-860c-fe20b4605a29"],
+    ["query/id", "34ab9271-26f9-5c5a-b8ec-95d73ed6ea5f"],
+    ["query/id", "3a858d1c-fb93-505d-8acb-83d5b57d4f50"],
+    ["query/id", "87754be7-3523-5611-8a5a-8860bd179b52"],
+    ["query/id", "66a99d8c-7573-51b5-94a1-a3395e0f5c05"],
+    ["query/id", "85bb4e46-dff4-5f07-ba92-5159b8fdc4bb"],
+    ["query/id", "1c203155-efc7-5193-ab2b-4257bac85509"],
+    ["query/id", "b458723f-799d-58e0-bafc-b2a5089966c1"],
+    ["query/id", "dec73869-566e-586f-8840-cb524d88258d"],
+    ["query/id", "2563cc2c-6316-53ff-975e-f83436cee482"],
+    ["query/id", "175730fe-bd39-5173-a9d7-c9b7971b30ed"],
+    ["query/id", "1948d6ff-3869-5878-8c3a-56251287dbb3"],
+    ["query/id", "31cee40d-3ebd-5cff-b9b7-2e282465e868"],
+    ["query/id", "4b2d7924-4e7b-5df0-92b7-990d64d085b4"],
+    ["query/id", "f429f319-ec5b-5cf4-8037-345c75cbbe5f"],
+    ["query/id", "0211b865-69f3-596f-935c-71d7876d12f4"]
+  ],
+  "studies": [],
+  "tables": [],
+  "texts": [],
+  "timers": [],
+  "transformations": [
+    ["transformation/id", "1b71f607-727c-51b1-b3cb-bda8a4c7a972"],
+    ["transformation/id", "fdf94d99-251d-5b0e-b799-9a8d4d722004"],
+    ["transformation/id", "1c2c6cb2-9759-5ce5-9af5-59be34bbfc9a"],
+    ["transformation/id", "e322dbc0-082d-5e52-ba4d-9bd5f34b2319"],
+    ["transformation/id", "acc0e733-c773-57db-bf16-23685727a5c3"],
+    ["transformation/id", "bfba418a-e4ca-5020-8650-3e7fdfcf5c77"],
+    ["transformation/id", "ed674938-3343-53a0-92e1-f89b5a660c18"],
+    ["transformation/id", "a28b10b8-55fe-59c7-8d98-1cd9e0705317"],
+    ["transformation/id", "dab0f5fc-91e2-52ac-9daa-476557f6825b"],
+    ["transformation/id", "7a442a28-28c2-5f45-a6cc-116068d45eb5"]
+  ]
+}

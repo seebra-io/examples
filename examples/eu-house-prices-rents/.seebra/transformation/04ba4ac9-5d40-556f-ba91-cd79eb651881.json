@@ -1,0 +1,21 @@
+{
+  "transformation/content": {
+    "$file": "transforms/country-new-and-existing-dwellings-against-rents.polars.py"
+  },
+  "transformation/data-child": ["data/id", "7e787d6e-34a1-559f-878a-ff46698a2823"],
+  "transformation/dynamic?": true,
+  "transformation/environment": "runtime",
+  "transformation/id": "04ba4ac9-5d40-556f-ba91-cd79eb651881",
+  "transformation/inputs": [
+    ["data/id", "07bac10c-e7a1-5591-9202-fbd27a0341f4"]
+  ],
+  "transformation/language": "polars",
+  "transformation/name": "{{country}}: new and existing dwellings against rents",
+  "transformation/name?": true,
+  "transformation/node": {
+    "node/x": 1000,
+    "node/y": 560
+  },
+  "transformation/parent": ["data/id", "fc296b3e-a9ff-5982-aa43-c3348a3341b0"],
+  "transformation/units": "{}"
+}

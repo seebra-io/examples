@@ -1,0 +1,10 @@
+{
+  "data/id": "45b91ad6-43ea-5b7c-8ce9-c3077b02c67e",
+  "data/name": "Killed in office per reign-year, by years since accession data",
+  "data/node": {
+    "node/x": 1610,
+    "node/y": 800
+  },
+  "data/parent": ["transformation/id", "af5a649c-ed8a-53fe-8d1f-2571f8706630"],
+  "data/type": "json"
+}

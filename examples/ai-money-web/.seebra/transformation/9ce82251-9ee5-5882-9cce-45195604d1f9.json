@@ -1,0 +1,19 @@
+{
+  "transformation/content": {
+    "$file": "transforms/the-labs-valuation-revenue-burn-commitments.js"
+  },
+  "transformation/data-child": ["data/id", "19f130ab-d221-5dec-92a7-5c1c92c586d7"],
+  "transformation/dynamic?": true,
+  "transformation/environment": "js-web-worker",
+  "transformation/id": "9ce82251-9ee5-5882-9cce-45195604d1f9",
+  "transformation/inputs": [],
+  "transformation/language": "javascript",
+  "transformation/name": "The labs: valuation, revenue, burn, commitments",
+  "transformation/name?": true,
+  "transformation/node": {
+    "node/x": 540,
+    "node/y": 1520
+  },
+  "transformation/parent": ["data/id", "5778e2c7-6bc6-5e24-a02e-700bdd345b9b"],
+  "transformation/units": "{}"
+}

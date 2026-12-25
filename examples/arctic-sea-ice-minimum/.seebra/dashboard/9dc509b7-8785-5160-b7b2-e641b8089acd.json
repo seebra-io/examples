@@ -1,0 +1,54 @@
+{
+  "buttons": [],
+  "dashboard/id": "9dc509b7-8785-5160-b7b2-e641b8089acd",
+  "datas": [
+    ["data/id", "bff696a5-8ff0-53be-8040-55791e308f22"],
+    ["data/id", "ac02a56a-11e4-58d5-943e-b61325697afe"],
+    ["data/id", "781e5da9-864e-5729-9e17-0e2651087574"],
+    ["data/id", "3c900a95-5b8e-5eca-8c1e-e027aba4bd4f"],
+    ["data/id", "fc02b05c-34ec-5021-ac42-13db5fff6bc0"],
+    ["data/id", "d02d8c64-7371-5ef2-887e-7f877868f1ad"],
+    ["data/id", "481a277f-1841-5e4f-ab23-176543f6a960"],
+    ["data/id", "bb6e8abc-af64-5858-9bc5-0aeead35983f"],
+    ["data/id", "86f0af62-6ef7-537e-a8ae-6579c003b804"],
+    ["data/id", "87f31165-a961-5acd-94cd-9090445065fd"],
+    ["data/id", "2f5fb17b-25fb-51a1-b98f-a2ae14ae5a8d"],
+    ["data/id", "bc092d6d-2b63-59f3-9b50-225493015c42"]
+  ],
+  "datasources": [
+    ["datasource/id", "dd434bd5-7237-5164-8925-859dcd7b21d0"]
+  ],
+  "description": "Question: the Arctic's September sea ice is the poster child of a warming planet, but how fast is it really going, does winter ice shrink as fast, has the melt season moved, and does Antarctica do the same? Data: NSIDC's Sea Ice Index (G02135, version 4), the daily extent of each hemisphere since October 1978 (every other day until August 1987), live from NOAA's NSIDC server. Steps (SQL and Polars): clean NSIDC's padded columns and units row; NSIDC's 5-day trailing mean; each year's minimum and maximum and their dates; freeze-up as the first day after the minimum back at 10 million km² (parameter `freeze_at`); least-squares trends with standard errors and p-values; monthly anomalies against a day-of-year baseline (parameters `base_from`, `base_to`, default 1981–2010); weekly cycles for every year. Findings (data to 11 December 2026): the Arctic minimum falls 0.74 ± 0.05 million km² per decade, 11.8% of its 1981–2010 mean per decade, from 6.96 (1979) to the record 3.39 (17 September 2012) and 4.60 in 2026; the March maximum falls only 2.5% per decade, but 2026 (14.29) and 2025 (14.31) set the two lowest maxima. The day of the minimum has not moved (+0.4 ± 0.5 days per decade, about 13–15 September), but freeze-up has: the ice is back at 10 million km² 6.8 ± 0.6 days later each decade, from about 3 November in the 1980s to 27 November in the 2020s (4 December in 2026). Every Arctic month since May 2012 has been below its baseline. Antarctica shows no significant trend over 1979–2026 (minimum −2.4%/decade, p ≈ 0.15), yet it set record lows in 2023 (1.85 million km² in February; July 2.4 million km² below normal) after record highs in 2014–2015. Caveats: extent counts cells with at least 15% ice, not area or thickness (volume falls faster: PIOMAS); the sensors changed (SMMR, SSM/I, SSMIS, now AMSR2 in NSIDC-0803), and early years are every other day; NSIDC's monthly figures come from monthly concentration maps and differ by a few hundredths. Next: hover any year, day or month; drill down to NSIDC's regional files (Beaufort, Chukchi, Barents…); expand to ice thickness (PIOMAS), air temperature (ERA5) or the albedo feedback.",
+  "fits": [],
+  "graphs": [
+    ["graph/id", "af7a8b0b-27b9-5d99-ae55-4583a46ba51b"],
+    ["graph/id", "1cdae9d0-2a0b-5ac2-9c08-88c6fb519325"],
+    ["graph/id", "c9078910-d660-5529-b95e-0737c6f29657"],
+    ["graph/id", "fa9509c2-1ac7-5f5c-8f41-3cc05c1f1088"]
+  ],
+  "grids": [],
+  "models": [],
+  "name": "Arctic sea-ice minimum: the trend, the dates and the Antarctic contrast",
+  "parameters": [
+    ["data/id", "bff696a5-8ff0-53be-8040-55791e308f22"]
+  ],
+  "queries": [
+    ["query/id", "a58922fd-7cae-503c-8a9b-968c4f91f495"],
+    ["query/id", "2ff0146f-145c-5d43-b303-26c086c8ad4e"]
+  ],
+  "studies": [],
+  "tables": [],
+  "texts": [],
+  "timers": [],
+  "transformations": [
+    ["transformation/id", "750c4c05-9122-574e-b0ff-558f5a53ef7d"],
+    ["transformation/id", "aa16dfae-76af-56d7-84fd-fe36ce654f8f"],
+    ["transformation/id", "a9a9b324-8bfe-56fb-b704-8df0eb21da30"],
+    ["transformation/id", "50f45ce7-8c61-574f-a750-ffb5e12ff375"],
+    ["transformation/id", "7a690af2-31aa-5606-9bca-c6b17e254e4e"],
+    ["transformation/id", "e6d135f9-482c-5d29-bb99-5f745c135e5f"],
+    ["transformation/id", "5df231e6-3302-5bc8-a2d1-2d1eb089a53a"],
+    ["transformation/id", "d5ab8679-a02f-5ff2-9e41-ccdb3a12c02a"],
+    ["transformation/id", "efb3a0d2-5cb1-5c83-af6f-86683bc4de04"]
+  ]
+}

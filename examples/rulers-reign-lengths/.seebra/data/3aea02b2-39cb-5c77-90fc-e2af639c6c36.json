@@ -1,0 +1,10 @@
+{
+  "data/id": "3aea02b2-39cb-5c77-90fc-e2af639c6c36",
+  "data/name": "Killed in office, century by century data",
+  "data/node": {
+    "node/x": 1610,
+    "node/y": 1040
+  },
+  "data/parent": ["transformation/id", "38b4fdcf-0c15-54ad-aaa3-900ab7dd3129"],
+  "data/type": "json"
+}

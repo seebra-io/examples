@@ -1,0 +1,19 @@
+{
+  "transformation/content": {
+    "$file": "transforms/wikidata-boiling-points-in-k-at-normal-pressure.polars.py"
+  },
+  "transformation/data-child": ["data/id", "1ed97f2f-883c-5c58-90ba-988454392de7"],
+  "transformation/dynamic?": true,
+  "transformation/environment": "runtime",
+  "transformation/id": "2913b0a2-0e9b-5e69-ab93-e1abc103a555",
+  "transformation/inputs": [],
+  "transformation/language": "polars",
+  "transformation/name": "Wikidata boiling points in K at normal pressure",
+  "transformation/name?": true,
+  "transformation/node": {
+    "node/x": 1000,
+    "node/y": 320
+  },
+  "transformation/parent": ["data/id", "f8d3f298-7bf5-52ce-a854-0cf3bf21b5b2"],
+  "transformation/units": "{\"wd_tb_k\":\"K\",\"wd_spread_k\":\"K\"}"
+}

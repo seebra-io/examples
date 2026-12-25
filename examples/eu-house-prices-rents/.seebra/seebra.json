@@ -1,0 +1,8 @@
+{
+  "file": {
+    "file/example": "eu-house-prices-rents"
+  },
+  "format": 2,
+  "root": ["dashboard/id", "0a2dd6b8-3835-565d-9496-65426c9a8fe8"],
+  "seebra": "board"
+}

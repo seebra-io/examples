@@ -1,0 +1,16 @@
+{
+  "datasource/api-key-key": "api_key",
+  "datasource/auth-type": "none",
+  "datasource/headers": "{}",
+  "datasource/id": "418474ff-fda1-5641-9473-620bf429a612",
+  "datasource/name": "World Bank",
+  "datasource/node": {
+    "inputs": 1,
+    "node/x": 80,
+    "node/y": 2000,
+    "outputs": 1
+  },
+  "datasource/params": "{}",
+  "datasource/type": "openapi",
+  "datasource/url": "https://api.worldbank.org/v2"
+}

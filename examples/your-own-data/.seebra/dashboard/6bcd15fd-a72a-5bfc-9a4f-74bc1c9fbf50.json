@@ -1,4 +1,5 @@
 {
+  "buttons": [],
   "dashboard/id": "6bcd15fd-a72a-5bfc-9a4f-74bc1c9fbf50",
   "datas": [
     ["data/id", "7012355d-c12c-5a2f-a053-906273ffc2ee"],
@@ -12,6 +13,7 @@
   ],
   "datasources": [],
   "description": "Where to get your own data out of 22 common platforms (Spotify, Google Timeline, Apple Health, Strava, Netflix, your bank and more), which file in each export matters, and what to look at. Two worked examples run on made-up samples shaped like the real files: Spotify's listening history and Netflix's viewing history. Drop your own export on the board and point the transformation at it.",
+  "fits": [],
   "graphs": [
     ["graph/id", "4203077e-f011-522d-b1d6-77b632a1b327"],
     ["graph/id", "0e470197-ab47-594d-ba77-fb166a558cdb"],
@@ -21,6 +23,7 @@
     ["graph/id", "646b3428-759d-5d7d-a075-222f04a16b63"]
   ],
   "grids": [],
+  "models": [],
   "name": "Your own data",
   "parameters": [],
   "queries": [],

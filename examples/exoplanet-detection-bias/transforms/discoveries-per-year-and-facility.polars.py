@@ -1,0 +1,13 @@
+data.with_columns(facility = when(col("disc_facility") == "Kepler").then(lit("Kepler"))
+                    .when(col("disc_facility") == "K2").then(lit("K2"))
+                    .when(col("disc_facility") == "Transiting Exoplanet Survey Satellite (TESS)").then(lit("TESS"))
+                    # the wide-field transit surveys before and beside the space missions: WASP, HAT, KELT, TrES, XO, Qatar, NGTS, CoRoT
+                    .when((col("method") == "Transit") & col("disc_facility").str.contains("WASP|HAT|KELT|TrES|XO|Qatar|Next-Generation|CoRoT")).then(lit("Other transit surveys (WASP, HAT, KELT, CoRoT…)"))
+                    .when(col("method") == "Microlensing").then(lit("Microlensing (KMTNet, OGLE, MOA)"))
+                    .when(col("method") == "Radial velocity").then(lit("RV spectrographs"))
+                    .otherwise(lit("Other (imaging, timing, other telescopes)")))
+    .group_by("disc_year", "facility")
+    .agg(planets = len(), median_period_d = col("period_d").median(), median_radius_re = col("radius_re").median())
+    .with_columns(year_total = col("planets").sum().over("disc_year"))
+    .with_columns(share_of_year = (col("planets") / col("year_total")).round(3), median_period_d = col("median_period_d").round(1), median_radius_re = col("median_radius_re").round(2))
+    .sort("disc_year", "facility")

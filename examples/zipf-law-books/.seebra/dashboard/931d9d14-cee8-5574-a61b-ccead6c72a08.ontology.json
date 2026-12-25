@@ -1,0 +1,101 @@
+{
+  "title": "Word-frequency laws in texts",
+  "summary": "Zipf's law (rank-frequency), Heaps' law (vocabulary growth) and the hapax share, measured on Project Gutenberg books in several languages.",
+  "concepts": [
+    {
+      "cid": "c1",
+      "label": "Book",
+      "kind": "entity",
+      "description": "A Project Gutenberg text, by id.",
+      "fields": [
+        "id",
+        "title",
+        "author",
+        "language",
+        "link"
+      ],
+      "in_data": true,
+      "children": [
+        {
+          "cid": "c2",
+          "label": "Language",
+          "kind": "category",
+          "as": "property",
+          "description": "Morphology (analytic English, agglutinative Finnish) shapes the counts.",
+          "fields": [
+            "language"
+          ],
+          "in_data": true
+        },
+        {
+          "cid": "c3",
+          "label": "Translation",
+          "kind": "entity",
+          "as": "subtype",
+          "description": "The same work in another language (Kafka en/de).",
+          "fields": [],
+          "in_data": true
+        }
+      ]
+    },
+    {
+      "cid": "c4",
+      "label": "Word type",
+      "kind": "entity",
+      "description": "A distinct word form; tokens are its occurrences.",
+      "fields": [
+        "word",
+        "n",
+        "rank",
+        "freq"
+      ],
+      "in_data": true,
+      "children": [
+        {
+          "cid": "c5",
+          "label": "Hapax legomenon",
+          "kind": "category",
+          "as": "subtype",
+          "description": "A word used once in the text.",
+          "fields": [
+            "hapax"
+          ],
+          "in_data": true
+        }
+      ]
+    },
+    {
+      "cid": "c6",
+      "label": "Zipf's law",
+      "kind": "event",
+      "description": "f(r) ∝ r^−s.",
+      "fields": [
+        "zipf_s",
+        "zipf_r2"
+      ],
+      "in_data": true,
+      "wikidata": "Q205472"
+    },
+    {
+      "cid": "c7",
+      "label": "Heaps' law",
+      "kind": "event",
+      "description": "V(N) = K·N^β.",
+      "fields": [
+        "heaps_beta",
+        "heaps_k",
+        "vocab"
+      ],
+      "in_data": true,
+      "wikidata": "Q5691531"
+    },
+    {
+      "cid": "c8",
+      "label": "Lemma",
+      "kind": "entity",
+      "description": "The dictionary form behind inflected words; not computed here.",
+      "fields": [],
+      "in_data": false
+    }
+  ]
+}

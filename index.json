@@ -42,6 +42,42 @@
       }
     },
     {
+      "id": "ai-money-web",
+      "title": "Who owes whom in AI: deals, debt and the revenue gap",
+      "category": "Economy",
+      "description": "The money between AI companies as of 28 Nov 2026: 64 deals (cloud contracts, investments, chip orders, vendor financing, guarantees, warrants) as a network and a payer × payee matrix; round trips where suppliers fund their customers; leverage and backlog read live from SEC's XBRL frames; capex against operating cash flow; OpenAI's and Anthropic's commitments against their revenue; and the revenue gap, with depreciation at a useful life you choose. Caveats: many amounts are ceilings, options or press reports; leases and SPVs sit outside debt.",
+      "path": "examples/ai-money-web",
+      "board": "git:https://github.com/seebra-io/examples#examples/ai-money-web",
+      "listed": true,
+      "files": 47,
+      "data": [
+        "examples/ai-money-web/data/ai-money.json"
+      ],
+      "fetched": [],
+      "catalog": {
+        "title": "Who owes whom in AI: deals, debt and the revenue gap",
+        "summary": "64 deals between AI companies as a network, round trips, live SEC leverage and backlog, capex vs cash flow, and the revenue gap.",
+        "description": "Question: how tied together are the AI companies' finances: who buys from whom, who funds whom, how much they owe, and can the revenue pay for it? Data: 64 deals between 25 companies and financiers (contracts, investments, chip orders, vendor financing, guarantees, warrants, debt), curated from filings and press reports as of 28 November 2026 with a source per deal; the latest balance sheets from the filings; liabilities, equity, assets and backlog read live from SEC's XBRL frames for any quarter-end; the labs' own figures (OpenAI from investor reports, Anthropic from its S-1); and published estimates of the revenue the build-out needs. Steps: a network of every deal and a payer × payee matrix; round trips, where money flows both ways; leverage (debt and liabilities against equity); backlog in years of revenue; capex against operating cash flow; the labs' commitments against their revenue; the revenue gap, with depreciation at a useful life you choose. Aha: almost every large arrow runs to or from OpenAI and Anthropic, whose ~$115B of annual revenue stands behind more than $1.5T of commitments; suppliers fund their own customers (Broadcom lends Anthropic $42B to pay Broadcom's rent; AMD gives OpenAI and Meta warrants for up to ~10% of AMD each); Oracle and CoreWeave have sold 9 and 13 years of their revenue ahead and borrow to deliver it, while Microsoft, Alphabet and Meta still build from cash flow. Caveats: many headline amounts are ceilings, options, letters of intent or press reports (line styles show which); leases and off-balance-sheet SPVs aren't in debt; definitions of run-rate and backlog differ; the revenue estimates differ in scope. Next: hover any company or deal and click through to its source; change the quarter to compare SEC's figures a year earlier; drill down into any filing from the balance-sheet table.",
+        "categories": [
+          "finance/markets",
+          "finance/economics"
+        ],
+        "tags": [
+          "example",
+          "AI",
+          "OpenAI",
+          "Anthropic",
+          "Nvidia",
+          "Oracle",
+          "CoreWeave",
+          "SEC EDGAR",
+          "balance sheets",
+          "debt"
+        ],
+        "apis": []
+      }
+    },
+    {
       "id": "air-quality",
       "title": "Air quality in eight cities",
       "category": "Health",
@@ -154,6 +190,40 @@
           "example"
         ],
         "apis": []
+      }
+    },
+    {
+      "id": "arctic-sea-ice-minimum",
+      "title": "Arctic sea-ice minimum: the trend, the dates and the Antarctic contrast",
+      "category": "Earth",
+      "description": "NSIDC's daily sea-ice extent since 1978, both poles, live. The Arctic September minimum falls 11.8% per decade (record 3.39 million km² in 2012), the March maximum 2.5% (2025 and 2026 the lowest). The minimum's date hasn't moved, but freeze-up comes 6.8 days later per decade. Antarctica: no significant trend, then record lows in 2023. A years × months anomaly heatmap; all in SQL and Polars.",
+      "path": "examples/arctic-sea-ice-minimum",
+      "board": "git:https://github.com/seebra-io/examples#examples/arctic-sea-ice-minimum",
+      "listed": true,
+      "files": 44,
+      "data": [],
+      "fetched": [],
+      "catalog": {
+        "title": "Arctic sea-ice minimum: the trend, the dates and the Antarctic contrast",
+        "summary": "Daily sea-ice extent at both poles since 1978: the September minimum falls five times faster than the March maximum, freeze-up comes later, and Antarctica breaks the pattern.",
+        "description": "NSIDC Sea Ice Index daily extent (G02135 v4), Arctic and Antarctic, live. SQL cleans NSIDC's padded columns; Polars takes the 5-day trailing mean, each year's minimum and maximum and their dates, freeze-up (the first day after the minimum back at 10 million km²), least-squares trends with p-values and monthly anomalies against a day-of-year baseline. Arctic minimum −0.74 ± 0.05 million km² per decade (−11.8%), maximum −2.5%; the minimum's date stays near 13–15 September while freeze-up moves 6.8 days later per decade. Antarctic: no significant trend, record lows in 2023. Caveats: extent is not area or volume; sensors changed; early years every other day. Next: NSIDC regional files, PIOMAS volume, the baseline parameters.",
+        "categories": [
+          "science/earth/climate",
+          "science/earth/oceans"
+        ],
+        "tags": [
+          "example",
+          "sea ice",
+          "arctic",
+          "antarctic",
+          "NSIDC",
+          "climate",
+          "cryosphere",
+          "trend"
+        ],
+        "apis": [
+          "nsidc-sea-ice-index"
+        ]
       }
     },
     {
@@ -374,6 +444,43 @@
         "apis": [
           "aviationweather",
           "smhi-forecast"
+        ]
+      }
+    },
+    {
+      "id": "chess-openings-by-rating",
+      "title": "Chess openings by rating: what works at 1200, 1600 and 2400",
+      "category": "Fun",
+      "description": "255,673 Lichess blitz games (1 Nov 2026, CC0) by rating band and opening, against the Lichess masters explorer read live. Draws are 3.3% of blitz games at 1200 and 7.7% at 2400+, but 49% of masters' games; the Sicilian goes from 4.6% of games at 800 to 18.3% at 2400+; White's gambits score up to 56.5% in club bands and fade at 2200+; masters moved from the Sicilian to 1...e5. Opening dropdown; all in Polars and SQL.",
+      "path": "examples/chess-openings-by-rating",
+      "board": "git:https://github.com/seebra-io/examples#examples/chess-openings-by-rating",
+      "listed": true,
+      "files": 56,
+      "data": [
+        "examples/chess-openings-by-rating/data/lichess-blitz-2026-11.json"
+      ],
+      "fetched": [],
+      "catalog": {
+        "title": "Chess openings by rating: what works at 1200, 1600 and 2400",
+        "summary": "Lichess blitz by rating band against the masters explorer: draws rise with rating, the Sicilian rises with it, gambits fade, and masters moved from 1...c5 to 1...e5.",
+        "description": "255,673 rated Lichess blitz games of 1 November 2026 (the Lichess open database, CC0, kept with the board) by rating band (mean of both ratings, 200 wide), opening family and gambit side, and the Lichess masters explorer read live (replies to 1.e4 and 1.d4, since a year you set, and before 2000). Polars and SQL compute results by band, White's score with standard errors against all openings, each opening's share and tilt toward strong players, the gambiteer's edge, and the masters' shift. Draws: 3.3% at 1200–1399, 7.7% at 2400+, 49% among masters. Pick an opening in the dropdown or click the heatmap. Caveats: one day of blitz; Lichess ratings aren't FIDE; masters play classical chess. Next: Lichess's own explorer with a token, deeper positions.",
+        "categories": [
+          "sports/chess"
+        ],
+        "tags": [
+          "example",
+          "chess",
+          "openings",
+          "lichess",
+          "masters",
+          "rating",
+          "sicilian",
+          "gambits",
+          "draw rate",
+          "blitz"
+        ],
+        "apis": [
+          "lichess-opening-explorer"
         ]
       }
     },
@@ -1011,6 +1118,37 @@
       }
     },
     {
+      "id": "eu-house-prices-rents",
+      "title": "EU house prices against rents and incomes",
+      "category": "Economy",
+      "description": "Eurostat, live, 26 EU countries and Norway since 2010: house prices against rents (HICP) and against median income, all 2015 = 100. The EU-27 price-to-rent ratio is back at its 2022 peak (136); Portugal reaches 211 and only Finland is below 2015. Against incomes the map changes: Bulgaria, Croatia and Latvia's incomes outran prices. A dropdown drills into one country's new and existing homes.",
+      "path": "examples/eu-house-prices-rents",
+      "board": "git:https://github.com/seebra-io/examples#examples/eu-house-prices-rents",
+      "listed": true,
+      "files": 48,
+      "data": [],
+      "fetched": [],
+      "catalog": {
+        "title": "EU house prices against rents and incomes",
+        "summary": "Eurostat house prices vs rents vs median income, 2015 = 100: EU-27 price-to-rent 136 (2026-Q2), Portugal 211; 14–19% corrections in Germany, Austria, Sweden, Luxembourg, France.",
+        "description": "Question: across the EU, have house prices pulled away from rents and from incomes since 2015, where, and how far? Data, live from Eurostat's SDMX 2.1 API (keyless, CC BY 4.0): the house price index (prc_hpi_q, quarterly, all, new and existing dwellings), the HICP index of actual rents paid by tenants (prc_hicp_minr, CP041, monthly) and median equivalised net household income (EU-SILC ilc_di03, yearly, national currency), for the 26 EU countries with a house price index, the EU-27 and Norway, since 2010. Steps (SQL and Polars): country names, rents averaged to quarters with one-month jumps flagged, the price-to-rent ratio (both indices 2015 = 100), each country's latest value and peak, yearly ratios, and prices against income re-based to 2015 (survey year minus one; kuna and litas converted). Aha: the EU-27 price-to-rent ratio is 136 (2026-Q2), back at its 2022 peak; Portugal (211), Hungary, Bulgaria, Latvia and Spain lead, Finland is the one country below 2015. Germany, Austria, Sweden, Luxembourg and France corrected 14–19% after 2022. Against incomes the map changes: Portugal, Hungary, the Netherlands and Czechia are dear both ways, while in Bulgaria, Croatia and Latvia incomes outran prices and only rents lagged. Parameters: since, country (the dropdown drills into one country's new and existing dwellings). Eurostat's statistics API answers in JSON-stat; this board reads the same data as SDMX-CSV, which arrives one observation per row. Caveats: index ratios measure change since 2015, not whether buying is dearer than renting in levels; the HICP rent index covers sitting tenants and lags new lettings, and has one-month breaks (Croatia August 2025, Romania April 2026) that the board flags; EU-SILC incomes are survey-based and refer to the previous year. Next: mortgage rates (ECB MIR) for a buy-or-rent cost comparison, Eurostat's own price-to-income ratio (tipsho60), building permits, household debt.",
+        "categories": [
+          "government/statistics",
+          "finance/economics"
+        ],
+        "tags": [
+          "example",
+          "house prices",
+          "rents",
+          "affordability",
+          "europe"
+        ],
+        "apis": [
+          "eurostat"
+        ]
+      }
+    },
+    {
       "id": "euro-rates",
       "title": "The euro against seven currencies",
       "category": "Economy",
@@ -1063,6 +1201,74 @@
         ],
         "apis": [
           "opendatasoft"
+        ]
+      }
+    },
+    {
+      "id": "exoplanet-detection-bias",
+      "title": "Exoplanet detection bias: what each method can see",
+      "category": "Space",
+      "description": "NASA Exoplanet Archive, every confirmed planet, live: where transits, radial velocity, microlensing and imaging find planets in period and mass, and why. Polars computes each planet's chance to transit (R★/a: 24% at 1 day, 0.5% at a year) and its star's wobble K (median 2.1 m/s for transiting planets, 29 m/s for RV ones). Discoveries per year by facility (Kepler's two bulk validations, TESS now), and the radius valley at 1.7–1.9 R⊕ that appears only with precise radii. Caveats: half the archive's masses are computed from radius; RV masses are minimums.",
+      "path": "examples/exoplanet-detection-bias",
+      "board": "git:https://github.com/seebra-io/examples#examples/exoplanet-detection-bias",
+      "listed": true,
+      "files": 46,
+      "data": [],
+      "fetched": [],
+      "catalog": {
+        "title": "Exoplanet detection bias: what each method can see",
+        "summary": "Why transits find short periods and radial velocity heavy planets, discoveries per facility, and the radius valley among small planets.",
+        "description": "NASA Exoplanet Archive composite parameters read live and worked out in Polars: transit probability R★/a and RV semi-amplitude K for every planet, period and K distributions per discovery method, which masses are measured and which estimated from radius, discoveries per year per facility, and the radius valley (Fulton gap) in small transiting planets with a radius-precision parameter.",
+        "categories": [
+          "science/physical/astronomy"
+        ],
+        "tags": [
+          "example",
+          "exoplanets",
+          "selection-bias",
+          "transit",
+          "radial-velocity",
+          "radius-valley",
+          "kepler",
+          "tess"
+        ],
+        "apis": [
+          "nasa-exoplanet-archive"
+        ]
+      }
+    },
+    {
+      "id": "f1-dominance-eras",
+      "title": "F1 dominance and eras: who won, how much, and from where",
+      "category": "Fun",
+      "description": "Every Formula 1 race winner since 1950, live from the Jolpica API: the top driver's and team's share of each season's wins, a Herfindahl index in SQL (2023 Red Bull 9,132, 1988 McLaren 8,828; 1982 the most open), team eras, and races won from pole (28% in the 1980s, 57% in the 2020s). Pick a season for its race-by-race points race and the champion's share of the points.",
+      "path": "examples/f1-dominance-eras",
+      "board": "git:https://github.com/seebra-io/examples#examples/f1-dominance-eras",
+      "listed": true,
+      "files": 84,
+      "data": [],
+      "fetched": [],
+      "catalog": {
+        "title": "F1 dominance and eras: who won, how much, and from where",
+        "summary": "Every F1 race winner since 1950: dominance per season, a Herfindahl index of wins, team eras, pole-to-win, and any season's points race.",
+        "description": "The Jolpica F1 API (Ergast successor), read live: all 1,175 race winners since 1950 in 12 pages, and for the season picked in the dropdown its race results and final standings. SQL computes each season's top driver's and team's share of the wins, the Herfindahl-Hirschman index of wins (and 1/HHI, the effective number of winners), pole-to-win by season and decade, and each team's share season by season; Polars the points race; SQL the champion's share and HHI of the points. 2023 is the most dominant season (Verstappen 19 of 22, Red Bull 21 of 22), 1982 the most open. Caveats: wins not points for the history; Indianapolis 500 in 1950–1960; renamed teams are separate; CC BY-NC-SA data, rate-limited. Next: constructor standings, qualifying, sprints.",
+        "categories": [
+          "sports/motorsport"
+        ],
+        "tags": [
+          "example",
+          "formula 1",
+          "f1",
+          "motorsport",
+          "dominance",
+          "herfindahl",
+          "hhi",
+          "concentration",
+          "eras",
+          "pole position"
+        ],
+        "apis": [
+          "jolpica-f1"
         ]
       }
     },
@@ -1126,6 +1332,44 @@
           "3D"
         ],
         "apis": []
+      }
+    },
+    {
+      "id": "geomagnetic-storms-aurora",
+      "title": "Geomagnetic storms and the aurora: Kp, the solar wind and the solar cycle",
+      "category": "Space",
+      "description": "Kp now (SWPC and GFZ, live, with SWPC's 3-day forecast), ACE's solar wind at L1 and how many hours later Kp follows it (lag correlation in Polars: Newell's coupling, r = 0.595 at 2 h), the OVATION aurora oval's equatorward edge per longitude on two polar maps, and G-scale storm days per year since 1932 against the sunspot cycle: G3+ days track the cycle, all storm days peak two years after maximum. Caveats: SWPC and GFZ Kp differ; OVATION is a model.",
+      "path": "examples/geomagnetic-storms-aurora",
+      "board": "git:https://github.com/seebra-io/examples#examples/geomagnetic-storms-aurora",
+      "listed": true,
+      "files": 63,
+      "data": [
+        "examples/geomagnetic-storms-aurora/data/gfz-kp-daily-since-1932.csv"
+      ],
+      "fetched": [],
+      "catalog": {
+        "title": "Geomagnetic storms and the aurora: Kp, the solar wind and the solar cycle",
+        "summary": "Kp now and its 3-day forecast, the solar wind that drives it two hours later, how far the aurora oval reaches, and 95 years of G-scale storms against the solar cycle.",
+        "description": "NOAA SWPC Kp (observed, estimated, forecast), GFZ's nowcast Kp, ACE hourly plasma and field, and the OVATION aurora forecast, live; GFZ's definitive Kp, Ap and sunspot number per day since 1932 kept (CC BY 4.0). Polars: G levels from Kp in thirds, Newell's coupling, lag correlation of Kp with the wind 0–24 h earlier, the oval's equatorward edge per longitude, storm days and storm starts per year, and their correlation with sunspots lagged −2 to +4 years. Findings: the southward field, not speed, sets the timing (best r at 2 h); storm days peak two years after sunspot maximum (r = 0.62) while G3+ days track the cycle (0.69); 11 May 2024 was the second most disturbed day since 1932. Caveats: two agencies' Kp differ; G levels use SWPC's rounding. Next: equinox effect, Kyoto Dst, DONKI CMEs.",
+        "categories": [
+          "weather/sun",
+          "science/physical/fluids-plasma",
+          "science/earth/geology"
+        ],
+        "tags": [
+          "example",
+          "space weather",
+          "kp index",
+          "aurora",
+          "solar wind",
+          "geomagnetic storms",
+          "solar cycle",
+          "cross-correlation"
+        ],
+        "apis": [
+          "noaa-swpc",
+          "gfz-kp"
+        ]
       }
     },
     {
@@ -1316,8 +1560,13 @@
       "path": "examples/heat-pump-carnot",
       "board": "git:https://github.com/seebra-io/examples#examples/heat-pump-carnot",
       "listed": true,
-      "files": 49,
-      "data": [],
+      "files": 48,
+      "data": [
+        "examples/heat-pump-carnot/data/system-254-daily-2025-11-to-2026-10.csv",
+        "examples/heat-pump-carnot/data/system-357-daily-2025-11-to-2026-10.csv",
+        "examples/heat-pump-carnot/data/system-700-daily-2025-11-to-2026-10.csv",
+        "examples/heat-pump-carnot/data/system-802-daily-2025-11-to-2026-10.csv"
+      ],
       "fetched": [],
       "catalog": {
         "title": "Heat pumps and the Carnot limit: why flow temperature matters",
@@ -1396,6 +1645,41 @@
       }
     },
     {
+      "id": "homologous-series-boiling",
+      "title": "Boiling points along homologous series: CH2 steps, hydrogen bonds and branching",
+      "category": "Science",
+      "description": "PubChem boiling points of seven homologous series (alkanes to carboxylic acids) and all 35 alkane isomers of C5–C8, with live PubChem properties and Wikidata values: the CH2 increment falls from 72.9 K to 16.3 K, hydrogen bonds add up to 262 K, a power law Tb = a·n^b fits each series (b 0.21–0.53), and each branch costs 4.6–13.3 K. Caveats: values parsed from free text; PubChem's own sources disagree by up to 237 K.",
+      "path": "examples/homologous-series-boiling",
+      "board": "git:https://github.com/seebra-io/examples#examples/homologous-series-boiling",
+      "listed": true,
+      "files": 61,
+      "data": [
+        "examples/homologous-series-boiling/data/pubchem_boiling_points.json"
+      ],
+      "fetched": [],
+      "catalog": {
+        "title": "Boiling points along homologous series: CH2 steps, hydrogen bonds and branching",
+        "summary": "Boiling point against carbon number for seven homologous series and the C5–C8 alkane isomers: the shrinking CH2 increment, hydrogen bonding's offset, a power-law fit and the cost of a branch.",
+        "description": "PubChem PUG REST (live) for formula, molar mass, SMILES and H-bond counts of 102 compounds; PubChem's experimental boiling points (PUG View annotations, kept as a cited snapshot from HSDB and other US-government and ILO-WHO sources); Wikidata's boiling points for the same CIDs (live SPARQL) filling the gaps. Polars and SQL: carbon number and branches from formula and SMILES, the CH2 increment, offsets against the n-alkanes at equal n and equal molar mass, least-squares power and log laws per series, kelvin per branch, and where PubChem, its sources and Wikidata disagree.",
+        "categories": [
+          "science/chemistry/physical",
+          "science/chemistry/organic"
+        ],
+        "tags": [
+          "example",
+          "chemistry",
+          "boiling-point",
+          "homologous-series",
+          "hydrogen-bonding",
+          "pubchem"
+        ],
+        "apis": [
+          "pubchem",
+          "wikidata-sparql"
+        ]
+      }
+    },
+    {
       "id": "hypsometric-atmosphere",
       "title": "The hypsometric equation: why warm air stands tall",
       "category": "Earth",
@@ -1424,6 +1708,48 @@
         ],
         "apis": [
           "open-meteo"
+        ]
+      }
+    },
+    {
+      "id": "internet-addresses-ipv6",
+      "title": "IPv4 runs out, IPv6 moves in: addresses, networks and users by country",
+      "category": "Tech",
+      "description": "The five internet registries' delegation file (NRO, 12 Dec 2026): IPv4 addresses handed out per year and registry, peaking at 229 M in 2010 and down to 23 M in 2026 after each registry reached its last block; IPv4 and IPv6 blocks per year (LACNIC and the RIPE NCC now hand out more IPv6); addresses and AS numbers per person in every country (US 4.7 addresses per person, India 0.03). APNIC Labs' share of users reaching IPv6 against the share of holders with IPv6: they hardly agree. For the country in the dropdown, read live: RIPEstat's routed prefixes and ASNs since 2005 and APNIC's IPv6 users since 2013. Caveats: a registry's country is where the holder is registered; APNIC samples ad-viewing browsers.",
+      "path": "examples/internet-addresses-ipv6",
+      "board": "git:https://github.com/seebra-io/examples#examples/internet-addresses-ipv6",
+      "listed": true,
+      "files": 57,
+      "data": [
+        "examples/internet-addresses-ipv6/data/apnic_countries.json",
+        "examples/internet-addresses-ipv6/data/apnic_world_monthly.json",
+        "examples/internet-addresses-ipv6/data/registry_countries.json",
+        "examples/internet-addresses-ipv6/data/registry_pools.json",
+        "examples/internet-addresses-ipv6/data/registry_years.json"
+      ],
+      "fetched": [],
+      "catalog": {
+        "title": "IPv4 runs out, IPv6 moves in: addresses, networks and users by country",
+        "summary": "IPv4 delegations per registry until the pools ran dry, IPv6 overtaking IPv4 in new blocks, addresses per person, and holding IPv6 against using it; one country live.",
+        "description": "Question: who holds the internet's addresses and networks, how did IPv4 run out, and does holding IPv6 mean using it? The NRO's combined delegation file of the five registries (12 Dec 2026) counted per year, registry and country; APNIC Labs' share of users reaching IPv6; and, for the country in the dropdown, RIPEstat's routed prefixes and ASNs and APNIC's IPv6 series read live, with World Bank population. Caveat: a registry's country is where a holder is registered, not where its addresses are used.",
+        "categories": [
+          "science/computer/systems"
+        ],
+        "tags": [
+          "example",
+          "ipv4",
+          "ipv6",
+          "internet",
+          "rir",
+          "asn",
+          "ripe",
+          "apnic"
+        ],
+        "image": "/explore/logos/ripe.png",
+        "apis": [
+          "ripestat",
+          "apnic-labs-ipv6",
+          "worldbank"
         ]
       }
     },
@@ -1679,6 +2005,41 @@
           "needs your cluster"
         ],
         "apis": []
+      }
+    },
+    {
+      "id": "keeling-curve-breathing",
+      "title": "The Keeling curve breathing: growth and the deepening seasonal cycle",
+      "category": "Earth",
+      "description": "Monthly CO₂ at Mauna Loa, the global average, Barrow (Arctic) and the South Pole (NOAA, live). Growth tripled from 0.86 ppm/yr in the 1960s to 2.62 in the 2020s. The seasonal breathing of the northern biosphere deepens: Barrow's amplitude grew 26% (+0.97 ppm per decade), Mauna Loa's 13%; the South Pole breathes 1 ppm, out of phase. Detrending and amplitudes in Polars.",
+      "path": "examples/keeling-curve-breathing",
+      "board": "git:https://github.com/seebra-io/examples#examples/keeling-curve-breathing",
+      "listed": true,
+      "files": 49,
+      "data": [],
+      "fetched": [],
+      "catalog": {
+        "title": "The Keeling curve breathing: growth and the deepening seasonal cycle",
+        "summary": "CO₂ at Mauna Loa, Barrow, the South Pole and globally: growth tripled since the 1960s, and the northern biosphere's seasonal breathing deepens fastest in the Arctic.",
+        "description": "NOAA GML monthly CO₂ (Mauna Loa since 1958, global since 1979) and in-situ Barrow and South Pole records since the 1970s, live. Polars detrends each record with a local annual trend, measures each year's peak-to-trough seasonal amplitude and fits its trend; SQL sums growth per decade. Mauna Loa's growth rose from 0.86 ppm/yr (1960s) to 2.62 (2020s); Barrow's amplitude grew from 14.9 to 18.8 ppm (+0.97 ± 0.09 ppm per decade), Mauna Loa's from 6.0 to 6.8, the global's from 4.1 to 4.7; the South Pole's 1 ppm cycle peaks in September. Caveats: amplitude depends on the detrending; the 2022–23 Mauna Loa months come from Maunakea; the last complete year has no amplitude until the next is complete. Next: change the station parameter, NOAA's flask network by latitude, NDVI.",
+        "categories": [
+          "science/earth/atmosphere",
+          "science/earth/climate"
+        ],
+        "tags": [
+          "example",
+          "co2",
+          "keeling curve",
+          "seasonal cycle",
+          "greenhouse gases",
+          "NOAA",
+          "Arctic",
+          "biosphere"
+        ],
+        "apis": [
+          "noaa-gml-co2",
+          "noaa-gml-insitu-co2"
+        ]
       }
     },
     {
@@ -2005,6 +2366,39 @@
           "example"
         ],
         "apis": []
+      }
+    },
+    {
+      "id": "measles-vaccine-herd",
+      "title": "Measles: vaccine coverage, herd immunity and the resurgence",
+      "category": "Health",
+      "description": "WHO's measles vaccine coverage (MCV1, MCV2) and reported cases for every country since 2000, live, joined in SQL with population: cases against the estimated immune share and the herd-immunity band 1 − 1/R0 (R0 12–18: 91.7–94.4%), the 135 countries below it in 2025 (27 slipped since 2019), and the resurgence after 2019 per WHO region. Pick a country in the dropdown. Caveats: reported cases undercount, national averages hide districts.",
+      "path": "examples/measles-vaccine-herd",
+      "board": "git:https://github.com/seebra-io/examples#examples/measles-vaccine-herd",
+      "listed": true,
+      "files": 60,
+      "data": [],
+      "fetched": [],
+      "catalog": {
+        "title": "Measles: vaccine coverage, herd immunity and the resurgence",
+        "summary": "WHO coverage and reported measles cases per country since 2000 against the herd-immunity threshold 1 − 1/R0: who is slipping below it and where measles came back after 2019.",
+        "description": "WHO Global Health Observatory (live OData): MCV1 and MCV2 coverage and reported measles cases, joined in SQL with WHO country names and World Bank population. The estimated immune share of each birth cohort (0.93·MCV1 + 0.04·MCV2) against the herd-immunity band for R0 12–18; incidence per immunity band; countries below the threshold now and since 2019; the resurgence per WHO region; the largest outbreaks per head since 2022. Country dropdown; R0 and base year are parameters.",
+        "categories": [
+          "health/public",
+          "government/statistics"
+        ],
+        "tags": [
+          "example",
+          "measles",
+          "vaccination",
+          "herd-immunity",
+          "who",
+          "epidemiology"
+        ],
+        "apis": [
+          "who-gho",
+          "worldbank"
+        ]
       }
     },
     {
@@ -2444,6 +2838,42 @@
       }
     },
     {
+      "id": "python-version-adoption",
+      "title": "Python versions: how fast new releases arrive and how long old ones linger",
+      "category": "Tech",
+      "description": "pypistats.org's daily downloads by Python version for a package you pick (numpy, boto3, django ... 19 in the dropdown), read live, against endoflife.date's Python calendar: weekly shares, the life cycle of a release (numpy's share peaks on 3.12, at three years), who gains and loses over five months, how fast 3.15 is picked up after its October 2026 release (numpy: 1.1% after two months), and the long tail on end-of-life Python across 19 big packages (boto3 72%, numpy 23%, fastapi 5%). Caveats: downloads are installs, mostly CI and containers, not users; pypistats keeps 180 days.",
+      "path": "examples/python-version-adoption",
+      "board": "git:https://github.com/seebra-io/examples#examples/python-version-adoption",
+      "listed": true,
+      "files": 49,
+      "data": [
+        "examples/python-version-adoption/data/pypi_packages_30d.json"
+      ],
+      "fetched": [],
+      "catalog": {
+        "title": "Python versions: how fast new releases arrive and how long old ones linger",
+        "summary": "Downloads by Python version for a package you pick, against Python's release calendar: the life cycle of a release, the newest one's first weeks, and 19 big packages' share on end-of-life Python.",
+        "description": "Question: how fast do new Python versions get used, and how many downloads still come from Pythons past their end of life? pypistats.org's daily downloads by Python minor version for the package in the dropdown (live, 180 days), endoflife.date's release calendar (live) and a 30-day snapshot of 19 big packages, computed in Polars and SQL. Caveat: downloads are installs (CI, containers), not users.",
+        "categories": [
+          "developer/packages",
+          "engineering/computing"
+        ],
+        "tags": [
+          "example",
+          "python",
+          "pypi",
+          "end of life",
+          "versions",
+          "adoption"
+        ],
+        "image": "/explore/logos/pypi.png",
+        "apis": [
+          "pypistats",
+          "endoflife-date"
+        ]
+      }
+    },
+    {
       "id": "quake-depth-clt",
       "title": "Central limit theorem: earthquake depths",
       "category": "Earth",
@@ -2602,6 +3032,41 @@
       }
     },
     {
+      "id": "riemann-lean-proof",
+      "title": "The Riemann hypothesis, proved in Lean: the 17M-line proof and the short one",
+      "category": "Science",
+      "description": "Levent Alpöge's 17-million-line Lean proof of the Riemann hypothesis (20 Nov 2026) and its short version (25 Nov: 300,000 readable and 76,000 compact lines): the three editions compared, every verification run on a timeline, the short proof mapped file by file from its own contents, and the mathematics: Hardy's Z(t) and Odlyzko's zeros, the zero count, gaps against random matrices, ψ(x) rebuilt from zeros, and Schoenfeld's and Robin's RH-equivalent inequalities checked numerically. Caveats: machine-checked, not yet read by mathematicians; GRH for Dirichlet L-functions only.",
+      "path": "examples/riemann-lean-proof",
+      "board": "git:https://github.com/seebra-io/examples#examples/riemann-lean-proof",
+      "listed": true,
+      "files": 63,
+      "data": [
+        "examples/riemann-lean-proof/data/riemann-lean.json"
+      ],
+      "fetched": [],
+      "catalog": {
+        "title": "The Riemann hypothesis, proved in Lean: the 17M-line proof and the short one",
+        "summary": "Alpöge's 17M-line Lean proof of RH and the 76,000-line short one: sizes, every check, the proof file by file, and the zeros and primes behind it.",
+        "description": "Question: on 20 November 2026 Levent Alpöge released a Lean proof of the Riemann hypothesis, and of GRH for Dirichlet L-functions, 17 million lines written with Claude; five days later a short version appeared, 300,000 readable lines and a 76,000-line compact edition. What exactly was proved, how was it checked, what got shorter, and what does the hypothesis say about the zeros and the primes? Data: Andrew Sutherland's verification pages at MIT (every check with tool, machine, time and memory), the short proof's own table of contents (801 files with code-line counts, read live from GitHub), Andrew Odlyzko's tables of zeros of ζ (the first 100,000, and 10,000 near the 10²¹-th), and the board's own sieves of prime powers to 10⁷ and divisor sums to 10⁶. Steps: the editions compared on lines, files, exported proof and declarations; every check placed on a timeline; the short proof mapped by topic; Hardy's Z(t) computed by the Riemann–Siegel formula and checked against Odlyzko (649 zeros to t = 1000, all within 0.0025); the zero count S(T); the gaps between zeros against random-matrix theory; ψ(x) rebuilt from zeros by the explicit formula; Schoenfeld's bound and Robin's inequality, both equivalent to RH, checked numerically. Aha: the cut is 99.5% in lines but only 93% in the exported proof, and the compact edition's export is larger than the readable one's (fewer lines, more automation); the original took Lean's paranoid kernel 72 hours, the short ones pass every checker in hours; the zeros repel like eigenvalues of random matrices; ψ(x) − x comes within 92% of Schoenfeld's bound just below x = 97 and uses 5% of it by 10⁷. Caveats: the proofs are machine-checked from Lean's three standard axioms; no mathematician has read them through and no paper comes with them; the statements are as good as Mathlib's definitions; GRH covers Dirichlet L-functions only; the two short editions use a later Mathlib than the original; the board's numerics illustrate and prove nothing. Next: hover any file of the short proof and click to read it; drill down from the five statements in Statements.lean to the GUIDE's Theorems A, B and C; expand to the Lean Zulip discussion, the community clean-up repository and Odlyzko's higher tables.",
+        "categories": [
+          "science/mathematics/algebra-geometry",
+          "science/mathematics/analysis"
+        ],
+        "tags": [
+          "example",
+          "Riemann hypothesis",
+          "Lean",
+          "formal proof",
+          "zeta function",
+          "prime numbers",
+          "number theory",
+          "Mathlib",
+          "random matrices"
+        ],
+        "apis": []
+      }
+    },
+    {
       "id": "river-pulse-xcorr",
       "title": "Cross-correlation: a dam's pulse down the Grand Canyon",
       "category": "Earth",
@@ -2692,6 +3157,80 @@
         "image": "/explore/logos/launch-library.png",
         "apis": [
           "launch-library"
+        ]
+      }
+    },
+    {
+      "id": "rulers-reign-lengths",
+      "title": "How long a reign lasts, and how it ends",
+      "category": "Society",
+      "description": "Wikidata's reigns of 13 offices (Roman, Byzantine, Chinese, Japanese and Holy Roman emperors, Ottoman sultans, the monarchs of England, Scotland, Sweden, Denmark and France, the Tsars, the Popes): 1,269 reigns as lengths, Kaplan–Meier survival curves with today's rulers censored, how each reign ended, and the rate of being killed per year of reign. Roman emperors reigned a median 3.1 years and 44% were killed in office; the first year is the most dangerous. Click a ruler for Wikidata. Caveats: manner of death is blank for 57% of reigns, year-only dates, co-rulers.",
+      "path": "examples/rulers-reign-lengths",
+      "board": "git:https://github.com/seebra-io/examples#examples/rulers-reign-lengths",
+      "listed": true,
+      "files": 46,
+      "data": [],
+      "fetched": [],
+      "catalog": {
+        "title": "How long a reign lasts, and how it ends",
+        "summary": "Reign lengths of emperors, kings and popes from Wikidata: survival curves, how reigns ended, and when rulers were killed.",
+        "description": "Question: how long did a monarch reign, and how often did the reign end with the ruler killed? Wikidata's position-held statements for 13 offices give 1,269 historical reigns with dates, birth, death and manner of death. Polars computes reign lengths, Kaplan–Meier survival (the four reigning today censored), endings per office, killings per century, and the hazard per year of reign. Roman emperors reigned a median 3.1 years and 44% were killed in office, Popes 5.3 years, Danish monarchs 15.8; in Rome, Byzantium and the Ottoman empire the first year carried a 6.2% chance of being killed. Japan's emperors mostly abdicated. Caveats: manner of death is blank for 57% of reigns, so killings are lower bounds; year-only dates; legendary Japanese emperors left out of the statistics.",
+        "categories": [
+          "science/past/history",
+          "science/mathematics/statistics",
+          "reference/encyclopedias"
+        ],
+        "tags": [
+          "example",
+          "history",
+          "monarchs",
+          "emperors",
+          "survival analysis",
+          "kaplan-meier",
+          "hazard",
+          "wikidata",
+          "sparql"
+        ],
+        "checked": "2026-12-12",
+        "apis": [
+          "wikidata-sparql"
+        ]
+      }
+    },
+    {
+      "id": "sanctions-now",
+      "title": "Sanctions now: who the US, UK, EU and UN list, and what changed",
+      "category": "Society",
+      "description": "OFAC's SDN and non-SDN lists, the UK Sanctions List, the EU's financial sanctions and the UN Security Council's list, counted on 2 Dec 2026: 34,000 targets by kind (people, companies, ships, aircraft), by theme (Russia, Iran, terrorism, drugs, North Korea...), by month designated and by nationality. OFAC's list updates and its latest change, entry by entry, read live; watch OFAC's updates to hear of each new one. Caveats: lists aren't matched to each other; not a screening tool.",
+      "path": "examples/sanctions-now",
+      "board": "git:https://github.com/seebra-io/examples#examples/sanctions-now",
+      "listed": true,
+      "files": 36,
+      "data": [
+        "examples/sanctions-now/data/sanctions.json"
+      ],
+      "fetched": [],
+      "catalog": {
+        "title": "Sanctions now: who the US, UK, EU and UN list, and what changed",
+        "summary": "OFAC, UK, EU and UN sanctions lists counted (34,000 targets) by kind, theme, month and nationality; OFAC's updates and latest changes live, watchable.",
+        "description": "Question: who do the four big sanctions authorities list today, what for, and how fast do the lists move? Data: OFAC's SDN and non-SDN lists, the UK Sanctions List, the EU's Financial Sanctions Files and the UN Security Council's consolidated list, counted on 2 December 2026; OFAC's list updates and its latest change file, read live. Watch OFAC's update history from the board to hear of each new designation. Caveat: lists aren't matched to each other; not a screening tool.",
+        "categories": [
+          "government/security"
+        ],
+        "tags": [
+          "example",
+          "sanctions",
+          "OFAC",
+          "SDN",
+          "UK sanctions",
+          "EU sanctions",
+          "UN Security Council",
+          "Russia",
+          "Iran",
+          "OSINT"
+        ],
+        "apis": [
+          "ofac-sanctions-list-service"
         ]
       }
     },
@@ -2901,6 +3440,39 @@
         ],
         "apis": [
           "swapi"
+        ]
+      }
+    },
+    {
+      "id": "starlink-orbital-shells",
+      "title": "Starlink's orbital shells",
+      "category": "Space",
+      "description": "CelesTrak's current element sets for 11,000 Starlink satellites, read live: Polars turns mean motion into height with Kepler's third law and shows five thin shells (53° at 463 km, 43° at 483 km, near-polar, 70°, a new 30.5° shell), launch cohorts from the international designator (2020–2021 launches sinking for disposal), satellites decaying below a chosen height at up to 37 km a day, and OneWeb, Kuiper, Guowang and Qianfan compared. Caveats: SGP4 mean elements; re-entered satellites are gone from the groups.",
+      "path": "examples/starlink-orbital-shells",
+      "board": "git:https://github.com/seebra-io/examples#examples/starlink-orbital-shells",
+      "listed": true,
+      "files": 52,
+      "data": [],
+      "fetched": [],
+      "catalog": {
+        "title": "Starlink's orbital shells",
+        "summary": "Starlink's shells by inclination and height from live element sets, its launch cohorts, the satellites decaying now, and four rival constellations.",
+        "description": "CelesTrak GP element sets for Starlink, OneWeb, Kuiper, Guowang and Qianfan, combined in SQL and worked out in Polars: height from mean motion (Kepler's third law), launch cohort from the international designator, orbit decay rate from the mean motion's derivative, and a decay-height parameter.",
+        "categories": [
+          "engineering/mechanical/aerospace",
+          "science/physical/astronomy"
+        ],
+        "tags": [
+          "example",
+          "satellites",
+          "starlink",
+          "megaconstellations",
+          "orbits",
+          "space-debris",
+          "celestrak"
+        ],
+        "apis": [
+          "celestrak"
         ]
       }
     },
@@ -3177,6 +3749,72 @@
       }
     },
     {
+      "id": "us-debt-interest",
+      "title": "US debt and its interest bill: the roll-up after cheap money",
+      "category": "Economy",
+      "description": "Live from the US Treasury: the debt to the penny ($40.8 trillion), the average rate on marketable debt rolling up from 1.42% (January 2022) to 3.63% as cheap notes mature, interest on publicly held debt past $1 trillion a year, net interest larger than defense and Medicare since FY2024, and the bills share that sets how fast new rates arrive.",
+      "path": "examples/us-debt-interest",
+      "board": "git:https://github.com/seebra-io/examples#examples/us-debt-interest",
+      "listed": true,
+      "files": 46,
+      "data": [],
+      "fetched": [],
+      "catalog": {
+        "title": "US debt and its interest bill: the roll-up after cheap money",
+        "summary": "Treasury Fiscal Data, live: $40.8T debt; the average marketable rate rose from 1.42% to 3.63%; net interest (14% of outlays) passed defense and Medicare; bills 23% of marketable debt.",
+        "description": "Question: how fast does the US federal debt grow, and how fast does its interest bill follow as rates rise? Data, all live from the US Treasury's Fiscal Data API (keyless, public domain): Debt to the Penny (every business day), the average interest rate on outstanding marketable debt per kind of security, the Monthly Statement of the Public Debt (how much is in bills, notes, bonds), the monthly interest expense, and the Monthly Treasury Statement's outlays by function. Steps (Polars and SQL): month-end debt split into held by the public and intragovernmental; average rates per security; the bills share of marketable debt; interest over trailing 12 months as running sums, with an effective rate; fiscal-year totals; net interest ranked against the largest programmes. Aha: the debt reached $40.8 trillion (December 2026), 81% of it held by the public. The average rate on marketable debt bottomed at 1.42% in January 2022 and has rolled up to 3.63% as cheap notes mature, so interest on publicly held debt passed $1 trillion a year; net interest (FY2026: $1,052 billion, 14.2% of outlays) has been larger than defense and Medicare since FY2024. With bills (23%) yielding 4.10% against 3.63% on the whole debt, the roll-up is not over. Parameter: since (first year fetched). Caveats: nominal dollars; the average rate is a coupon average on what is outstanding, not a market yield; interest expense is on an accrual basis (TIPS inflation compensation included) and larger than the Monthly Treasury Statement's net interest; MTS outlays start in FY2015 in the API. Next: auction results for what new debt costs, debt as a share of GDP, and the maturity profile (MSPD table 3).",
+        "categories": [
+          "government/statistics",
+          "finance/economics"
+        ],
+        "tags": [
+          "example",
+          "federal debt",
+          "interest rates",
+          "budget",
+          "Treasury"
+        ],
+        "apis": [
+          "us-treasury-fiscal-data"
+        ]
+      }
+    },
+    {
+      "id": "volcano-explosivity",
+      "title": "Volcanic explosivity: a power law, and a record that grows with observation",
+      "category": "Earth",
+      "description": "The Smithsonian's 11,109 Holocene eruptions, live from its WFS: eruptions per century per VEI fall as a power law (each step 5.3× rarer, R² = 0.994 since 1900), so the three VEI 6 eruptions since 1900 erupted 55% of the tephra; the law predicts a VEI 7 every 257 years, the Holocene had one per 1,718. Small eruptions recorded per century rose 167-fold since the 1000s, large ones 6-fold: a completeness plot shows where the record holds. Map and ranking of the most active volcanoes. Caveats: VEI is coarse; eruptions count once however long.",
+      "path": "examples/volcano-explosivity",
+      "board": "git:https://github.com/seebra-io/examples#examples/volcano-explosivity",
+      "listed": true,
+      "files": 39,
+      "data": [],
+      "fetched": [],
+      "catalog": {
+        "title": "Volcanic explosivity: a power law, and a record that grows with observation",
+        "summary": "Eruptions per VEI as a power law, which sizes erupt most tephra, how the record grows with observation, and the most active volcanoes on a map.",
+        "description": "Smithsonian GVP Volcanoes of the World (Holocene eruptions and volcanoes, WFS as CSV, live). Polars: eruptions joined to volcanoes and classed by dating method; rates per century per VEI from `since`; a log-linear fit over VEI `vei_lo`–`vei_hi` with recurrence intervals; tephra per century from class volumes; eruptions per century since 1000 CE by VEI class with the share dated by observation; rates against the start year (completeness); volcanoes ranked. Findings since 1900: log₁₀ N = 4.66 − 0.725 VEI; VEI 6 eruptions 0.1% of eruptions, 55% of tephra; the fit's VEI 7 every 257 years against the Holocene's 1,718; observed dating rose from 18% (1000s) to 99% (1900s). Caveats: coarse, partly uncertain VEI; long eruptions count once. Next: durations, tectonic settings.",
+        "categories": [
+          "science/earth/geology",
+          "science/earth/seismology",
+          "science/mathematics/statistics"
+        ],
+        "tags": [
+          "example",
+          "volcanoes",
+          "eruptions",
+          "vei",
+          "power law",
+          "frequency-magnitude",
+          "sampling bias",
+          "smithsonian"
+        ],
+        "apis": [
+          "smithsonian-gvp"
+        ]
+      }
+    },
+    {
       "id": "wikipedia-top",
       "title": "Wikipedia top",
       "category": "Culture",
@@ -3268,6 +3906,47 @@
           "quantified self"
         ],
         "apis": []
+      }
+    },
+    {
+      "id": "zipf-law-books",
+      "title": "Zipf's law in books and languages",
+      "category": "Culture",
+      "description": "Five Project Gutenberg books read live as plain text and tokenised in Polars: word frequency against rank on log-log axes with the fitted Zipf exponent per book (1.11–1.16 for English, French and German; 0.73 for the Finnish Kalevala), Heaps' law of vocabulary growth (β 0.54–0.77), and the hapax share (39–63% of each vocabulary). Kafka's Metamorphosis in English and German shows the language effect on one story. Parameters take any Gutenberg id; a table suggests 18 books in eight languages. Caveats: letters-only tokens, no lemmatising, front matter counted.",
+      "path": "examples/zipf-law-books",
+      "board": "git:https://github.com/seebra-io/examples#examples/zipf-law-books",
+      "listed": true,
+      "files": 61,
+      "data": [
+        "examples/zipf-law-books/data/books.json"
+      ],
+      "fetched": [],
+      "catalog": {
+        "title": "Zipf's law in books and languages",
+        "summary": "Word frequency against rank in five Gutenberg books in four languages, tokenised in Polars: Zipf's exponent, Heaps' vocabulary growth and the hapax share.",
+        "description": "Question: does Zipf's law hold in every language? Five Project Gutenberg texts are read live and tokenised in Polars (lowercase, letters only, split, explode). Zipf's exponent s is 1.11–1.16 for Austen, Hugo and Kafka in English and German, and 0.73 for the Finnish Kalevala, whose case endings make many rare word forms. At the same length (19,230 words) the Kalevala has used 7,876 distinct words and Austen 2,928; Kafka's Metamorphosis has 60% more in German than in English. Heaps' β runs from 0.54 to 0.77, and hapaxes are 39–63% of each vocabulary (Lotka predicts 50%). Parameters take any Gutenberg id. Caveats: letters-only tokens, no lemmatising, the rank window changes s.",
+        "categories": [
+          "reference/words",
+          "culture/books",
+          "science/mathematics/statistics"
+        ],
+        "tags": [
+          "example",
+          "zipf's law",
+          "heaps' law",
+          "power law",
+          "word frequency",
+          "hapax legomena",
+          "corpus linguistics",
+          "project gutenberg",
+          "tokenising",
+          "polars"
+        ],
+        "checked": "2026-12-12",
+        "apis": [
+          "gutenberg-texts",
+          "gutendex"
+        ]
       }
     }
   ]

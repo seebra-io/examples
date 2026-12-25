@@ -1,0 +1,19 @@
+{
+  "transformation/content": {
+    "$file": "transforms/zeros-odlyzko-s-ours-to-t-1000-the-count-and-the.js"
+  },
+  "transformation/data-child": ["data/id", "ed088157-1b60-54ec-b042-c331010a85ab"],
+  "transformation/dynamic?": true,
+  "transformation/environment": "js-web-worker",
+  "transformation/id": "7839f0c0-3126-5961-96b7-243498cfbedc",
+  "transformation/inputs": [],
+  "transformation/language": "javascript",
+  "transformation/name": "Zeros: Odlyzko's, ours to t = 1000, the count and the gaps",
+  "transformation/name?": true,
+  "transformation/node": {
+    "node/x": 1000,
+    "node/y": 320
+  },
+  "transformation/parent": ["data/id", "e73cfb1e-5d54-5036-a077-e93355bac5be"],
+  "transformation/units": "{}"
+}

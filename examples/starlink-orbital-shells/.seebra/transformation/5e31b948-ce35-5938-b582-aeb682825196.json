@@ -1,0 +1,19 @@
+{
+  "transformation/content": {
+    "$file": "transforms/starlink-per-inclination-and-10-km-height-bin.polars.py"
+  },
+  "transformation/data-child": ["data/id", "31281961-8f6b-59fa-969f-8b783c1ba649"],
+  "transformation/dynamic?": true,
+  "transformation/environment": "runtime",
+  "transformation/id": "5e31b948-ce35-5938-b582-aeb682825196",
+  "transformation/inputs": [],
+  "transformation/language": "polars",
+  "transformation/name": "Starlink per inclination and 10-km height bin",
+  "transformation/name?": true,
+  "transformation/node": {
+    "node/x": 1920,
+    "node/y": 80
+  },
+  "transformation/parent": ["data/id", "2b8b0123-7dbb-50b2-89a7-23d57dc244b2"],
+  "transformation/units": "{}"
+}

@@ -1,0 +1,61 @@
+{
+  "buttons": [],
+  "dashboard/id": "2aee9acb-3789-5b58-a142-b9c7fa9e1fb9",
+  "datas": [
+    ["data/id", "5ed07981-4a0f-5d47-ae89-871160217543"],
+    ["data/id", "b5023b2c-a742-55d8-9a71-e472141b213b"],
+    ["data/id", "bcc3101f-2ae1-57d9-92ab-bbf07eed7326"],
+    ["data/id", "134e1825-9c0b-5f01-8e06-d69af4756b62"],
+    ["data/id", "04c2a603-5c9a-5f6d-9e49-b7a6a4108f61"],
+    ["data/id", "37edd435-7323-5a60-8bb4-97f593d06a30"],
+    ["data/id", "82b42cbc-81ff-56b0-9e4f-357cd465c7bf"],
+    ["data/id", "2b8b0123-7dbb-50b2-89a7-23d57dc244b2"],
+    ["data/id", "31281961-8f6b-59fa-969f-8b783c1ba649"],
+    ["data/id", "2c83569d-f027-5a51-b013-6c2d5b463462"],
+    ["data/id", "6319630c-f7ac-532a-95c5-85a206fb22ff"],
+    ["data/id", "8ae47b26-dc09-5aa5-b44f-74cde913cd8d"],
+    ["data/id", "d19038e9-8715-576f-af33-0748391a4fd7"],
+    ["data/id", "10628d7f-beb2-5e07-8a05-f26a5cd79091"],
+    ["data/id", "d89d5967-fa00-55d1-8dd5-7454673968ab"]
+  ],
+  "datasources": [
+    ["datasource/id", "ab98822a-7bfb-5b85-84b1-94aed035eeaf"]
+  ],
+  "description": "Question: how is Starlink's swarm of 11,000 satellites arranged, how does it age, and how does it compare with its rivals? Data: CelesTrak's current general-perturbations element sets (US Space Force tracking), read live for Starlink, OneWeb, Amazon's Kuiper, Guowang and Qianfan. Polars turns each satellite's mean motion into a height with Kepler's third law, a = (μ/n²)^(1/3), reads the launch from the international designator and the decay rate from the mean motion's derivative. Findings (12 December 2026): Starlink is five thin shells: 3,770 satellites at 53° and 463 km, 3,152 at 43° and 483 km, 1,444 near-polar at 466 km, 721 at 70° and 475 km, plus low layers near 350 km and a new 30.5° shell at 346 km; the 2019–2021 launches are sinking for disposal (all 2020 cohorts below 420 km), and 144 satellites are below 330 km and falling, up to 37 km a day; OneWeb, Guowang and Qianfan fly at 1,070–1,200 km, Kuiper at 630 km. Caveats: SGP4 mean elements, heights above the equatorial radius; re-entered satellites are gone from the groups; MEAN_MOTION_DOT is noisy. Next: CelesTrak's SATCAT for launch and decay dates (survival per cohort), and more groups (iridium-NEXT, telesat) in the same union.",
+  "fits": [],
+  "graphs": [
+    ["graph/id", "a901ca4f-dc06-5ff5-b63a-3f588995d9d0"],
+    ["graph/id", "48bf0cfe-3ce8-5ea7-a9b9-f1a154d092cf"],
+    ["graph/id", "b497dbc7-3ead-57a9-b747-accc2a04c994"],
+    ["graph/id", "dee7639d-daa3-5904-a8db-51dab130e9f3"],
+    ["graph/id", "0b370470-e73f-5c72-af78-afad20d4aafe"]
+  ],
+  "grids": [],
+  "models": [],
+  "name": "Starlink's orbital shells",
+  "parameters": [
+    ["data/id", "5ed07981-4a0f-5d47-ae89-871160217543"]
+  ],
+  "queries": [
+    ["query/id", "0efc4087-50ac-5f92-8fc7-1adfd3acb2c2"],
+    ["query/id", "0f61df10-12b3-5c38-b88f-ea6a8c7064b6"],
+    ["query/id", "27b1cb9f-0485-5d62-9183-1baec4fad6ce"],
+    ["query/id", "9e905f72-936a-5482-8740-3549940368c6"],
+    ["query/id", "1c1b2e3c-8da2-5bb5-af31-562b5cdb7144"]
+  ],
+  "studies": [],
+  "tables": [],
+  "texts": [],
+  "timers": [],
+  "transformations": [
+    ["transformation/id", "5a5aafcf-ed42-59a0-a33b-cbd34377841f"],
+    ["transformation/id", "f7fc3e21-208c-59a2-8426-cb43aa09e389"],
+    ["transformation/id", "5e31b948-ce35-5938-b582-aeb682825196"],
+    ["transformation/id", "789a103c-6edc-5eb6-bed9-72cadb372662"],
+    ["transformation/id", "b7f9a05b-ac19-5cec-9fd7-ff4200bb0863"],
+    ["transformation/id", "621bb84e-059d-58f3-afdb-63d275989faf"],
+    ["transformation/id", "13f0d27d-f7f3-58aa-b7c0-3c28032bdd8c"],
+    ["transformation/id", "b55ccf10-3f79-5373-b368-ac4b68269aee"],
+    ["transformation/id", "1fba80c2-eae8-52d5-bd9a-1aba58a1df28"]
+  ]
+}

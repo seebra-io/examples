@@ -1,0 +1,19 @@
+{
+  "transformation/content": {
+    "$file": "transforms/storm-days-against-sunspots-lagged-2-to-4-years.polars.py"
+  },
+  "transformation/data-child": ["data/id", "d0ffadae-a021-576e-96d5-13f4e7749706"],
+  "transformation/dynamic?": true,
+  "transformation/environment": "runtime",
+  "transformation/id": "85e99efe-0a4c-56f4-a948-e82497c78d8a",
+  "transformation/inputs": [],
+  "transformation/language": "polars",
+  "transformation/name": "Storm days against sunspots, lagged −2 to +4 years",
+  "transformation/name?": true,
+  "transformation/node": {
+    "node/x": 1460,
+    "node/y": 800
+  },
+  "transformation/parent": ["data/id", "de011d40-cb83-5a71-9333-61fd113cfc89"],
+  "transformation/units": "{}"
+}

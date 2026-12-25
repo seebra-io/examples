@@ -1,0 +1,10 @@
+{
+  "data/id": "054c7965-46d0-5959-b2ee-0d716df98162",
+  "data/name": "OVATION aurora forecast, latest (1° grid) data",
+  "data/node": {
+    "node/x": 820,
+    "node/y": 1040
+  },
+  "data/parent": ["query/id", "aac7e363-5bc2-5d3f-a826-6549c81293df"],
+  "data/type": "json"
+}

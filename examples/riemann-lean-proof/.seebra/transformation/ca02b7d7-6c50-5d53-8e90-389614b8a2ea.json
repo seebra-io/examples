@@ -1,0 +1,19 @@
+{
+  "transformation/content": {
+    "$file": "transforms/three-editions-four-measures.js"
+  },
+  "transformation/data-child": ["data/id", "2a6d1706-9ea5-5baa-8879-b189ca3aebc4"],
+  "transformation/dynamic?": true,
+  "transformation/environment": "js-web-worker",
+  "transformation/id": "ca02b7d7-6c50-5d53-8e90-389614b8a2ea",
+  "transformation/inputs": [],
+  "transformation/language": "javascript",
+  "transformation/name": "Three editions, four measures",
+  "transformation/name?": true,
+  "transformation/node": {
+    "node/x": 540,
+    "node/y": 800
+  },
+  "transformation/parent": ["data/id", "1396be3b-9af7-5eda-bef4-a45905584d00"],
+  "transformation/units": "{}"
+}

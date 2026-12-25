@@ -1,0 +1,19 @@
+{
+  "transformation/content": {
+    "$file": "transforms/balance-sheets-and-ratios-filings.js"
+  },
+  "transformation/data-child": ["data/id", "a2b1e0d7-22dc-505c-a563-ce7330cba2c5"],
+  "transformation/dynamic?": true,
+  "transformation/environment": "js-web-worker",
+  "transformation/id": "dcdab751-bbed-5fe2-8a43-b4ef439af5fd",
+  "transformation/inputs": [],
+  "transformation/language": "javascript",
+  "transformation/name": "Balance sheets and ratios (filings)",
+  "transformation/name?": true,
+  "transformation/node": {
+    "node/x": 540,
+    "node/y": 1280
+  },
+  "transformation/parent": ["data/id", "5778e2c7-6bc6-5e24-a02e-700bdd345b9b"],
+  "transformation/units": "{}"
+}

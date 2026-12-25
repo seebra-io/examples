@@ -1,0 +1,18 @@
+{
+  "graph/caption": "side",
+  "graph/content": {
+    "$file": "graphs/starlink-s-shells-inclination-height.js"
+  },
+  "graph/description": "**Starlink is five shells, not a cloud.** Of 11,156 Starlink satellites in CelesTrak's current elements (12 December 2026), 3,770 fly at 53° and 463 km, 3,152 at 43° and 483 km, 1,444 at 97.6° (near-polar) and 466 km, and 721 at 70° and 475 km; each shell is a few hundred metres thick (10th–90th percentile 462.6–462.8 km at 53°). Below them sit two low layers near 350 km (478 satellites at 53°, 342 at 43°) and, new in 2026, 49 satellites at 30.5° and 346 km. Polars derives each height from the mean motion: $a = (\\mu/n^2)^{1/3}$ with $\\mu_\\oplus = 398{,}600.4418$ km³/s², minus the equatorial radius 6,378.137 km.\n\n**Caveat:** the elements are SGP4 mean elements (Kozai mean motion), so heights are mean heights above the equator, a few km off a satellite's geodetic altitude at any instant. **Drill down:** hover a cell for its launches. **Next:** the launch cohorts that built each shell.",
+  "graph/dynamic?": false,
+  "graph/id": "a901ca4f-dc06-5ff5-b63a-3f588995d9d0",
+  "graph/inputs": [],
+  "graph/language": "javascript",
+  "graph/name": "Starlink's shells: inclination × height",
+  "graph/node": {
+    "node/created": 1,
+    "node/x": 2380,
+    "node/y": 80
+  },
+  "graph/parent": ["data/id", "31281961-8f6b-59fa-969f-8b783c1ba649"]
+}

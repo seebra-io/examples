@@ -1,0 +1,10 @@
+{
+  "data/id": "226acd2e-6f37-552c-9887-9f2f30586f43",
+  "data/name": "Mauna Loa monthly CO₂ since 1958 (ppm) data",
+  "data/node": {
+    "node/x": 820,
+    "node/y": 80
+  },
+  "data/parent": ["query/id", "d9f5c8a9-0159-548c-9c47-095850416985"],
+  "data/type": "json"
+}

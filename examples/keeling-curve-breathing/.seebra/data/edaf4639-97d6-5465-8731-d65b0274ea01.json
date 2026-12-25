@@ -1,0 +1,10 @@
+{
+  "data/id": "edaf4639-97d6-5465-8731-d65b0274ea01",
+  "data/name": "South Pole in-situ monthly CO₂ since 1975 (ppm) data",
+  "data/node": {
+    "node/x": 820,
+    "node/y": 800
+  },
+  "data/parent": ["query/id", "98180090-8ffa-5781-ad13-d10375241184"],
+  "data/type": "json"
+}

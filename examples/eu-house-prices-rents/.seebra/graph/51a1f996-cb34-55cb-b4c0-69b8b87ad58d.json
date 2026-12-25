@@ -1,0 +1,20 @@
+{
+  "graph/caption": "side",
+  "graph/content": {
+    "$file": "graphs/country-new-and-existing-homes-rents-and-incomes.js"
+  },
+  "graph/description": "**{{country}} up close** (dropdown: any country's Eurostat code), all 2015 = 100: house prices for all dwellings (thick), new and existing dwellings, rents (HICP) and median income (dashed, one point per income year). For the **Netherlands**: prices **222.6** in 2026-Q2 (new 215.4, existing 222.9), rents 132.4, income 151.6 (2024); the price-to-rent ratio went from 131 in 2010-Q1 to **168**.\n\nCompare the lines: where new dwellings lead existing ones, prices are driven by construction costs; where existing lead, by demand for the stock. Dutch rents step up each July, when the regulated annual increase takes effect.\n\n**Caveat:** not every country reports new and existing dwellings for every quarter (gaps are skipped); a country with few new-dwelling sales has a noisy new-dwelling index.\n\n**Next:** drill: the same query with `unit` I15_Q replaced by RCH_A gives the year-on-year rates Eurostat publishes; expand: regional prices where a country publishes them (Eurostat's regional house price pages, or national statistics offices such as CBS for the Netherlands).",
+  "graph/dynamic?": false,
+  "graph/id": "51a1f996-cb34-55cb-b4c0-69b8b87ad58d",
+  "graph/inputs": [
+    ["data/id", "126f807e-3617-53e0-a887-6b3e4919a279"]
+  ],
+  "graph/language": "javascript",
+  "graph/name": "{{country}}: new and existing homes, rents and incomes",
+  "graph/node": {
+    "node/created": 5,
+    "node/x": 1460,
+    "node/y": 320
+  },
+  "graph/parent": ["data/id", "7e787d6e-34a1-559f-878a-ff46698a2823"]
+}

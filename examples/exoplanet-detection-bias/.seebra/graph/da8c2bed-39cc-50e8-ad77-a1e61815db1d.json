@@ -1,0 +1,18 @@
+{
+  "graph/caption": "side",
+  "graph/content": {
+    "$file": "graphs/discoveries-per-year-by-facility.js"
+  },
+  "graph/description": "**Discoveries per year, by facility.** 6,477 planets as of 12 December 2026. Kepler found 2,786 of them, but 784 were announced in 2014 and 1,275 in 2016: statistical validations of whole candidate catalogues at once, not two good observing years. K2 added 550, and TESS has taken over (1,028 in all, 289 of the 388 planets announced so far in 2026). RV spectrographs found 1,206 at a steady 30–115 a year for three decades; microlensing surveys (KMTNet above all) have climbed to 20–50 a year.\n\n**Caveat:** `disc_year` is the year of the discovery paper, and `disc_facility` names one facility even when several confirmed the planet. **Drill down:** hover a bar for its median period and radius; Kepler's early years were giants, its validated bulk small planets. **Next:** `disc_telescope` and `disc_instrument` in pscomppars to split \"RV spectrographs\" into HARPS, HIRES, ESPRESSO.",
+  "graph/dynamic?": false,
+  "graph/id": "da8c2bed-39cc-50e8-ad77-a1e61815db1d",
+  "graph/inputs": [],
+  "graph/language": "javascript",
+  "graph/name": "Discoveries per year, by facility",
+  "graph/node": {
+    "node/created": 4,
+    "node/x": 1920,
+    "node/y": 800
+  },
+  "graph/parent": ["data/id", "7ff7ed6b-40ac-5ab1-bf02-d7f9c5b45205"]
+}

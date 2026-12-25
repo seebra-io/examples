@@ -1,10 +1,13 @@
 {
-  "data/id": "f40ea04b-d15a-5b8c-ac92-1fb7fe0533a0",
-  "data/name": "System 357, Newcastle (radiators): daily stats, Nov 2025 – Oct 2026 data",
-  "data/node": {
-    "node/x": 820,
-    "node/y": 560
+  "data/description": "Daily space-heating stats of HeatpumpMonitor.org system 700 (OpenEnergyMonitor), 1 Nov 2025 – 31 Oct 2026: heat and electricity in kWh, mean flow, return, outside and room temperatures in °C. Saved on 2026-12-13 from [heatpumpmonitor.org/system/stats/daily?id=700&start=17619552…](https://heatpumpmonitor.org/system/stats/daily?id=700&start=1761955200&end=1793491200&fields=timestamp%2Cspace_heat_kwh%2Cspace_elec_kwh%2Cspace_flowT_mean%2Cspace_returnT_mean%2Cspace_outsideT_mean%2Cspace_roomT_mean); the year is closed, so the snapshot equals the live answer. The system's page: [heatpumpmonitor.org/system/view?id=700](https://heatpumpmonitor.org/system/view?id=700). Summer days without space heating are empty.",
+  "data/file": {
+    "$file": "data/system-700-daily-2025-11-to-2026-10.csv"
   },
-  "data/parent": ["query/id", "688de3c0-476f-5528-9b51-9b61a93feea7"],
-  "data/type": "json"
+  "data/id": "f40ea04b-d15a-5b8c-ac92-1fb7fe0533a0",
+  "data/name": "System 700, London (radiators): daily stats, Nov 2025 – Oct 2026",
+  "data/node": {
+    "node/x": 80,
+    "node/y": 800
+  },
+  "data/type": "text/csv"
 }

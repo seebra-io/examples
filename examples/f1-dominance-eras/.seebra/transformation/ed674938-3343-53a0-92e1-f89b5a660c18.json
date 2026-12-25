@@ -1,0 +1,25 @@
+{
+  "transformation/content": {
+    "$file": "transforms/season-every-race-result-flattened.polars.py"
+  },
+  "transformation/data-child": ["data/id", "e4000070-3ef0-5e7b-ac19-683b00beb786"],
+  "transformation/dynamic?": true,
+  "transformation/environment": "runtime",
+  "transformation/id": "ed674938-3343-53a0-92e1-f89b5a660c18",
+  "transformation/inputs": [
+    ["data/id", "88173069-935c-5e38-8411-aa1bcd4bff4d"],
+    ["data/id", "a36329f3-2f0f-56fc-a2d6-7c0181ca9da9"],
+    ["data/id", "8f2a0144-904e-5330-a2ba-7dbb5a8ee0ce"],
+    ["data/id", "24661140-c229-5de4-9170-464b235a77d4"],
+    ["data/id", "09db1d6a-df1f-551c-83e5-5b099ffdf3b7"]
+  ],
+  "transformation/language": "polars",
+  "transformation/name": "{{season}}: every race result (flattened)",
+  "transformation/name?": true,
+  "transformation/node": {
+    "node/x": 1000,
+    "node/y": 560
+  },
+  "transformation/parent": ["data/id", "0c250202-3c64-5529-a110-b4148c09a59c"],
+  "transformation/units": "{}"
+}

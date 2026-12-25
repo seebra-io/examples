@@ -1,0 +1,18 @@
+{
+  "graph/caption": "side",
+  "graph/content": {
+    "$file": "graphs/storm-days-per-year-since-1932-against-the-solar.js"
+  },
+  "graph/description": "**Storm days per year since 1932** (GFZ's definitive Kp; a storm day is a UTC day whose highest 3-hour Kp is G1 or more), stacked by the day's highest G level, under the year's mean sunspot number.\n\nThe busiest years are **1951 (164 storm days), 1982 (159), 2003 (158) and 1960 (155)**: three of the four fall two or three years *after* a sunspot maximum (1947, 1979, 2000), in the declining phase, when long-lived coronal holes send recurrent high-speed streams every 27 days. The quietest was 2020 (9 days, at a cycle minimum). Cycle 25 so far: 46 storm days in 2024 but 14 of them G3+ and 3 G5 days (the May and October storms), 97 storm days in 2025.\n\n**Caveat:** G levels use SWPC's rounding (5- counts as G1); a strict Kp ≥ 5o gives fewer. Storm *days* count a two-day storm twice; the `storms` field counts starts. The current year is incomplete (and not yet definitive for its last weeks). **Next:** the lag correlation on the next slide.",
+  "graph/dynamic?": false,
+  "graph/id": "d98fca94-045f-5494-a0d3-c8c1dff8fa92",
+  "graph/inputs": [],
+  "graph/language": "javascript",
+  "graph/name": "Storm days per year since 1932, against the solar cycle",
+  "graph/node": {
+    "node/created": 5,
+    "node/x": 1460,
+    "node/y": 1520
+  },
+  "graph/parent": ["data/id", "de011d40-cb83-5a71-9333-61fd113cfc89"]
+}

@@ -1,0 +1,10 @@
+{
+  "data/id": "3ba94fed-bb19-548e-a489-eddf820592f9",
+  "data/name": "Seasonal amplitude per station and year data",
+  "data/node": {
+    "node/x": 2530,
+    "node/y": 80
+  },
+  "data/parent": ["transformation/id", "a73511e2-b0df-56fa-bd93-d238ebbd73ab"],
+  "data/type": "json"
+}

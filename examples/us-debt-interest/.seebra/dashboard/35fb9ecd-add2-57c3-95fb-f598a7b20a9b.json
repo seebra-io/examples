@@ -1,0 +1,57 @@
+{
+  "buttons": [],
+  "dashboard/id": "35fb9ecd-add2-57c3-95fb-f598a7b20a9b",
+  "datas": [
+    ["data/id", "b51ebf01-01e6-52ba-9239-897b42d5b8d6"],
+    ["data/id", "6a1caeb8-1856-5c71-a84f-0e68c67de90e"],
+    ["data/id", "abf4b404-614f-5883-ace1-09381803eaeb"],
+    ["data/id", "1a9b062d-5c22-5af5-b2a7-bdf765de0fd1"],
+    ["data/id", "ec9cd0cb-95e1-56f8-a2af-eafad6537080"],
+    ["data/id", "af7c77df-5a43-570b-be0c-ac457e18334a"],
+    ["data/id", "c44e1925-391d-5197-8c9c-baa7ff82170b"],
+    ["data/id", "dffe84da-8187-59bd-a42f-c9e83ff70385"],
+    ["data/id", "666c4d6f-4592-5fc6-b725-f261a7fbfd27"],
+    ["data/id", "f9affd9d-03d8-5c01-b712-b45ae5d7fdd0"],
+    ["data/id", "88645586-c122-59d5-8dc0-ff25429c69de"],
+    ["data/id", "68d7ccca-3218-5076-a019-901b85958ef7"],
+    ["data/id", "ad96f0c0-78cd-5370-bec0-da2e327309ed"]
+  ],
+  "datasources": [
+    ["datasource/id", "dc2f1513-500a-57fc-869c-2c385e520b51"]
+  ],
+  "description": "Question: how fast does the US federal debt grow, and how fast does its interest bill follow as rates rise? Data, all live from the US Treasury's Fiscal Data API (keyless, public domain): Debt to the Penny (every business day), the average interest rate on outstanding marketable debt per kind of security, the Monthly Statement of the Public Debt (how much is in bills, notes, bonds), the monthly interest expense, and the Monthly Treasury Statement's outlays by function. Steps (Polars and SQL): month-end debt split into held by the public and intragovernmental; average rates per security; the bills share of marketable debt; interest over trailing 12 months as running sums, with an effective rate; fiscal-year totals; net interest ranked against the largest programmes. Aha: the debt reached $40.8 trillion (December 2026), 81% of it held by the public. The average rate on marketable debt bottomed at 1.42% in January 2022 and has rolled up to 3.63% as cheap notes mature, so interest on publicly held debt passed $1 trillion a year; net interest (FY2026: $1,052 billion, 14.2% of outlays) has been larger than defense and Medicare since FY2024. With bills (23%) yielding 4.10% against 3.63% on the whole debt, the roll-up is not over. Parameter: since (first year fetched).",
+  "fits": [],
+  "graphs": [
+    ["graph/id", "4dc5c1c6-1637-5599-b156-847dc0fc7f70"],
+    ["graph/id", "fe618ca9-2bcc-547b-a1b8-c5cd54f07506"],
+    ["graph/id", "69e7a1c1-8600-5b07-b75e-317726798989"],
+    ["graph/id", "8174a106-9dd8-5585-a6ed-3141c8705987"],
+    ["graph/id", "03d8e504-1723-53f1-928f-c6a823667b12"]
+  ],
+  "grids": [],
+  "models": [],
+  "name": "US debt and its interest bill",
+  "parameters": [
+    ["data/id", "b51ebf01-01e6-52ba-9239-897b42d5b8d6"]
+  ],
+  "queries": [
+    ["query/id", "3741d2fb-e893-566a-972a-bc9a9ec8df0d"],
+    ["query/id", "6dee456d-40e2-5cb3-9ed0-e15363355787"],
+    ["query/id", "8e70a981-21b0-5ae2-95b6-26ab8a8bc8ff"],
+    ["query/id", "19761ef7-b1da-5f73-8964-646bd2bb328d"],
+    ["query/id", "a25ccc6b-c5af-55cc-8690-ba8e3e6faf9a"]
+  ],
+  "studies": [],
+  "tables": [],
+  "texts": [],
+  "timers": [],
+  "transformations": [
+    ["transformation/id", "56d96e7d-08ce-5a25-9a45-f95abb85343d"],
+    ["transformation/id", "bf0f4d28-cc80-541a-9f3b-16a6027e2bb8"],
+    ["transformation/id", "ea19707a-3533-532f-898b-485262a622f8"],
+    ["transformation/id", "2e8b33ee-c21b-5523-aab8-f539c0bd0df6"],
+    ["transformation/id", "e7210e53-48b7-5248-8f2c-3e20649d9ef2"],
+    ["transformation/id", "37696829-157e-543f-b9be-6fa3cacb0d6e"],
+    ["transformation/id", "4da1edc9-23f6-5318-b67f-8a1210211acf"]
+  ]
+}

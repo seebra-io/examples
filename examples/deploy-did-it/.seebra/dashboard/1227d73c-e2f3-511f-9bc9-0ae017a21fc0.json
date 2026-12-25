@@ -1,4 +1,5 @@
 {
+  "buttons": [],
   "dashboard/id": "1227d73c-e2f3-511f-9bc9-0ae017a21fc0",
   "datas": [
     ["data/id", "698b4b1d-7abe-560f-a5ea-c43c5b30eacc"],
@@ -22,6 +23,7 @@
     ["datasource/id", "dba94ada-c7a1-5086-8040-35d4b9f622d9"]
   ],
   "description": "Did the deploy do it? For one deployment (api in namespace shop by default: set yours in Parameters) the board finds every rollout from the Kubernetes API (its ReplicaSets' revisions, images and creation times, and the deployment controller's ScalingReplicaSet events for rollbacks), pulls p99 latency (histogram_quantile), the 5xx error ratio, traffic and container restarts from Prometheus over the last 7 days, and marks the rollouts on them. Each rollout gets a verdict in plain words, e.g. \"Rollout 14 (api:1.8.2 → 1.8.3) raised p99 by 39 ms (95% CI 28–50), p < 0.001\": the medians of the hour before and the hour after (after a 5-minute settle), a 95% interval for their difference from a moving-block bootstrap, and a Mann-Whitney U test with the rank-biserial r as its effect size; Holm's adjustment over the rollouts is in the hover. Caveats are shown per rollout: traffic that changed at the same time, other services that moved as well (a shared cause), rollouts close together (windows are cut at the neighbour), windows too short to test, missing points and missing metrics. Next steps: drill down into a rollout (its log messages from Loki before vs after, its events and pods) or expand (the other services in the namespace at the same time, the rollouts before it). SAMPLE DATA: signed out, or before you connect, the three datasources read a made-up cluster (namespace shop, deployment api: generated from a model by scripts/deploy-did-it-sample.mjs, labelled as sample everywhere). Connect your cluster to run on yours: run kubectl proxy --port=8001 and set the Kubernetes datasource's URL to http://localhost:8001 (kubectl proxy sends no CORS headers: put a CORS-adding proxy such as nginx or Caddy in front), Prometheus's to http://localhost:9090/api/v1 (start it with --web.cors.origin) and Loki's to http://localhost:3100/loki/api/v1; or, through your organisation's own Seebra gateway, https://kubernetes.default.svc with a read-only token (as the other Kubernetes examples) and your in-cluster Prometheus or Thanos querier (on OpenShift: https://thanos-querier.openshift-monitoring.svc:9091/api/v1 with a bearer token). Then set namespace, deployment and the PromQL in Parameters to your metric names (the defaults follow OpenTelemetry's http_server_request_duration_seconds histogram and kube-state-metrics). Read only: nothing here writes to the cluster. Caveats: points 5 minutes apart are not independent, so p-values are optimistic (the interval's block bootstrap is more honest); histogram_quantile interpolates within buckets; events expire (an hour by default), so old rollbacks can have no time; Loki returns at most 5000 lines.",
+  "fits": [],
   "graphs": [
     ["graph/id", "92f28c49-707e-58b2-b7fd-fbc4af592a7c"],
     ["graph/id", "78cb8fcd-b075-5701-8626-620e021312b8"],
@@ -29,6 +31,7 @@
     ["graph/id", "88110edd-3180-5be8-a2a8-d98277397708"]
   ],
   "grids": [],
+  "models": [],
   "name": "Did the deploy do it?",
   "ontology": {
     "$file": ".seebra/dashboard/1227d73c-e2f3-511f-9bc9-0ae017a21fc0.ontology.json",

@@ -1,0 +1,18 @@
+{
+  "graph/caption": "side",
+  "graph/content": {
+    "$file": "graphs/hydrogen-bonding-s-offset-over-the-alkanes.js"
+  },
+  "graph/description": "**Hydrogen bonding's offset, and how the chain dilutes it.** Against the n-alkane with the **same carbon number**, methanol boils **226 K** higher and formic acid **262.5 K** higher; by C10 the offsets are 55 K (1-decanol) and 95 K (decanoic acid). The 1-alkenes stay 3.5–15 K *below* their alkanes.\n\nComparing at **similar molar mass** (right) removes most of the extra dispersion of the heavier atoms: the chloroalkanes, polar but without an H-bond donor, sit only **7–18 K** above their alkane of the same mass, the aldehydes 16–69 K, the amines (N–H, weak H-bonds) 34–82 K, the alcohols (O–H) **33–153 K** and the acids (two H-bonds per dimer) **52–143 K**. The ranking is the strength of the intermolecular bond; the decline with n is the polar head becoming a smaller part of a longer molecule.\n\n**Caveat:** \"nearest molar mass\" picks one alkane; dipole and H-bond effects are not separable in one number. **Next:** plot the offset against the H-bond donor count (`hbd`) or TPSA from the property query.",
+  "graph/dynamic?": false,
+  "graph/id": "6fa26710-f997-524a-8a3f-15bc63fdcb6e",
+  "graph/inputs": [],
+  "graph/language": "javascript",
+  "graph/name": "Hydrogen bonding's offset over the alkanes",
+  "graph/node": {
+    "node/created": 3,
+    "node/x": 1920,
+    "node/y": 80
+  },
+  "graph/parent": ["data/id", "d651ebcf-2e67-5333-a654-f066a5d10b63"]
+}

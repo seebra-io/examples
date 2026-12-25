@@ -1,0 +1,19 @@
+{
+  "transformation/content": {
+    "$file": "transforms/each-year-s-minimum-and-maximum-and-their-dates.polars.py"
+  },
+  "transformation/data-child": ["data/id", "d02d8c64-7371-5ef2-887e-7f877868f1ad"],
+  "transformation/dynamic?": true,
+  "transformation/environment": "runtime",
+  "transformation/id": "a9a9b324-8bfe-56fb-b704-8df0eb21da30",
+  "transformation/inputs": [],
+  "transformation/language": "polars",
+  "transformation/name": "Each year's minimum and maximum and their dates",
+  "transformation/name?": true,
+  "transformation/node": {
+    "node/x": 1920,
+    "node/y": 80
+  },
+  "transformation/parent": ["data/id", "fc02b05c-34ec-5021-ac42-13db5fff6bc0"],
+  "transformation/units": "{}"
+}

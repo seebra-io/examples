@@ -1,0 +1,20 @@
+{
+  "graph/caption": "side",
+  "graph/content": {
+    "$file": "graphs/opening-by-rating-band-results-and-white-s-score.js"
+  },
+  "graph/description": "**Pick an opening in the dropdown (or click a row of the heatmap).** For the Sicilian Defense, White scores 49.5–49.6% at 1200–1599, below the 51.7–52.2% White makes over all openings there: club players do fine with 1...c5. From 1800 the Sicilian is about average (51.4%), and among masters since 2015 White scores 52.5% with 48.7% draws (225,983 games). The Scandinavian (1...d5) is the reverse case: 50.3–51.0% for White in blitz from 1200 to 2199, 56.9% among masters. The King's Gambit Accepted gives White 55.9% at 1200–1399 (264 games) but 47.6% at 1600–1799 (585 games). Stacked bars: how the band's games in that opening ended; orange dots: White's score with ±2 standard errors; grey ticks: White's score in all openings of the band; numbers on top: games.\n\n**Hover** a bar or dot for the band's games, results and the gap to all openings; **click** to open the opening on lichess.org. Masters appear for openings the explorer names after one reply to 1.e4 or 1.d4 (Sicilian, French, Caro-Kann, Scandinavian, Pirc, Modern, Alekhine, Dutch...).\n\n**Caveat:** few games at the ends (under 800 and 2400+): read the interval, not the dot. A family lumps its variations (the Sicilian's Najdorf and its Smith-Morra Gambit). Players pick openings they know, so a score is the opening and its players together.\n\n**Next:** drill into the variations (the full Opening header) of the family; expand with the masters explorer at a deeper position (play=e2e4,c7c5,...).",
+  "graph/dynamic?": false,
+  "graph/id": "2d2f897b-15c6-544c-a7fb-88aeb4cfb757",
+  "graph/inputs": [
+    ["data/id", "df6f2f08-1058-5938-a3e1-28f83389e76e"]
+  ],
+  "graph/language": "javascript",
+  "graph/name": "{{opening}} by rating band: results and White's score",
+  "graph/node": {
+    "node/created": 2,
+    "node/x": 1000,
+    "node/y": 1280
+  },
+  "graph/parent": ["data/id", "a021310b-480b-5f68-b515-ceb9337cbd08"]
+}

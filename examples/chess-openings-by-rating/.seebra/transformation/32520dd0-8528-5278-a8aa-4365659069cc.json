@@ -1,0 +1,19 @@
+{
+  "transformation/content": {
+    "$file": "transforms/opening-by-rating-band-against-all-openings.polars.py"
+  },
+  "transformation/data-child": ["data/id", "a021310b-480b-5f68-b515-ceb9337cbd08"],
+  "transformation/dynamic?": true,
+  "transformation/environment": "runtime",
+  "transformation/id": "32520dd0-8528-5278-a8aa-4365659069cc",
+  "transformation/inputs": [],
+  "transformation/language": "polars",
+  "transformation/name": "{{opening}} by rating band, against all openings",
+  "transformation/name?": true,
+  "transformation/node": {
+    "node/x": 540,
+    "node/y": 1280
+  },
+  "transformation/parent": ["data/id", "715df6ad-7b21-53f5-8606-80d1499afb12"],
+  "transformation/units": "{\"white_pct\":\"%\",\"draw_pct\":\"%\",\"black_pct\":\"%\",\"white_score\":\"%\",\"all_score\":\"%\",\"score_vs_all\":\"%\",\"se\":\"%\",\"share_pct\":\"%\"}"
+}

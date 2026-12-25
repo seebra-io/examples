@@ -1,0 +1,10 @@
+{
+  "data/id": "0a6f9a81-2cbe-5ae7-8e87-9d62bbd7cdae",
+  "data/name": "Kp per 3 hours: GFZ nowcast and SWPC side by side, with G level data",
+  "data/node": {
+    "node/x": 1150,
+    "node/y": 80
+  },
+  "data/parent": ["transformation/id", "eba21a50-7040-5a03-a42e-1e14c8e4b334"],
+  "data/type": "json"
+}

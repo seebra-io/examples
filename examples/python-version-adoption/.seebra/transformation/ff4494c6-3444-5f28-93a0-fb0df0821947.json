@@ -1,0 +1,21 @@
+{
+  "transformation/content": {
+    "$file": "transforms/pkg-daily-downloads-per-python-version-with-its.polars.py"
+  },
+  "transformation/data-child": ["data/id", "20e0ea93-da1d-5180-a4c1-fbce17f1e176"],
+  "transformation/dynamic?": true,
+  "transformation/environment": "runtime",
+  "transformation/id": "ff4494c6-3444-5f28-93a0-fb0df0821947",
+  "transformation/inputs": [
+    ["data/id", "f3dba164-409b-597c-95a6-666813332eb6"]
+  ],
+  "transformation/language": "polars",
+  "transformation/name": "{{pkg}}: daily downloads per Python version, with its dates",
+  "transformation/name?": true,
+  "transformation/node": {
+    "node/x": 1000,
+    "node/y": 320
+  },
+  "transformation/parent": ["data/id", "b69cbe86-62dd-50e6-8c90-58d83311f330"],
+  "transformation/units": "{}"
+}

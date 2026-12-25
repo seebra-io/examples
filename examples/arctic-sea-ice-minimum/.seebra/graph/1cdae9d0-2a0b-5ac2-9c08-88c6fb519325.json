@@ -1,0 +1,20 @@
+{
+  "graph/caption": "side",
+  "graph/content": {
+    "$file": "graphs/september-ice-shrinks-12-a-decade-march-ice-2-5.js"
+  },
+  "graph/description": "**Each year's lowest and highest 5-day mean extent**, with least-squares lines and their change per decade as a share of the 1981–2010 mean. Arctic: the minimum falls 0.74 ± 0.05 million km² per decade (−11.8%/decade), the maximum 0.40 ± 0.03 (−2.5%/decade). The lowest minima: 2012 (3.39), 2020 (3.82), 2007 (4.15), 2016 (4.17), 2019 (4.19); 2026 reached 4.60 on 12 September. The lowest maxima are the two latest: 2026 (14.29 on 15 March) and 2025 (14.31). Antarctic: no significant trend in either (minimum −0.07 ± 0.05 per decade, p ≈ 0.15); its four lowest minima are 2023 (1.85), 2022, 2025 and 2024.\n\n$$\\bar{x}_5(t) = \\tfrac15 \\sum_{k=0}^{4} x(t-k)$$ (NSIDC's trailing mean, used for both extremes)\n\nHover a dot for its date. **Caveat:** before August 1987 the data are every other day, so the 5-day mean spans 9 days there; a linear trend hides that the Arctic minimum dropped in steps (2007, 2012) and has not set a new record since.\n\n**Next:** the trends table (slide 5); expand to sea-ice volume (PIOMAS), where the summer loss is larger still.",
+  "graph/dynamic?": false,
+  "graph/id": "1cdae9d0-2a0b-5ac2-9c08-88c6fb519325",
+  "graph/inputs": [
+    ["data/id", "87f31165-a961-5acd-94cd-9090445065fd"]
+  ],
+  "graph/language": "javascript",
+  "graph/name": "September ice shrinks 12% a decade, March ice 2.5%",
+  "graph/node": {
+    "node/created": 2,
+    "node/x": 2380,
+    "node/y": 560
+  },
+  "graph/parent": ["data/id", "481a277f-1841-5e4f-ab23-176543f6a960"]
+}

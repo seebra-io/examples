@@ -1,0 +1,10 @@
+{
+  "data/id": "89951ad1-e3df-5173-a4c4-76ad2b37b07d",
+  "data/name": "Frequency spectrum: hapax, dis legomena, ... data",
+  "data/node": {
+    "node/x": 2530,
+    "node/y": 800
+  },
+  "data/parent": ["transformation/id", "0731af22-49fd-5d10-8a3d-622b27e4e36b"],
+  "data/type": "json"
+}

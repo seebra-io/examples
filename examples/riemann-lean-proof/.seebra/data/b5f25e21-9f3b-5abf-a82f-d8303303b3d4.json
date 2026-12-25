@@ -1,0 +1,12 @@
+{
+  "data/id": "b5f25e21-9f3b-5abf-a82f-d8303303b3d4",
+  "data/name": "The five theorems and what they state",
+  "data/node": {
+    "node/created": 10,
+    "node/x": 690,
+    "node/y": 1280
+  },
+  "data/parent": ["transformation/id", "a0236fc4-91ce-51ee-b6fa-385959ef6630"],
+  "data/presentation?": true,
+  "data/type": "json"
+}

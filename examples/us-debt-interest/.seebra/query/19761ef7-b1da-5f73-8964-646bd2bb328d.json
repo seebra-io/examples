@@ -1,0 +1,19 @@
+{
+  "query/data-child": ["data/id", "ec9cd0cb-95e1-56f8-a2af-eafad6537080"],
+  "query/datasource": ["datasource/id", "dc2f1513-500a-57fc-869c-2c385e520b51"],
+  "query/dynamic?": true,
+  "query/format": "",
+  "query/headers": "{}",
+  "query/id": "19761ef7-b1da-5f73-8964-646bd2bb328d",
+  "query/key": "",
+  "query/method": "GET",
+  "query/name": "Interest expense per month, public issues and trust funds (summed by the API)",
+  "query/node": {
+    "node/x": 540,
+    "node/y": 800
+  },
+  "query/params": "{\"fields\":\"record_date,expense_catg_desc,month_expense_amt\",\"filter\":\"record_date:gte:{{since}}-01-01\",\"sort\":\"record_date\",\"page[size]\":\"10000\"}",
+  "query/path": "/v2/accounting/od/interest_expense",
+  "query/request-body": "",
+  "query/units": "{}"
+}

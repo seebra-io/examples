@@ -1,0 +1,7 @@
+data.rows("first_moves")
+    .with_columns(who = when(col("band") < 1600).then(lit("Lichess blitz, under 1600"))
+                        .when(col("band") < 2000).then(lit("Lichess blitz, 1600–1999"))
+                        .otherwise(lit("Lichess blitz, 2000+")))
+    .group_by("first", "reply", "who")
+    .agg(games = col("games").sum(), white = col("white").sum(), draws = col("draws").sum(), black = col("black").sum())
+    .select("who", "games", "white", "draws", "black", move1 = col("first"), move2 = col("reply"))

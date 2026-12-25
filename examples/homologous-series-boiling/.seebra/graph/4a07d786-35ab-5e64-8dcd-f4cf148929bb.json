@@ -1,0 +1,20 @@
+{
+  "graph/caption": "side",
+  "graph/content": {
+    "$file": "graphs/branching-the-alkane-isomers-of-c5-to-c8.js"
+  },
+  "graph/description": "**Branching lowers the boiling point.** Every alkane isomer of C5–C8 (35 compounds). Neopentane (2,2-dimethylpropane) boils at **282.65 K**, 26.6 K below n-pentane; per branch the drop is **13.3 K** among the C5s, 7.5 K (C6), 6.4 K (C7) and **4.6 K** (C8). A branched molecule is more compact, so it has less surface to touch its neighbours with and weaker dispersion forces.\n\nBut branches are not the whole story: within C8, the 2-branch isomers span 379.6 to 391.4 K, and the most branched, 2,2,3,3-tetramethylbutane (380.15 K), boils *higher* than isooctane (2,2,4-trimethylpentane, 372.39 K) with one branch fewer. Where the branches sit (quaternary carbons, symmetry) matters; this very symmetric molecule is a solid until about 100 °C.\n\n**Pick** a group in the dropdown to highlight it; **hover** for the SMILES; **click** for PubChem. **Caveat:** most C7–C8 isomers have no boiling point in PubChem's annotations and come from Wikidata (see the table). **Next:** a better shape index (Wiener index, from the structure) against $T_b$.",
+  "graph/dynamic?": false,
+  "graph/id": "4a07d786-35ab-5e64-8dcd-f4cf148929bb",
+  "graph/inputs": [
+    ["data/id", "b3cb8206-e53f-55ae-8b50-1a53e3518ef6"]
+  ],
+  "graph/language": "javascript",
+  "graph/name": "Branching: the alkane isomers of C5 to C8",
+  "graph/node": {
+    "node/created": 5,
+    "node/x": 1460,
+    "node/y": 2240
+  },
+  "graph/parent": ["data/id", "78026bf9-855b-560d-bd7f-f4b1249e2575"]
+}

@@ -1,0 +1,19 @@
+{
+  "transformation/content": {
+    "$file": "transforms/fitted-lines-for-drawing.sql"
+  },
+  "transformation/data-child": ["data/id", "87f31165-a961-5acd-94cd-9090445065fd"],
+  "transformation/dynamic?": true,
+  "transformation/environment": "runtime",
+  "transformation/id": "5df231e6-3302-5bc8-a2d1-2d1eb089a53a",
+  "transformation/inputs": [],
+  "transformation/language": "sql",
+  "transformation/name": "Fitted lines for drawing",
+  "transformation/name?": true,
+  "transformation/node": {
+    "node/x": 3300,
+    "node/y": 80
+  },
+  "transformation/parent": ["data/id", "86f0af62-6ef7-537e-a8ae-6579c003b804"],
+  "transformation/units": "{}"
+}

@@ -1,4 +1,5 @@
 {
+  "buttons": [],
   "dashboard/id": "7251b2c5-cb56-5c87-bdfb-95428eda4e56",
   "datas": [
     ["data/id", "117d26e1-f2c5-598c-8722-19fa0097a502"],
@@ -13,6 +14,7 @@
     ["datasource/id", "cbd63588-2356-5ee3-9d6b-9f0762e82ee1"]
   ],
   "description": "World Bank GDP per capita for the five Nordic countries since 2000, with yearly growth computed in Polars, and a principal component analysis (PCA) of the panel of yearly log growth: how much the five economies move as one, which years broke together, and which country goes its own way. Values are in current US$, so exchange rates are part of every move.",
+  "fits": [],
   "graphs": [
     ["graph/id", "438a3da3-7cf0-560d-8c6f-f50eb7d69cde"],
     ["graph/id", "e4680d1f-4679-55e9-9d9a-208f738ea13b"],
@@ -20,6 +22,7 @@
     ["graph/id", "14363793-775d-5483-9e2d-1b3fe655d7cd"]
   ],
   "grids": [],
+  "models": [],
   "name": "Nordic GDP per capita",
   "parameters": [],
   "queries": [

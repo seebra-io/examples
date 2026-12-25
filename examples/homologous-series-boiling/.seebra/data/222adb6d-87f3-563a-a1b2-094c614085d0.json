@@ -1,0 +1,13 @@
+{
+  "data/description": "Boiling points as PubChem shows them under Chemical and Physical Properties > Experimental Properties > Boiling Point (PUG View, https://pubchem.ncbi.nlm.nih.gov/rest/pug_view/data/compound/<cid>/JSON?heading=Boiling+Point), fetched 12 December 2026 for 102 compounds: seven homologous series (n-alkanes C1-C16, 1-alkenes, 1-chloroalkanes, aldehydes, 1-amines, 1-alcohols, carboxylic acids) and every alkane isomer of C5-C8. One request per compound, so the values are kept here rather than fetched live. Kept: values from US-government and ILO-WHO sources only (HSDB first, then PAC/US DOE, CAMEO Chemicals/NOAA, NIOSH, OSHA, ICSC); HMDB, DrugBank and JECFA are left out for their licences. Each value is parsed from its text (a range gives its midpoint; °C and °F to K; values at other pressures dropped); the text is kept beside it. 24 compounds (most C7-C8 isomers, heptyl- and octylamine, 1-chlorohexane and -heptane) have no such value in PubChem: the board takes Wikidata's instead. Credit: PubChem (NCBI/NLM) and the named source; US-government sources are public domain.",
+  "data/file": {
+    "$file": "data/pubchem_boiling_points.json"
+  },
+  "data/id": "222adb6d-87f3-563a-a1b2-094c614085d0",
+  "data/name": "PubChem boiling points (PUG View), 102 compounds, 12 Dec 2026",
+  "data/node": {
+    "node/x": 80,
+    "node/y": 320
+  },
+  "data/type": "application/json"
+}

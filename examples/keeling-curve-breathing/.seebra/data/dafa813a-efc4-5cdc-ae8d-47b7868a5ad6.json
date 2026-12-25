@@ -1,0 +1,10 @@
+{
+  "data/id": "dafa813a-efc4-5cdc-ae8d-47b7868a5ad6",
+  "data/name": "Mean seasonal cycle per decade at {{station}} data",
+  "data/node": {
+    "node/x": 2530,
+    "node/y": 560
+  },
+  "data/parent": ["transformation/id", "437012b5-1076-5075-82b4-46f176f93827"],
+  "data/type": "json"
+}

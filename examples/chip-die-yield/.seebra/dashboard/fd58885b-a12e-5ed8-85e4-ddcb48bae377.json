@@ -1,4 +1,5 @@
 {
+  "buttons": [],
   "dashboard/id": "fd58885b-a12e-5ed8-85e4-ddcb48bae377",
   "datas": [
     ["data/id", "8b1ee163-e73d-5052-8bc4-5d0dcabbde35"],
@@ -12,12 +13,14 @@
     ["datasource/id", "7ad886a2-4d10-5302-9c65-fb44a0e2cabf"]
   ],
   "description": "Question: why does a chip twice the size cost more than twice as much, and why did AMD, Intel and Apple start building processors from several small dies (chiplets)? Data: every chip and image sensor on Wikidata with a die area in mm² (SPARQL, keyless): Apple's A4 to M1 Max, AMD's APUs, console chips, Radeon GPUs, and camera sensors up to full frame (864 mm²). Steps: gross dies per 300 mm wafer, π(d/2)²/A − πd/√(2A); the share that works under three defect models (Poisson e^(−A·D0), Murphy's, and the negative binomial for clustered defects) for defect densities of 0.05 to 0.5 per cm²; the silicon cost of a good mm² against an ideal die; and the same designs split into 2, 4 or 8 tested chiplets, each 10% larger than its share. Aha: yield falls exponentially with area, so the cost of a good mm² climbs steeply for big dies, worst on a young process: splitting a big die into chiplets that are tested before packaging recovers most of the lost silicon, which is why big chips are now built from small ones. Caveats: the defect densities are scenarios (foundries publish few), not data, and so are the 300 mm wafer and the 10% interface overhead; Wikidata has die areas for a few dozen chips only and some entries may be package or sensor areas; packaging, test, interconnect yield and the scribe lines are ignored; real fabs also repair dies with spare cores and memory rows. Next: drill into one die (click it for Wikipedia), expand to wafer prices per node and to published D0 figures (TSMC's N5 ramp), or to the transistor count each die holds (chip-moore-dennard).",
+  "fits": [],
   "graphs": [
     ["graph/id", "e6c694cc-1c0d-5a4e-8d94-3920cbf6c436"],
     ["graph/id", "ccacf6f7-87b7-5b1e-9aca-b0be3dfb87e4"],
     ["graph/id", "db160e3f-cc5f-5933-b945-715e67a8f76a"]
   ],
   "grids": [],
+  "models": [],
   "name": "Die yield: why big chips are expensive and chiplets exist",
   "ontology": {
     "$file": ".seebra/dashboard/fd58885b-a12e-5ed8-85e4-ddcb48bae377.ontology.json",

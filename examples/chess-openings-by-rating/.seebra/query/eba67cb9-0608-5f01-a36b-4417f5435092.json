@@ -1,0 +1,19 @@
+{
+  "query/data-child": ["data/id", "e8f94c19-a350-56a1-9e28-359f7c98e6ec"],
+  "query/datasource": ["datasource/id", "6bd8f9e0-fcc7-504f-8034-3fb1199bf6af"],
+  "query/dynamic?": false,
+  "query/format": "",
+  "query/headers": "{}",
+  "query/id": "eba67cb9-0608-5f01-a36b-4417f5435092",
+  "query/key": "",
+  "query/method": "GET",
+  "query/name": "Masters: Black's replies to 1.e4, games before 2000",
+  "query/node": {
+    "node/x": 540,
+    "node/y": 560
+  },
+  "query/params": "{\"play\":\"e2e4\",\"until\":\"1999\",\"moves\":\"12\",\"topGames\":\"0\"}",
+  "query/path": "/masters",
+  "query/request-body": "",
+  "query/units": "{}"
+}

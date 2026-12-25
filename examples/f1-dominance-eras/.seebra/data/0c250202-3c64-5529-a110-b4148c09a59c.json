@@ -1,0 +1,10 @@
+{
+  "data/id": "0c250202-3c64-5529-a110-b4148c09a59c",
+  "data/name": "{{season}}: every race result, page 1 of 6 data",
+  "data/node": {
+    "node/x": 820,
+    "node/y": 3200
+  },
+  "data/parent": ["query/id", "2563cc2c-6316-53ff-975e-f83436cee482"],
+  "data/type": "json"
+}

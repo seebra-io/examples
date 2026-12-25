@@ -1,0 +1,19 @@
+{
+  "transformation/content": {
+    "$file": "transforms/zipf-exponent-s-per-book-least-squares-log-log.polars.py"
+  },
+  "transformation/data-child": ["data/id", "0dac0eed-1ed2-545a-9cd6-8f0aa7e61ca0"],
+  "transformation/dynamic?": true,
+  "transformation/environment": "runtime",
+  "transformation/id": "ea355545-1286-5584-945e-72e537801a86",
+  "transformation/inputs": [],
+  "transformation/language": "polars",
+  "transformation/name": "Zipf exponent s per book (least squares, log-log)",
+  "transformation/name?": true,
+  "transformation/node": {
+    "node/x": 2380,
+    "node/y": 80
+  },
+  "transformation/parent": ["data/id", "680465e8-06bc-553b-bd5e-81e411669019"],
+  "transformation/units": "{}"
+}

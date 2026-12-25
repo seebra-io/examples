@@ -1,0 +1,19 @@
+{
+  "transformation/content": {
+    "$file": "transforms/every-deal-payer-payee-amount-certainty-source.js"
+  },
+  "transformation/data-child": ["data/id", "0fd26678-0fe9-53df-99e1-f38b7bff91ae"],
+  "transformation/dynamic?": true,
+  "transformation/environment": "js-web-worker",
+  "transformation/id": "7767ecc9-939b-5fa6-8763-22a12a39c9d4",
+  "transformation/inputs": [],
+  "transformation/language": "javascript",
+  "transformation/name": "Every deal: payer, payee, amount, certainty, source",
+  "transformation/name?": true,
+  "transformation/node": {
+    "node/x": 540,
+    "node/y": 1040
+  },
+  "transformation/parent": ["data/id", "5778e2c7-6bc6-5e24-a02e-700bdd345b9b"],
+  "transformation/units": "{}"
+}

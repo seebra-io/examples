@@ -1,0 +1,18 @@
+{
+  "graph/caption": "side",
+  "graph/content": {
+    "$file": "graphs/the-keeling-curve-and-three-more-records-of-the.js"
+  },
+  "graph/description": "**Monthly CO₂ at four records** (ppm). Mauna Loa (orange) rose from 315.7 ppm in March 1958 to 426.7 ppm in October 2026; the dashed line is NOAA's de-seasonalised trend. The same climb shows everywhere, but the wiggle on top of it does not: Utqiaġvik (Barrow, blue) swings about 19 ppm within a year, Mauna Loa about 6.5, the South Pole (green) about 1. The northern land biosphere breathes: it takes CO₂ up in the summer and releases it in winter, and the Southern Hemisphere has little land to do so.\n\nHover a month for its value and station; [NOAA's Mauna Loa page](https://gml.noaa.gov/ccgg/trends/) and [its in-situ observatories](https://gml.noaa.gov/ccgg/insitu/) describe the measurements.\n\n**Caveat:** Mauna Loa's December 2022 to July 2023 months come from Maunakea, 21 miles away, after the eruption; Scripps' 1958–1974 months have no day counts and some are interpolated.\n\n**Next:** the growth rate (next slide), then the size of the wiggle year by year.",
+  "graph/dynamic?": false,
+  "graph/id": "135c5fcd-3d01-5089-b6b7-c7d8e359787a",
+  "graph/inputs": [],
+  "graph/language": "javascript",
+  "graph/name": "The Keeling curve and three more records of the same air",
+  "graph/node": {
+    "node/created": 1,
+    "node/x": 1920,
+    "node/y": 560
+  },
+  "graph/parent": ["data/id", "1b5bddfc-195e-538f-b387-8677e8e131bc"]
+}

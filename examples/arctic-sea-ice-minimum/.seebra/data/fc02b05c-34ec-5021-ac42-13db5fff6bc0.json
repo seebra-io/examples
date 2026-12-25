@@ -1,0 +1,10 @@
+{
+  "data/id": "fc02b05c-34ec-5021-ac42-13db5fff6bc0",
+  "data/name": "Day of year and the 5-day trailing mean data",
+  "data/node": {
+    "node/x": 1610,
+    "node/y": 80
+  },
+  "data/parent": ["transformation/id", "aa16dfae-76af-56d7-84fd-fe36ce654f8f"],
+  "data/type": "json"
+}

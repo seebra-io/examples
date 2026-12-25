@@ -1,0 +1,19 @@
+{
+  "transformation/content": {
+    "$file": "transforms/ipv4-still-free-per-rir.sql"
+  },
+  "transformation/data-child": ["data/id", "0b5fdccb-ee10-5734-892b-bc4e74f453bd"],
+  "transformation/dynamic?": true,
+  "transformation/environment": "runtime",
+  "transformation/id": "86b912f1-bc5f-54f3-a0b8-dc7caea98ad9",
+  "transformation/inputs": [],
+  "transformation/language": "sql",
+  "transformation/name": "IPv4 still free per RIR",
+  "transformation/name?": true,
+  "transformation/node": {
+    "node/x": 540,
+    "node/y": 1280
+  },
+  "transformation/parent": ["data/id", "78362e02-bdfc-5ea7-8e96-7862f7d6d3ec"],
+  "transformation/units": "{}"
+}

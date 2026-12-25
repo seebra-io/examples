@@ -1,0 +1,19 @@
+{
+  "transformation/content": {
+    "$file": "transforms/rents-per-country-and-quarter.polars.py"
+  },
+  "transformation/data-child": ["data/id", "62d593fa-3f58-58bb-9a83-cde5ee06f313"],
+  "transformation/dynamic?": true,
+  "transformation/environment": "runtime",
+  "transformation/id": "50610c99-c03b-5903-9f33-f17db6adca8e",
+  "transformation/inputs": [],
+  "transformation/language": "polars",
+  "transformation/name": "Rents per country and quarter",
+  "transformation/name?": true,
+  "transformation/node": {
+    "node/x": 1000,
+    "node/y": 320
+  },
+  "transformation/parent": ["data/id", "1fc712bf-5309-5499-82e4-a6fb74b649a4"],
+  "transformation/units": "{}"
+}

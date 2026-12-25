@@ -1,0 +1,19 @@
+{
+  "query/data-child": ["data/id", "cb2ee794-5874-5124-a72b-ed664df667e3"],
+  "query/datasource": ["datasource/id", "ba7022c5-2143-5a04-ad95-f7981c07fe4e"],
+  "query/dynamic?": true,
+  "query/format": "text",
+  "query/headers": "{}",
+  "query/id": "901a3fdc-901b-5994-91d7-ec0a833469c3",
+  "query/key": "",
+  "query/method": "GET",
+  "query/name": "Book 5: plain text of Gutenberg #{{book5}}",
+  "query/node": {
+    "node/x": 540,
+    "node/y": 1040
+  },
+  "query/params": "{}",
+  "query/path": "/cache/epub/{{book5}}/pg{{book5}}.txt",
+  "query/request-body": "",
+  "query/units": "{}"
+}

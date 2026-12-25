@@ -1,0 +1,18 @@
+{
+  "graph/caption": "side",
+  "graph/content": {
+    "$file": "graphs/dominance-per-season-the-top-driver-s-and-top.js"
+  },
+  "graph/description": "**2023 was the most one-sided season in Formula 1's 77.** Max Verstappen won 19 of 22 races (86.4%) and Red Bull 21 of 22 (95.5%). Next come Alberto Ascari in 1952 (6 of 8, 75.0%), Michael Schumacher in 2004 (13 of 18, 72.2%) and Jim Clark in 1963 (7 of 10). The least one-sided: 1982, when no one won more than 2 of 16 races and 11 drivers won one. Since 2014 a single team has taken at least half the wins in every season but 2024 (Red Bull 37.5%). Bars: the top driver's share of the season's wins, coloured by team; dots: the top team's share. Counted live from every race winner since 1950 (Jolpica, 1,175 winners in 12 pages).\n\n**Hover** a bar for the season's races, winners, the HHI and pole-to-win; **click** it for the season on Wikipedia.\n\n**Caveat:** wins, not points: a season can be dominated by consistency (2016: Rosberg champion with 9 wins to Hamilton's 10). 1950–1960 count the Indianapolis 500, which the regular teams didn't race; shared drives count half a win each.\n\n**Next:** pick a season above for its points race; drill into a team's seasons on the eras slide.",
+  "graph/dynamic?": false,
+  "graph/id": "bb7e13aa-7ab4-51b8-8ccc-cd8ad0499b0f",
+  "graph/inputs": [],
+  "graph/language": "javascript",
+  "graph/name": "Dominance per season: the top driver's and top team's share of the wins",
+  "graph/node": {
+    "node/created": 1,
+    "node/x": 2380,
+    "node/y": 320
+  },
+  "graph/parent": ["data/id", "03236a30-8901-5798-8f65-abb231213186"]
+}

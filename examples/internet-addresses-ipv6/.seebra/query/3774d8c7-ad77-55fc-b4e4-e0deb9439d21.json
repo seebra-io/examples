@@ -1,0 +1,19 @@
+{
+  "query/data-child": ["data/id", "f5760a33-4628-5405-a43d-e209963045fc"],
+  "query/datasource": ["datasource/id", "7b67212a-c9b7-57c6-927c-329fa0c0140f"],
+  "query/dynamic?": true,
+  "query/format": "",
+  "query/headers": "{}",
+  "query/id": "3774d8c7-ad77-55fc-b4e4-e0deb9439d21",
+  "query/key": "",
+  "query/method": "GET",
+  "query/name": "IPv6-capable users in {{cc}}, daily (APNIC Labs)",
+  "query/node": {
+    "node/x": 540,
+    "node/y": 560
+  },
+  "query/params": "{}",
+  "query/path": "/v6economy/{{cc}}.json",
+  "query/request-body": "",
+  "query/units": "{}"
+}

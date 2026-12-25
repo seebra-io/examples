@@ -1,0 +1,19 @@
+{
+  "query/data-child": ["data/id", "0755a347-6ece-5bcc-8a32-4cc25ed6c836"],
+  "query/datasource": ["datasource/id", "42d978d9-3998-5c0c-9185-7afb959bf7ef"],
+  "query/dynamic?": true,
+  "query/format": "json",
+  "query/headers": "{}",
+  "query/id": "798c5bdb-b87b-5e3a-a883-ba584724ed48",
+  "query/key": "",
+  "query/method": "GET",
+  "query/name": "Stockholders' equity, every US filer, at {{quarter}}",
+  "query/node": {
+    "node/x": 540,
+    "node/y": 320
+  },
+  "query/params": "{}",
+  "query/path": "/frames/us-gaap/StockholdersEquity/USD/{{quarter}}.json",
+  "query/request-body": "",
+  "query/units": "{}"
+}

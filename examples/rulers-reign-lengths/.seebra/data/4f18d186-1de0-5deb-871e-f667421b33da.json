@@ -1,0 +1,10 @@
+{
+  "data/id": "4f18d186-1de0-5deb-871e-f667421b33da",
+  "data/name": "Every reign of 13 offices: dates, birth, death, manner of death, end cause, family data",
+  "data/node": {
+    "node/x": 820,
+    "node/y": 80
+  },
+  "data/parent": ["query/id", "ce41c357-0dff-55de-8eb7-d96977b13b3d"],
+  "data/type": "json"
+}

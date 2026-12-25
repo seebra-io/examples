@@ -1,0 +1,10 @@
+{
+  "data/id": "0dac0eed-1ed2-545a-9cd6-8f0aa7e61ca0",
+  "data/name": "Zipf exponent s per book (least squares, log-log) data",
+  "data/node": {
+    "node/x": 2530,
+    "node/y": 80
+  },
+  "data/parent": ["transformation/id", "ea355545-1286-5584-945e-72e537801a86"],
+  "data/type": "json"
+}

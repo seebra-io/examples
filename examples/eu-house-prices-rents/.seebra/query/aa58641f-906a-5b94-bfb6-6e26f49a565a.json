@@ -1,0 +1,19 @@
+{
+  "query/data-child": ["data/id", "fc296b3e-a9ff-5982-aa43-c3348a3341b0"],
+  "query/datasource": ["datasource/id", "1edf9564-14d9-58a0-94d4-6ee28a6deefc"],
+  "query/dynamic?": true,
+  "query/format": "",
+  "query/headers": "{}",
+  "query/id": "aa58641f-906a-5b94-bfb6-6e26f49a565a",
+  "query/key": "",
+  "query/method": "GET",
+  "query/name": "{{country}}: house prices of new and existing dwellings (prc_hpi_q)",
+  "query/node": {
+    "node/x": 540,
+    "node/y": 800
+  },
+  "query/params": "{\"format\":\"SDMX-CSV\",\"startPeriod\":\"{{since}}-Q1\"}",
+  "query/path": "/data/prc_hpi_q/Q..I15_Q.{{country}}",
+  "query/request-body": "",
+  "query/units": "{}"
+}

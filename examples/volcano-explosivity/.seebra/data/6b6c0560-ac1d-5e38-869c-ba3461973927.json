@@ -1,0 +1,10 @@
+{
+  "data/id": "6b6c0560-ac1d-5e38-869c-ba3461973927",
+  "data/name": "Holocene eruptions (Volcanoes of the World), CSV data",
+  "data/node": {
+    "node/x": 820,
+    "node/y": 80
+  },
+  "data/parent": ["query/id", "058226ed-eb7e-56e2-b506-69b6859f64ff"],
+  "data/type": "json"
+}

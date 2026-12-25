@@ -1,0 +1,19 @@
+{
+  "transformation/content": {
+    "$file": "transforms/round-trips-pairs-with-money-both-ways.js"
+  },
+  "transformation/data-child": ["data/id", "5709cbfb-765a-52e1-9770-a0bfc28ae93e"],
+  "transformation/dynamic?": true,
+  "transformation/environment": "js-web-worker",
+  "transformation/id": "241fd7ba-b898-5fdd-a8f9-1d0259b0df6d",
+  "transformation/inputs": [],
+  "transformation/language": "javascript",
+  "transformation/name": "Round trips: pairs with money both ways",
+  "transformation/name?": true,
+  "transformation/node": {
+    "node/x": 1000,
+    "node/y": 80
+  },
+  "transformation/parent": ["data/id", "0fd26678-0fe9-53df-99e1-f38b7bff91ae"],
+  "transformation/units": "{}"
+}

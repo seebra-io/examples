@@ -1,0 +1,10 @@
+{
+  "data/id": "94b33997-a3c8-5da7-8c92-187a5d4e7b88",
+  "data/name": "Fitted curves data",
+  "data/node": {
+    "node/x": 1610,
+    "node/y": 560
+  },
+  "data/parent": ["transformation/id", "d7746d03-2a69-581e-9aca-346cea3d1852"],
+  "data/type": "json"
+}

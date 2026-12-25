@@ -1,0 +1,16 @@
+{
+  "datasource/api-key-key": "api_key",
+  "datasource/auth-type": "none",
+  "datasource/headers": "{\"x-target-user-agent\":\"Seebra example board (+https://seebra.io)\"}",
+  "datasource/id": "42d978d9-3998-5c0c-9185-7afb959bf7ef",
+  "datasource/name": "SEC EDGAR XBRL frames (data.sec.gov)",
+  "datasource/node": {
+    "inputs": 1,
+    "node/x": 80,
+    "node/y": 560,
+    "outputs": 1
+  },
+  "datasource/params": "{}",
+  "datasource/type": "openapi",
+  "datasource/url": "https://data.sec.gov/api/xbrl"
+}

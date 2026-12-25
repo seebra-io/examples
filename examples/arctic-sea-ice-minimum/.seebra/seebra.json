@@ -1,0 +1,8 @@
+{
+  "file": {
+    "file/example": "arctic-sea-ice-minimum"
+  },
+  "format": 2,
+  "root": ["dashboard/id", "9dc509b7-8785-5160-b7b2-e641b8089acd"],
+  "seebra": "board"
+}

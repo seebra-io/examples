@@ -1,0 +1,10 @@
+{
+  "data/id": "6b4b6730-5d7d-59c9-b644-132a8632fa44",
+  "data/name": "House price index, all dwellings, 2015 = 100 (prc_hpi_q), since {{since}} data",
+  "data/node": {
+    "node/x": 820,
+    "node/y": 80
+  },
+  "data/parent": ["query/id", "e9961897-6f8d-5e4c-9c77-683a52825422"],
+  "data/type": "json"
+}

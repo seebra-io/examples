@@ -1,0 +1,21 @@
+{
+  "graph/caption": "side",
+  "graph/content": {
+    "$file": "graphs/tb-a-n-b-the-power-law-on-log-axes.js"
+  },
+  "graph/description": "**A power law, tested.** On log–log axes $\\ln T_b = \\ln a + b \\ln n$ is a straight line. The fit (Polars: least squares on the logs, from $n \\ge 2$) gives exponents from **b = 0.21** (carboxylic acids) and 0.23 (alcohols) to **0.53** for the n-alkanes and 0.59 for the 1-alkenes; $R^2$ 0.977–0.998 (power) against 0.959–0.991 for the log law $T_b = c + d \\ln n$, which fits worse in every series.\n\nThe exponent orders the series by how much of $T_b$ the chain carries: for alkanes almost all of it ($T_b \\approx 130\\,\\text{K} \\cdot n^{0.53}$), for acids little, because the H-bonded head sets a high floor ($a \\approx 332$ K).\n\n**Caveat:** the fit covers C2–C16 at most; extrapolations of long n-alkanes level off (near 1,000 K in the literature) and they crack before boiling, so do not extrapolate. **Next:** change `fit_from` to 1 or 4 and watch b move; fit against molar mass instead of n.",
+  "graph/dynamic?": false,
+  "graph/id": "5aa94536-850b-504e-adb9-4a842ff42f3a",
+  "graph/inputs": [
+    ["data/id", "94b33997-a3c8-5da7-8c92-187a5d4e7b88"],
+    ["data/id", "d47cc044-f020-528c-9cb9-d45f84078e05"]
+  ],
+  "graph/language": "javascript",
+  "graph/name": "Tb = a·n^b: the power law on log axes",
+  "graph/node": {
+    "node/created": 4,
+    "node/x": 1460,
+    "node/y": 2000
+  },
+  "graph/parent": ["data/id", "8227b272-4463-50d5-b1ee-8e196849ca31"]
+}

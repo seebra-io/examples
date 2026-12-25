@@ -1,0 +1,13 @@
+{
+  "data/description": "Counted on 12 December 2026 from the Lichess open database (database.lichess.org, CC0): the first 200 MB of lichess_db_standard_rated_2026-11.pgn.zst, which holds the rated games started on 1 November 2026 from 00:00 UTC (616,578 games, read from their PGN headers and first moves). Kept: rated blitz games (Lichess's speed class), ended normally or on time, no BOT accounts, the two players within 150 rating points of each other: 255,673 games. `rows`: one row per rating band (the mean of both players' Lichess blitz ratings, floored to 200; 600 = below 800, 2400 = 2400 and above), opening family (the PGN Opening header up to its colon; families under 500 games here are 'Other openings') and who gambits (`gambit`: white, black or none, by family), with white wins, draws, black wins, games lost on time and the summed rating gap. `first_moves`: per band, the first two moves (SAN) played at least 1,000 times. Why a snapshot: Lichess's own opening explorer for its database (explorer.lichess.ovh/lichess) now asks for a token; its masters database is still open and is read live below.",
+  "data/file": {
+    "$file": "data/lichess-blitz-2026-11.json"
+  },
+  "data/id": "715df6ad-7b21-53f5-8606-80d1499afb12",
+  "data/name": "Lichess blitz games by rating band and opening (1 Nov 2026, 255,673 games)",
+  "data/node": {
+    "node/x": 80,
+    "node/y": 320
+  },
+  "data/type": "application/json"
+}

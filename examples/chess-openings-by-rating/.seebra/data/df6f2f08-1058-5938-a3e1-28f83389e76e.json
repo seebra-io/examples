@@ -1,0 +1,10 @@
+{
+  "data/id": "df6f2f08-1058-5938-a3e1-28f83389e76e",
+  "data/name": "Masters: replies to 1.e4 and 1.d4, games since {{since}} data",
+  "data/node": {
+    "node/x": 1610,
+    "node/y": 80
+  },
+  "data/parent": ["transformation/id", "44cf0418-fd68-5796-a449-75535a7c8d94"],
+  "data/type": "json"
+}

@@ -1,0 +1,13 @@
+{
+  "data/description": "From the same NRO file: per RIR (and IANA), the IPv4 addresses, IPv6 /48s and AS numbers with status available (free to hand out) or reserved (held back: returned space in quarantine, a last-/8 reserve, ...).",
+  "data/file": {
+    "$file": "data/registry_pools.json"
+  },
+  "data/id": "78362e02-bdfc-5ea7-8e96-7862f7d6d3ec",
+  "data/name": "What is left: available and reserved per RIR (NRO, 12 Dec 2026)",
+  "data/node": {
+    "node/x": 80,
+    "node/y": 800
+  },
+  "data/type": "application/json"
+}

@@ -1,0 +1,10 @@
+{
+  "data/id": "00936f93-589d-58bc-bae7-2efdc1796ca3",
+  "data/name": "The world, year by year data",
+  "data/node": {
+    "node/x": 1610,
+    "node/y": 80
+  },
+  "data/parent": ["transformation/id", "7807ec2b-fea7-5d62-b194-9676b453f242"],
+  "data/type": "json"
+}

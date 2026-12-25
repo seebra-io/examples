@@ -1,0 +1,10 @@
+{
+  "data/id": "13e23f60-a61c-5d10-9bda-36fc33be40aa",
+  "data/name": "Team eras: each team's share of the wins, season by season (teams with 10+ wins) data",
+  "data/node": {
+    "node/x": 2070,
+    "node/y": 320
+  },
+  "data/parent": ["transformation/id", "bfba418a-e4ca-5020-8650-3e7fdfcf5c77"],
+  "data/type": "json"
+}

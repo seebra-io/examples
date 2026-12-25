@@ -1,0 +1,12 @@
+{
+  "data/id": "03236a30-8901-5798-8f65-abb231213186",
+  "data/name": "Every season: winners, concentration, pole-to-win",
+  "data/node": {
+    "node/created": 7,
+    "node/x": 2070,
+    "node/y": 80
+  },
+  "data/parent": ["transformation/id", "e322dbc0-082d-5e52-ba4d-9bd5f34b2319"],
+  "data/presentation?": true,
+  "data/type": "json"
+}

@@ -1,0 +1,19 @@
+{
+  "transformation/content": {
+    "$file": "transforms/how-reigns-ended-per-office.polars.py"
+  },
+  "transformation/data-child": ["data/id", "49c0b8ff-bbe5-5c97-a709-971b6070a21f"],
+  "transformation/dynamic?": true,
+  "transformation/environment": "runtime",
+  "transformation/id": "e54c8fdf-f084-5b5d-8a2e-81f3cd996030",
+  "transformation/inputs": [],
+  "transformation/language": "polars",
+  "transformation/name": "How reigns ended, per office",
+  "transformation/name?": true,
+  "transformation/node": {
+    "node/x": 1460,
+    "node/y": 560
+  },
+  "transformation/parent": ["data/id", "dd303804-d7ab-5cc2-90b0-2ce95d4c2915"],
+  "transformation/units": "{}"
+}

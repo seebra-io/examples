@@ -1,0 +1,13 @@
+{
+  "data/content": "{\"group\":\"C7\",\"fit_from\":\"2\"}",
+  "data/id": "5d9a08ff-b379-521a-afe4-8980c9264afe",
+  "data/name": "Parameters",
+  "data/node": {
+    "node/width": 420,
+    "node/x": 80,
+    "node/y": 80
+  },
+  "data/parameter?": true,
+  "data/render?": true,
+  "data/type": "parameters"
+}

@@ -1,0 +1,18 @@
+{
+  "graph/caption": "side",
+  "graph/content": {
+    "$file": "graphs/the-debt-to-the-penny-40-8-trillion.js"
+  },
+  "graph/description": "**Total public debt outstanding, month-end** ([Debt to the Penny](https://fiscaldata.treasury.gov/datasets/debt-to-the-penny/)): **$40.81 trillion on 10 December 2026**, five times the $8.20 trillion of January 2006. It passed $10 trillion in September 2008, $20 trillion in September 2017, $30 trillion in January 2022 and $40 trillion in August 2026: the last $10 trillion took four years and seven months. Up $2.29 trillion (6.0%) on a year earlier.\n\nThe share **held by the public** rose from 57.6% (January 2006) to **81.0%**: that is the part that is refinanced at market rates. The rest is owed to the government's own trust funds (Social Security, federal pensions).\n\n**Caveat:** nominal dollars, not adjusted for inflation or the size of the economy. Flat stretches are debt-limit episodes, when the Treasury runs down cash instead of borrowing, so the line understates borrowing then and jumps after. The parameter `since` sets the first year fetched.\n\n**Next:** drill into the daily readings (query *Debt to the Penny*) around a debt-limit episode; expand with GDP (BEA, or FRED's `GDP`) for debt as a share of the economy.",
+  "graph/dynamic?": false,
+  "graph/id": "4dc5c1c6-1637-5599-b156-847dc0fc7f70",
+  "graph/inputs": [],
+  "graph/language": "javascript",
+  "graph/name": "The debt, to the penny: $40.8 trillion",
+  "graph/node": {
+    "node/created": 1,
+    "node/x": 1460,
+    "node/y": 560
+  },
+  "graph/parent": ["data/id", "c44e1925-391d-5197-8c9c-baa7ff82170b"]
+}

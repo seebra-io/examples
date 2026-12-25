@@ -1,0 +1,24 @@
+{
+  "transformation/content": {
+    "$file": "transforms/per-book-size-vocabulary-hapaxes-both-exponents.polars.py"
+  },
+  "transformation/data-child": ["data/id", "23ea4b25-fc74-5ed8-99a8-1267c909f6b3"],
+  "transformation/dynamic?": true,
+  "transformation/environment": "runtime",
+  "transformation/id": "9e5cf797-08b8-55b1-928f-59843c85a2ac",
+  "transformation/inputs": [
+    ["data/id", "d965ebf2-32b0-5eba-8060-6f5438263f68"],
+    ["data/id", "cf981349-70fd-5cb3-b6dd-825f8790122d"],
+    ["data/id", "862be55d-087b-5c82-9215-491055f8e6cf"],
+    ["data/id", "0dac0eed-1ed2-545a-9cd6-8f0aa7e61ca0"]
+  ],
+  "transformation/language": "polars",
+  "transformation/name": "Per book: size, vocabulary, hapaxes, both exponents",
+  "transformation/name?": true,
+  "transformation/node": {
+    "node/x": 2380,
+    "node/y": 1040
+  },
+  "transformation/parent": ["data/id", "680465e8-06bc-553b-bd5e-81e411669019"],
+  "transformation/units": "{}"
+}

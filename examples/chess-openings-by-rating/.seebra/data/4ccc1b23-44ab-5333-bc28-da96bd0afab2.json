@@ -1,0 +1,10 @@
+{
+  "data/id": "4ccc1b23-44ab-5333-bc28-da96bd0afab2",
+  "data/name": "Lichess blitz: the first two moves, in three rating groups data",
+  "data/node": {
+    "node/x": 690,
+    "node/y": 2000
+  },
+  "data/parent": ["transformation/id", "ece25168-7430-5122-931f-710c25e20202"],
+  "data/type": "json"
+}

@@ -1,0 +1,18 @@
+{
+  "graph/caption": "side",
+  "graph/content": {
+    "$file": "graphs/hapax-legomena-half-the-words-occur-once.js"
+  },
+  "graph/description": "The **frequency spectrum**: of each book's distinct words, the share used exactly $m$ times. Words used once are *hapax legomena*. Zipf's law with $s = 1$ predicts Lotka's $1/(m(m+1))$: half of all distinct words are hapaxes, a sixth occur twice.\n\nAusten is below it: **38.6%** hapaxes (2,598 of 6,730 words), a long book with a small, steady vocabulary. Kafka in English is on it (49.7%), Hugo just above (52.1%), and Kafka in German (**62.6%**) and the Kalevala (60.6%) far above. Hapaxes are rare as tokens (2.0% of Austen's text, 17.8% of the Kalevala's) but they are most of the vocabulary.\n\n**Hover** a point for the count.\n\n*Next:* the hapax share falls as a book goes on (new words get repeated); compute it at equal length from `t_firsts` and `t_tokens` to separate language from length.",
+  "graph/dynamic?": false,
+  "graph/id": "3e69a267-15fc-511a-8c0a-a04d5bc52616",
+  "graph/inputs": [],
+  "graph/language": "javascript",
+  "graph/name": "Hapax legomena: half the words occur once",
+  "graph/node": {
+    "node/created": 4,
+    "node/x": 2840,
+    "node/y": 800
+  },
+  "graph/parent": ["data/id", "89951ad1-e3df-5173-a4c4-76ad2b37b07d"]
+}

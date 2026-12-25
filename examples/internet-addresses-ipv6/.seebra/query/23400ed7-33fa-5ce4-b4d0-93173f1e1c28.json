@@ -1,0 +1,19 @@
+{
+  "query/data-child": ["data/id", "86a7d7b8-633c-56e7-83b7-6b6a4700fc63"],
+  "query/datasource": ["datasource/id", "8323d3b4-84c1-5a79-8411-dffadba27e28"],
+  "query/dynamic?": true,
+  "query/format": "",
+  "query/headers": "{}",
+  "query/id": "23400ed7-33fa-5ce4-b4d0-93173f1e1c28",
+  "query/key": "",
+  "query/method": "GET",
+  "query/name": "Routed prefixes and ASNs in {{cc}}, weekly since 2004",
+  "query/node": {
+    "node/x": 540,
+    "node/y": 320
+  },
+  "query/params": "{\"resource\":\"{{cc}}\",\"starttime\":\"2004-01-01\",\"resolution\":\"1w\"}",
+  "query/path": "/country-resource-stats/data.json",
+  "query/request-body": "",
+  "query/units": "{}"
+}

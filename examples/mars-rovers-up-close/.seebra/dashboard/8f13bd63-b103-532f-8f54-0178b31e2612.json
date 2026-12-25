@@ -1,4 +1,5 @@
 {
+  "buttons": [],
   "dashboard/id": "8f13bd63-b103-532f-8f54-0178b31e2612",
   "datas": [
     ["data/id", "b666c326-15b9-50b1-a13b-5e46af073f99"],
@@ -8,12 +9,14 @@
   ],
   "datasources": [],
   "description": "NASA's Mars rovers side by side and to scale in 3D: Sojourner (1997), Spirit and Opportunity (2004), Curiosity (2012) and Perseverance (2021). Hover a dot for a camera, instrument, solar panel, RTG, antenna or computer: what it does, its mass and power where a source states them, and a link to the source. Beside it, mass and power across the generations (a hundred times heavier, seven times the power) and where the watts go (MOXIE and Ingenuity drew more than the MMRTG makes). Caveats: shapes are simplified and positions approximate, not NASA's models; figures are from Wikipedia's rover and instrument pages; empty mass or power means no stated figure. Next: the raw images example shows what the cameras see today.",
+  "fits": [],
   "graphs": [
     ["graph/id", "451e50e3-202a-5e33-bb15-6ee842934ce2"],
     ["graph/id", "2919ca57-06e1-5723-bf40-438c3f51a894"],
     ["graph/id", "24ee7ba3-d9f2-53f6-922a-11d45f5a902a"]
   ],
   "grids": [],
+  "models": [],
   "name": "Mars rovers up close",
   "parameters": [],
   "queries": [],

@@ -1,0 +1,10 @@
+{
+  "data/id": "ad96f0c0-78cd-5370-bec0-da2e327309ed",
+  "data/name": "Net interest against the largest outlays, per fiscal year data",
+  "data/node": {
+    "node/x": 1150,
+    "node/y": 1040
+  },
+  "data/parent": ["transformation/id", "4da1edc9-23f6-5318-b67f-8a1210211acf"],
+  "data/type": "json"
+}

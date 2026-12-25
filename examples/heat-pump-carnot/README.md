@@ -6,18 +6,7 @@ A year of metered COP from four houses with the same heat pump (heatpumpmonitor.
 
 Category: Tech
 
-## Sources
-
-- HeatpumpMonitor.org (OpenEnergyMonitor): <https://heatpumpmonitor.org>
-
 ## Steps
-
-Queries:
-
-- [System 802, Cheshire (underfloor + radiators): daily stats, Nov 2025 – Oct 2026](.seebra/query/1c137472-8dc0-53eb-baf6-0414bd5f8788.json)
-- [System 254, Angus (radiators): daily stats, Nov 2025 – Oct 2026](.seebra/query/00658aad-16f5-52b4-a0e0-a7f75b37df0b.json)
-- [System 357, Newcastle (radiators): daily stats, Nov 2025 – Oct 2026](.seebra/query/688de3c0-476f-5528-9b51-9b61a93feea7.json)
-- [System 700, London (radiators): daily stats, Nov 2025 – Oct 2026](.seebra/query/3834fb55-22db-59ff-a235-a9d8b9f5078e.json)
 
 Transformations:
 
@@ -45,7 +34,16 @@ Tables:
 
 Studies:
 
-- [Does a smaller lift give a higher COP?](.seebra/study/a267a05e-1309-5bf0-99d7-cc982aca6338.json)
+- [Does a smaller lift give a higher COP?](.seebra/study/e28426ce-590e-556c-86da-33fad7f8c086.json)
+
+## Data
+
+Board files: curated data kept with the board, not live. The rows load from these files (in the app from `https://cdn.seebra.io/explore/examples/heat-pump-carnot/data/…`); no API is called and nothing is refetched. Each row's `source` field, where it has one, cites where that row came from.
+
+- [data/system-254-daily-2025-11-to-2026-10.csv](data/system-254-daily-2025-11-to-2026-10.csv) (18 KB), the data node *System 254, Angus (radiators): daily stats, Nov 2025 – Oct 2026*: Daily space-heating stats of HeatpumpMonitor.org system 254 (OpenEnergyMonitor), 1 Nov 2025 – 31 Oct 2026: heat and electricity in kWh, mean flow, return, outside and room temperatures in °C. Saved on 2026-12-13 from [heatpumpmonitor.org/system/stats/daily?id=254&start=17619552…](https://heatpumpmonitor.org/system/stats/daily?id=254&start=1761955200&end=1793491200&fields=timestamp%2Cspace_heat_kwh%2Cspace_elec_kwh%2Cspace_flowT_mean%2Cspace_returnT_mean%2Cspace_outsideT_mean%2Cspace_roomT_mean); the year is closed, so the snapshot equals the live answer. The system's page: [heatpumpmonitor.org/system/view?id=254](https://heatpumpmonitor.org/system/view?id=254). Summer days without space heating are empty.
+- [data/system-357-daily-2025-11-to-2026-10.csv](data/system-357-daily-2025-11-to-2026-10.csv) (16 KB), the data node *System 357, Newcastle (radiators): daily stats, Nov 2025 – Oct 2026*: Daily space-heating stats of HeatpumpMonitor.org system 357 (OpenEnergyMonitor), 1 Nov 2025 – 31 Oct 2026: heat and electricity in kWh, mean flow, return, outside and room temperatures in °C. Saved on 2026-12-13 from [heatpumpmonitor.org/system/stats/daily?id=357&start=17619552…](https://heatpumpmonitor.org/system/stats/daily?id=357&start=1761955200&end=1793491200&fields=timestamp%2Cspace_heat_kwh%2Cspace_elec_kwh%2Cspace_flowT_mean%2Cspace_returnT_mean%2Cspace_outsideT_mean%2Cspace_roomT_mean); the year is closed, so the snapshot equals the live answer. The system's page: [heatpumpmonitor.org/system/view?id=357](https://heatpumpmonitor.org/system/view?id=357). Summer days without space heating are empty.
+- [data/system-700-daily-2025-11-to-2026-10.csv](data/system-700-daily-2025-11-to-2026-10.csv) (16 KB), the data node *System 700, London (radiators): daily stats, Nov 2025 – Oct 2026*: Daily space-heating stats of HeatpumpMonitor.org system 700 (OpenEnergyMonitor), 1 Nov 2025 – 31 Oct 2026: heat and electricity in kWh, mean flow, return, outside and room temperatures in °C. Saved on 2026-12-13 from [heatpumpmonitor.org/system/stats/daily?id=700&start=17619552…](https://heatpumpmonitor.org/system/stats/daily?id=700&start=1761955200&end=1793491200&fields=timestamp%2Cspace_heat_kwh%2Cspace_elec_kwh%2Cspace_flowT_mean%2Cspace_returnT_mean%2Cspace_outsideT_mean%2Cspace_roomT_mean); the year is closed, so the snapshot equals the live answer. The system's page: [heatpumpmonitor.org/system/view?id=700](https://heatpumpmonitor.org/system/view?id=700). Summer days without space heating are empty.
+- [data/system-802-daily-2025-11-to-2026-10.csv](data/system-802-daily-2025-11-to-2026-10.csv) (15 KB), the data node *System 802, Cheshire (underfloor + radiators): daily stats, Nov 2025 – Oct 2026*: Daily space-heating stats of HeatpumpMonitor.org system 802 (OpenEnergyMonitor), 1 Nov 2025 – 31 Oct 2026: heat and electricity in kWh, mean flow, return, outside and room temperatures in °C. Saved on 2026-12-13 from [heatpumpmonitor.org/system/stats/daily?id=802&start=17619552…](https://heatpumpmonitor.org/system/stats/daily?id=802&start=1761955200&end=1793491200&fields=timestamp%2Cspace_heat_kwh%2Cspace_elec_kwh%2Cspace_flowT_mean%2Cspace_returnT_mean%2Cspace_outsideT_mean%2Cspace_roomT_mean); the year is closed, so the snapshot equals the live answer. The system's page: [heatpumpmonitor.org/system/view?id=802](https://heatpumpmonitor.org/system/view?id=802). Summer days without space heating are empty.
 
 ## This folder
 

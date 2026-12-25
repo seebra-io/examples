@@ -1,4 +1,5 @@
 {
+  "buttons": [],
   "dashboard/id": "43400526-73a7-57aa-86af-e8905469a718",
   "datas": [
     ["data/id", "87d1a0d0-756c-53ff-8707-6d2ebabd5654"],
@@ -19,11 +20,13 @@
     ["datasource/id", "78011275-8349-57b5-97c4-e5810f24db90"]
   ],
   "description": "Benson et al. 2016 (PLOS Biology, doi:10.1371/journal.pbio.1002359) counted non-marine tetrapod genera and species through the Mesozoic (their Figure 1) and found no long-term trend unless the first Triassic bin is left out, and near-zero net diversification after sampling correction. This board rebuilds Figure 1B–C live from today's Paleobiology Database, fits the paper's Poisson trend lines, adds shareholder quorum subsampling, sets the paper's numbers beside today's and checks the claim in a study. Click a bin for the records behind it. Next: Is the diversity curve just sampling? (Dinosaurs through time.)",
+  "fits": [],
   "graphs": [
     ["graph/id", "d0419f8e-f116-5b94-9f41-87f70e8d30ee"],
     ["graph/id", "3171f1ca-cde8-5df1-9570-1d85e6ea63c0"]
   ],
   "grids": [],
+  "models": [],
   "name": "Reproduce Figure 1: near-stasis in Mesozoic tetrapods",
   "parameters": [],
   "queries": [

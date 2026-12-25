@@ -1,0 +1,21 @@
+{
+  "transformation/content": {
+    "$file": "transforms/interest-per-month-and-over-the-trailing-12.polars.py"
+  },
+  "transformation/data-child": ["data/id", "88645586-c122-59d5-8dc0-ff25429c69de"],
+  "transformation/dynamic?": true,
+  "transformation/environment": "runtime",
+  "transformation/id": "e7210e53-48b7-5248-8f2c-3e20649d9ef2",
+  "transformation/inputs": [
+    ["data/id", "c44e1925-391d-5197-8c9c-baa7ff82170b"]
+  ],
+  "transformation/language": "polars",
+  "transformation/name": "Interest per month and over the trailing 12 months, with the effective rate",
+  "transformation/name?": true,
+  "transformation/node": {
+    "node/x": 1000,
+    "node/y": 800
+  },
+  "transformation/parent": ["data/id", "ec9cd0cb-95e1-56f8-a2af-eafad6537080"],
+  "transformation/units": "{}"
+}

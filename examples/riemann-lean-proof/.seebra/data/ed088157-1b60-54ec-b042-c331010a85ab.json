@@ -1,0 +1,10 @@
+{
+  "data/id": "ed088157-1b60-54ec-b042-c331010a85ab",
+  "data/name": "Zeros: Odlyzko's, ours to t = 1000, the count and the gaps data",
+  "data/node": {
+    "node/x": 1150,
+    "node/y": 320
+  },
+  "data/parent": ["transformation/id", "7839f0c0-3126-5961-96b7-243498cfbedc"],
+  "data/type": "json"
+}

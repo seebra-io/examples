@@ -1,0 +1,12 @@
+{
+  "data/id": "a098f5e8-ebc2-5860-bb30-597b2b54ae4e",
+  "data/name": "Every compound, its boiling point and its source",
+  "data/node": {
+    "node/created": 9,
+    "node/x": 690,
+    "node/y": 800
+  },
+  "data/parent": ["transformation/id", "df1af9f5-2784-50e1-80a1-1624d0d937af"],
+  "data/presentation?": true,
+  "data/type": "json"
+}

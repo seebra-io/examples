@@ -1,0 +1,10 @@
+{
+  "data/id": "9b5f465c-7c41-5b8c-b6cd-e4b79bbf8f98",
+  "data/name": "RV wobble K per method (0.2-dex bins), transit and RV data",
+  "data/node": {
+    "node/x": 1610,
+    "node/y": 800
+  },
+  "data/parent": ["transformation/id", "2d860f89-cea8-5d82-8e4b-c81a67c0fc54"],
+  "data/type": "json"
+}

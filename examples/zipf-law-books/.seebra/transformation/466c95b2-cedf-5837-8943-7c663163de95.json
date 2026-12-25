@@ -1,0 +1,19 @@
+{
+  "transformation/content": {
+    "$file": "transforms/title-author-language-from-each-book-s-header.polars.py"
+  },
+  "transformation/data-child": ["data/id", "862be55d-087b-5c82-9215-491055f8e6cf"],
+  "transformation/dynamic?": true,
+  "transformation/environment": "runtime",
+  "transformation/id": "466c95b2-cedf-5837-8943-7c663163de95",
+  "transformation/inputs": [],
+  "transformation/language": "polars",
+  "transformation/name": "Title, author, language from each book's header",
+  "transformation/name?": true,
+  "transformation/node": {
+    "node/x": 1460,
+    "node/y": 80
+  },
+  "transformation/parent": ["data/id", "abb3cb24-4ff3-5edf-9d1d-e1d5bed12379"],
+  "transformation/units": "{}"
+}

@@ -1,0 +1,12 @@
+{
+  "data/id": "1518d598-08c6-51c4-8f61-1785f46c879a",
+  "data/name": "Every country: addresses, ASNs, IPv6 holders and users",
+  "data/node": {
+    "node/created": 7,
+    "node/x": 690,
+    "node/y": 1760
+  },
+  "data/parent": ["transformation/id", "ac1c8bab-461d-5194-aa67-5a48df504edf"],
+  "data/presentation?": true,
+  "data/type": "json"
+}

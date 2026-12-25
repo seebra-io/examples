@@ -1,0 +1,10 @@
+{
+  "data/id": "4f1c078b-2dba-520c-9b0c-e1de8e328b25",
+  "data/name": "Routed prefixes and ASNs in {{cc}}, weekly data",
+  "data/node": {
+    "node/x": 1150,
+    "node/y": 320
+  },
+  "data/parent": ["transformation/id", "f51a65d6-e45e-58ff-8438-9075e87cc38d"],
+  "data/type": "json"
+}

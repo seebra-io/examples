@@ -1,0 +1,10 @@
+{
+  "data/id": "d1800398-7d8b-5798-94f0-a25251112711",
+  "data/name": "IPv4 and IPv6 delegations per year, long data",
+  "data/node": {
+    "node/x": 690,
+    "node/y": 1520
+  },
+  "data/parent": ["transformation/id", "9a019905-c829-5af9-a6e6-ae1efa785f51"],
+  "data/type": "json"
+}

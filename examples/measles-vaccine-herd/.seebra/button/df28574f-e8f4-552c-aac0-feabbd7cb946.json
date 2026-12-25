@@ -1,0 +1,15 @@
+{
+  "button/action": "",
+  "button/flipped?": false,
+  "button/id": "df28574f-e8f4-552c-aac0-feabbd7cb946",
+  "button/kind": "select",
+  "button/name": "Country",
+  "button/node": {
+    "node/x": 540,
+    "node/y": 80
+  },
+  "button/options": "Romania\nDemocratic Republic of the Congo\nKazakhstan\nYemen\nUkraine\nPhilippines\nMadagascar\nBrazil\nAfghanistan\nNigeria\nEthiopia\nIraq\nIndonesia\nKyrgyzstan\nAzerbaijan\nIndia\nPakistan\nUzbekistan\nViet Nam\nRussian Federation\nMexico\nCanada\nMorocco\nSomalia\nUnited States of America\nUnited Kingdom of Great Britain and Northern Ireland\nFrance\nItaly\nGermany\nSweden\nIsrael\nNew Zealand\nSamoa\nNiger\nChad\nAngola",
+  "button/param": "country",
+  "button/presentation?": true,
+  "button/value": ""
+}

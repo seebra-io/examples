@@ -1,0 +1,10 @@
+{
+  "data/id": "0755a347-6ece-5bcc-8a32-4cc25ed6c836",
+  "data/name": "Stockholders' equity, every US filer, at {{quarter}} data",
+  "data/node": {
+    "node/x": 820,
+    "node/y": 320
+  },
+  "data/parent": ["query/id", "798c5bdb-b87b-5e3a-a883-ba584724ed48"],
+  "data/type": "json"
+}

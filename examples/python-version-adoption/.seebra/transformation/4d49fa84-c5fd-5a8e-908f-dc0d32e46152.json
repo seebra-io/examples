@@ -1,0 +1,21 @@
+{
+  "transformation/content": {
+    "$file": "transforms/19-packages-share-and-status-per-python-version.polars.py"
+  },
+  "transformation/data-child": ["data/id", "9d70b810-1669-5cfe-af23-da6e22f0ce16"],
+  "transformation/dynamic?": true,
+  "transformation/environment": "runtime",
+  "transformation/id": "4d49fa84-c5fd-5a8e-908f-dc0d32e46152",
+  "transformation/inputs": [
+    ["data/id", "f3dba164-409b-597c-95a6-666813332eb6"]
+  ],
+  "transformation/language": "polars",
+  "transformation/name": "19 packages: share and status per Python version",
+  "transformation/name?": true,
+  "transformation/node": {
+    "node/x": 540,
+    "node/y": 800
+  },
+  "transformation/parent": ["data/id", "5e1fe436-06f3-576f-bb2f-58d328ee875b"],
+  "transformation/units": "{\"share_pc\":\"%\"}"
+}

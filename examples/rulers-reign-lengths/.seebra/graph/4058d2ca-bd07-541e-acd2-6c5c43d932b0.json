@@ -1,0 +1,18 @@
+{
+  "graph/caption": "side",
+  "graph/content": {
+    "$file": "graphs/how-reigns-ended.js"
+  },
+  "graph/description": "Each office's reigns by **how they ended**. A reign ended with the ruler's death when Wikidata's death date falls within 0.1 year (about five weeks) of the reign's end; the manner of death (P1196: homicide, capital punishment, death in battle, ...) then says whether the ruler was **killed in office**.\n\n**44% of Roman emperors** (35 of 80) were killed in office, and 9 more after losing the throne. Emperors of China: 15% (53 of 362); Scotland 17%, England 16%. Popes 1.5%, Denmark 1.5%. Japan stands out in blue: 54 of 94 historical emperors **abdicated**, many to rule on as retired emperors (*insei*).\n\n**Hover** a segment for the count.\n\n*Be aware:* grey is 'died in office, manner not recorded' (475 reigns): most Popes and Chinese emperors have no manner of death in Wikidata, so the red bars are lower bounds.",
+  "graph/dynamic?": false,
+  "graph/id": "4058d2ca-bd07-541e-acd2-6c5c43d932b0",
+  "graph/inputs": [],
+  "graph/language": "javascript",
+  "graph/name": "How reigns ended",
+  "graph/node": {
+    "node/created": 3,
+    "node/x": 1920,
+    "node/y": 320
+  },
+  "graph/parent": ["data/id", "49c0b8ff-bbe5-5c97-a709-971b6070a21f"]
+}

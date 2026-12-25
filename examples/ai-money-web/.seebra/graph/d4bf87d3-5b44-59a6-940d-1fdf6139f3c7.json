@@ -1,0 +1,18 @@
+{
+  "graph/caption": "side",
+  "graph/content": {
+    "$file": "graphs/building-out-of-cash-flow-or-beyond-it.js"
+  },
+  "graph/description": "**Capital expenditure against operating cash flow**, last twelve months from the filings. Blue dot: cash the business makes; diamond: what it spends on data centres and equipment. **Red** where capex exceeds operating cash flow: the gap is borrowed or raised.\n\n**Read it:** CoreWeave spends ~3.8× its operating cash flow, Oracle ~1.6× and Amazon ~1.3×; Meta, Alphabet and Microsoft still fund their build-out from cash flow; Nvidia, which sells the chips, spends 6% of its cash flow on capex.\n\n**Caveat:** capex here is cash paid for property and equipment; finance leases (large at Microsoft) come on top, and 2026 guidance (Amazon ~$220B, Alphabet ~$200B, Microsoft ~$170B, Meta ~$140B) is higher still. **Hover** for the figures.",
+  "graph/dynamic?": false,
+  "graph/id": "d4bf87d3-5b44-59a6-940d-1fdf6139f3c7",
+  "graph/inputs": [],
+  "graph/language": "javascript",
+  "graph/name": "Building out of cash flow, or beyond it",
+  "graph/node": {
+    "node/created": 6,
+    "node/x": 1000,
+    "node/y": 1040
+  },
+  "graph/parent": ["data/id", "a2b1e0d7-22dc-505c-a563-ce7330cba2c5"]
+}

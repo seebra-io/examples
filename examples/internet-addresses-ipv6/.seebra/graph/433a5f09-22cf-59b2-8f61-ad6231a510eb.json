@@ -1,0 +1,20 @@
+{
+  "graph/caption": "side",
+  "graph/content": {
+    "$file": "graphs/ipv6-users-in-cc-against-the-world.js"
+  },
+  "graph/description": "**Share of users who reach IPv6** in the chosen country (blue, read live from APNIC Labs, weekly, 30-day smoothing; dashed: those who prefer it) against the **world** (grey, 42% in December 2026, from 1% in late 2013). Sweden lags its neighbours and the world: **44%** capable and 33% preferring IPv6 over the last 30 days, where France is at 86%, Germany 73% and the US 69%.\n\n**Caveat:** a browser measurement from ads: it says whether the user's network and device reach IPv6, not how much traffic flows over it; Cloudflare Radar and Google publish traffic shares that differ by several points. **Next:** APNIC's [per-country pages](https://stats.labs.apnic.net/ipv6) list each country's networks with their IPv6 share: the ones holding it back.",
+  "graph/dynamic?": false,
+  "graph/id": "433a5f09-22cf-59b2-8f61-ad6231a510eb",
+  "graph/inputs": [
+    ["data/id", "7a087002-0631-533f-b156-a8be0118bf81"]
+  ],
+  "graph/language": "javascript",
+  "graph/name": "IPv6 users in {{cc}} against the world",
+  "graph/node": {
+    "node/created": 6,
+    "node/x": 1460,
+    "node/y": 320
+  },
+  "graph/parent": ["data/id", "15907adf-4377-5ac8-bb68-5c8efefd0b5b"]
+}

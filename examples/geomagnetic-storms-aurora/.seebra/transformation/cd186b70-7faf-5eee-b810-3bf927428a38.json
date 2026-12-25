@@ -1,0 +1,19 @@
+{
+  "transformation/content": {
+    "$file": "transforms/the-oval-in-2-cells-aurora-pct.polars.py"
+  },
+  "transformation/data-child": ["data/id", "9cab7cc8-1bed-50fb-ab09-e92be2d1f268"],
+  "transformation/dynamic?": true,
+  "transformation/environment": "runtime",
+  "transformation/id": "cd186b70-7faf-5eee-b810-3bf927428a38",
+  "transformation/inputs": [],
+  "transformation/language": "polars",
+  "transformation/name": "The oval in 2° cells (≥ {{aurora_pct}}%)",
+  "transformation/name?": true,
+  "transformation/node": {
+    "node/x": 1460,
+    "node/y": 320
+  },
+  "transformation/parent": ["data/id", "a98297c8-e2c4-5042-adb1-36f85baa79e8"],
+  "transformation/units": "{}"
+}

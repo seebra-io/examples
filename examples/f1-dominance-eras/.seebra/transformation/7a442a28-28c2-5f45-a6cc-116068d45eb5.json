@@ -1,0 +1,21 @@
+{
+  "transformation/content": {
+    "$file": "transforms/season-the-champion-s-share-of-the-points-and.sql"
+  },
+  "transformation/data-child": ["data/id", "0d1beb89-299f-5dbf-8f9c-3978263624e8"],
+  "transformation/dynamic?": true,
+  "transformation/environment": "runtime",
+  "transformation/id": "7a442a28-28c2-5f45-a6cc-116068d45eb5",
+  "transformation/inputs": [
+    ["data/id", "e4000070-3ef0-5e7b-ac19-683b00beb786"]
+  ],
+  "transformation/language": "sql",
+  "transformation/name": "{{season}}: the champion's share of the points, and the Herfindahl index of points",
+  "transformation/name?": true,
+  "transformation/node": {
+    "node/x": 1460,
+    "node/y": 560
+  },
+  "transformation/parent": ["data/id", "259fd4fa-e55c-5c53-83fb-9ac4087f0a14"],
+  "transformation/units": "{\"leader_share_pct\":\"%\"}"
+}

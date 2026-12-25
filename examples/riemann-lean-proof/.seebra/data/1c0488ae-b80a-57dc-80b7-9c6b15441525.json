@@ -1,0 +1,10 @@
+{
+  "data/id": "1c0488ae-b80a-57dc-80b7-9c6b15441525",
+  "data/name": "Zeros number 10²¹ + 1 to 10²¹ + 10⁴ data",
+  "data/node": {
+    "node/x": 820,
+    "node/y": 320
+  },
+  "data/parent": ["query/id", "0c66d483-06be-5f7d-9a37-81443bf29de3"],
+  "data/type": "json"
+}

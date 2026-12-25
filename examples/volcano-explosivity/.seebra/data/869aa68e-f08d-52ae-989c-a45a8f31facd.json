@@ -1,0 +1,12 @@
+{
+  "data/id": "869aa68e-f08d-52ae-989c-a45a8f31facd",
+  "data/name": "Eruptions per VEI: counts, rates per century and tephra",
+  "data/node": {
+    "node/created": 7,
+    "node/x": 1610,
+    "node/y": 80
+  },
+  "data/parent": ["transformation/id", "4c2e8fd5-45f5-56fb-9c0e-6932bfe0d22d"],
+  "data/presentation?": true,
+  "data/type": "json"
+}

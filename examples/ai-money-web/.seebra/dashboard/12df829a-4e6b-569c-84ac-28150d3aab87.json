@@ -1,0 +1,57 @@
+{
+  "buttons": [],
+  "dashboard/id": "12df829a-4e6b-569c-84ac-28150d3aab87",
+  "datas": [
+    ["data/id", "9718f13e-4f11-52e4-abab-f7d8150b2088"],
+    ["data/id", "5778e2c7-6bc6-5e24-a02e-700bdd345b9b"],
+    ["data/id", "618ebae0-666b-50d9-b6c9-b077ee437468"],
+    ["data/id", "0755a347-6ece-5bcc-8a32-4cc25ed6c836"],
+    ["data/id", "8aa7e59b-ef3c-5f95-a1f7-b521e5d198dc"],
+    ["data/id", "bd39e61f-a985-5861-9c69-4c69f9c22475"],
+    ["data/id", "0fd26678-0fe9-53df-99e1-f38b7bff91ae"],
+    ["data/id", "5709cbfb-765a-52e1-9770-a0bfc28ae93e"],
+    ["data/id", "a2b1e0d7-22dc-505c-a563-ce7330cba2c5"],
+    ["data/id", "19f130ab-d221-5dec-92a7-5c1c92c586d7"],
+    ["data/id", "058573d0-1405-55dc-ba15-7c89a5ac2c3c"]
+  ],
+  "datasources": [
+    ["datasource/id", "42d978d9-3998-5c0c-9185-7afb959bf7ef"]
+  ],
+  "description": "Question: how tied together are the AI companies' finances: who buys from whom, who funds whom, how much they owe, and can the revenue pay for it? Data: 64 deals between 25 companies and financiers (contracts, investments, chip orders, vendor financing, guarantees, warrants, debt), curated from filings and press reports as of 28 November 2026 with a source per deal; the latest balance sheets from the filings; liabilities, equity, assets and backlog read live from SEC's XBRL frames for any quarter-end; the labs' own figures (OpenAI from investor reports, Anthropic from its S-1); and published estimates of the revenue the build-out needs. Steps: a network of every deal and a payer × payee matrix; round trips, where money flows both ways; leverage (debt and liabilities against equity); backlog in years of revenue; capex against operating cash flow; the labs' commitments against their revenue; the revenue gap, with depreciation at a useful life you choose. Aha: almost every large arrow runs to or from OpenAI and Anthropic, whose ~$115B of annual revenue stands behind more than $1.5T of commitments; suppliers fund their own customers (Broadcom lends Anthropic $42B to pay Broadcom's rent; AMD gives OpenAI and Meta warrants for up to ~10% of AMD each); Oracle and CoreWeave have sold 9 and 13 years of their revenue ahead and borrow to deliver it, while Microsoft, Alphabet and Meta still build from cash flow. Caveats: many headline amounts are ceilings, options, letters of intent or press reports (line styles show which); leases and off-balance-sheet SPVs aren't in debt; definitions of run-rate and backlog differ; the revenue estimates differ in scope. Next: hover any company or deal and click through to its source; change the quarter to compare SEC's figures a year earlier; drill down into any filing from the balance-sheet table.",
+  "fits": [],
+  "graphs": [
+    ["graph/id", "b266ea21-6f7f-5f66-be53-77d6539d35b6"],
+    ["graph/id", "1f7dee8b-7e29-5d64-8790-156b1461e6cf"],
+    ["graph/id", "8dad000b-df06-5858-b97f-1adf2d9c0a5a"],
+    ["graph/id", "7408b47a-ae25-5d63-b823-7645da021e85"],
+    ["graph/id", "c1c74ef1-7e5e-5db7-83f8-bee760ff0b1d"],
+    ["graph/id", "d4bf87d3-5b44-59a6-940d-1fdf6139f3c7"],
+    ["graph/id", "edd0720e-c617-5d3b-82bc-de2454a399be"],
+    ["graph/id", "17d919b6-5d9c-589f-af94-ab7b7f21171d"]
+  ],
+  "grids": [],
+  "models": [],
+  "name": "Who owes whom in AI: deals, debt and the revenue gap",
+  "parameters": [
+    ["data/id", "9718f13e-4f11-52e4-abab-f7d8150b2088"]
+  ],
+  "queries": [
+    ["query/id", "1bc4a40e-4c10-5800-8f54-8c41ac05af36"],
+    ["query/id", "798c5bdb-b87b-5e3a-a883-ba584724ed48"],
+    ["query/id", "80d1c4ca-075a-55e2-a8a6-99c3f1eb8387"],
+    ["query/id", "102de15f-7532-5f5f-b4c3-5fb1d9a6493b"]
+  ],
+  "studies": [],
+  "tables": [],
+  "texts": [
+    ["text/id", "9ff63a50-bab3-5af9-a146-3a4d8d4d26e0"]
+  ],
+  "timers": [],
+  "transformations": [
+    ["transformation/id", "7767ecc9-939b-5fa6-8763-22a12a39c9d4"],
+    ["transformation/id", "241fd7ba-b898-5fdd-a8f9-1d0259b0df6d"],
+    ["transformation/id", "dcdab751-bbed-5fe2-8a43-b4ef439af5fd"],
+    ["transformation/id", "9ce82251-9ee5-5882-9cce-45195604d1f9"],
+    ["transformation/id", "b0b96cf2-c5fe-527f-84d9-55118b929611"]
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "data/id": "05072c34-cd98-54a7-b698-2706e1941862",
+  "data/name": "Median equivalised net income, national currency (ilc_di03, EU-SILC), since {{since}} data",
+  "data/node": {
+    "node/x": 820,
+    "node/y": 560
+  },
+  "data/parent": ["query/id", "8f28e096-b390-5784-9746-9b3e86668eba"],
+  "data/type": "json"
+}

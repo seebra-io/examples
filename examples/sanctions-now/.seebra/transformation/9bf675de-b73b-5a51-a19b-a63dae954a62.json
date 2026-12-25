@@ -1,0 +1,19 @@
+{
+  "transformation/content": {
+    "$file": "transforms/ofac-s-latest-update-who-was-added-changed-or.js"
+  },
+  "transformation/data-child": ["data/id", "37369cab-b4f8-5841-8a89-8ee47a3c50f6"],
+  "transformation/dynamic?": true,
+  "transformation/environment": "js-web-worker",
+  "transformation/id": "9bf675de-b73b-5a51-a19b-a63dae954a62",
+  "transformation/inputs": [],
+  "transformation/language": "javascript",
+  "transformation/name": "OFAC's latest update: who was added, changed or removed",
+  "transformation/name?": true,
+  "transformation/node": {
+    "node/x": 1000,
+    "node/y": 80
+  },
+  "transformation/parent": ["data/id", "8e67f55e-6cd1-5688-a836-65ac2a7c749b"],
+  "transformation/units": "{}"
+}

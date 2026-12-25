@@ -1,0 +1,18 @@
+{
+  "graph/caption": "side",
+  "graph/content": {
+    "$file": "graphs/decaying-satellites-height-against-fall-rate.js"
+  },
+  "graph/description": "**Satellites on their way down.** With the default decay line at 330 km, 144 Starlink satellites are below it and falling, at a median 3.4 km a day; 16 are below 250 km. The lowest, STARLINK-1302 (launched 2020), was at 170 km, losing 37 km a day: days from re-entry. The rate is $\\dot a = -\\tfrac{2}{3}\\,(a/n)\\,\\dot n$ from the element set's mean-motion derivative (CelesTrak's MEAN_MOTION_DOT is $\\dot n/2$). Most decaying satellites come from 2020–2022 launches (117 of 144); 2024–2026 satellites below 440 km with a falling mean motion (rising) are new ones climbing to their shells.\n\n**Caveat:** $\\dot n$ is a fit over the last tracking arc and jumps with manoeuvres and solar activity; it is not a re-entry forecast. Change **decay_km** in Parameters (e.g. 300 or 380). **Next:** watch the query daily and track one cohort to re-entry; Space-Track's decay messages and CelesTrak's SATCAT DECAY date confirm it.",
+  "graph/dynamic?": false,
+  "graph/id": "b497dbc7-3ead-57a9-b747-accc2a04c994",
+  "graph/inputs": [],
+  "graph/language": "javascript",
+  "graph/name": "Decaying satellites: height against fall rate",
+  "graph/node": {
+    "node/created": 3,
+    "node/x": 2380,
+    "node/y": 560
+  },
+  "graph/parent": ["data/id", "8ae47b26-dc09-5aa5-b44f-74cde913cd8d"]
+}

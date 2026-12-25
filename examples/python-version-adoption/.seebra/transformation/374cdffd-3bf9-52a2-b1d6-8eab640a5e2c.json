@@ -1,0 +1,19 @@
+{
+  "transformation/content": {
+    "$file": "transforms/pkg-the-newest-releases-day-by-day.polars.py"
+  },
+  "transformation/data-child": ["data/id", "4ccb4bce-c20c-52bc-a8a4-ad853335dcf3"],
+  "transformation/dynamic?": true,
+  "transformation/environment": "runtime",
+  "transformation/id": "374cdffd-3bf9-52a2-b1d6-8eab640a5e2c",
+  "transformation/inputs": [],
+  "transformation/language": "polars",
+  "transformation/name": "{{pkg}}: the newest releases, day by day",
+  "transformation/name?": true,
+  "transformation/node": {
+    "node/x": 1460,
+    "node/y": 560
+  },
+  "transformation/parent": ["data/id", "20e0ea93-da1d-5180-a4c1-fbce17f1e176"],
+  "transformation/units": "{\"share_pc\":\"%\",\"days_since_release\":\"d\"}"
+}

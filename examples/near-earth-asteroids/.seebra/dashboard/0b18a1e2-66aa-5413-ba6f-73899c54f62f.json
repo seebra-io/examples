@@ -1,4 +1,5 @@
 {
+  "buttons": [],
   "dashboard/id": "0b18a1e2-66aa-5413-ba6f-73899c54f62f",
   "datas": [
     ["data/id", "f66fabdb-039b-51db-9d8f-4ef9fc458a24"],
@@ -11,11 +12,13 @@
     ["datasource/id", "45a37cc0-f072-5fb6-9225-f30399a8fc4d"]
   ],
   "description": "NASA's NeoWs feed (JPL data) of near-Earth asteroids making their closest approach in the coming seven days: miss distance in lunar distances, estimated size and speed, and which are potentially hazardous (hover a dot for its record, click for its JPL page). Statistics: sizes span two orders of magnitude, so they are binned on a log scale, where the median and the geometric mean (the mean of the logs) describe a typical asteroid and the ordinary mean is pulled up by the few big ones. Sizes are modelled from brightness with an assumed albedo (min to max is a factor of about 2.2), small asteroids are only found when they pass close, and a week is a few dozen objects. Uses NASA's shared DEMO_KEY (30 requests an hour); put your own key in for more.",
+  "fits": [],
   "graphs": [
     ["graph/id", "88111908-b5ba-58ba-981e-13c57029c0a1"],
     ["graph/id", "72dff261-ed1c-5da3-b298-bb6e732c2caf"]
   ],
   "grids": [],
+  "models": [],
   "name": "Asteroids passing Earth this week",
   "parameters": [],
   "queries": [

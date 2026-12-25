@@ -2,33 +2,36 @@
  "visuals": [
   {
    "n": 1,
-   "file": "1.03e1c27e82a1e186c3aca518da88b4ee.svg",
+   "file": "1.e74539f7f0b2387bd8b551d34078024e.svg",
    "kind": "svg",
    "static": true,
-   "at": "2026-11-18T14:40:55.132Z",
+   "at": "2026-12-25T12:02:48.690Z",
    "title": "Start here",
    "width": 1000,
-   "height": 500
+   "height": 500,
+   "bundle": "1.03b9868d0d3bf8a2cdb38c24144ab6f5.json"
   },
   {
    "n": 3,
-   "file": "3.a8632ea51fc0c5edfa49b587eb7c877b.svg",
+   "file": "3.a079ea53e9e5f9127a317bde71f60dc0.svg",
    "kind": "svg",
    "static": true,
-   "at": "2026-11-18T14:40:55.132Z",
+   "at": "2026-12-25T12:02:48.690Z",
    "title": "What's next, and how sure (hover a mission)",
    "width": 1000,
-   "height": 500
+   "height": 500,
+   "bundle": "3.6b42d26048c6a1455402c9b19f868540.json"
   },
   {
    "n": 4,
-   "file": "4.e0745c44e2ea32abc53375d1a19c7dd6.svg",
+   "file": "4.98cd29eb90e4570d9a1e10db5d5f7529.svg",
    "kind": "svg",
    "static": true,
-   "at": "2026-11-18T14:40:55.132Z",
+   "at": "2026-12-25T12:02:48.690Z",
    "title": "How far the dates have slipped",
    "width": 1000,
-   "height": 500
+   "height": 500,
+   "bundle": "4.75b05e2334dcdbe14af29b8575c3374d.json"
   }
  ]
 }

@@ -1,0 +1,18 @@
+{
+  "graph/caption": "side",
+  "graph/content": {
+    "$file": "graphs/the-climb-is-accelerating-growth-per-year-and.js"
+  },
+  "graph/description": "**Annual growth** (this year's mean minus last year's, ppm/yr): bars for Mauna Loa, grey dots for the global marine average, steps for each decade's mean. Mauna Loa's growth rose from 0.86 ppm/yr in the 1960s to 1.22 (1970s), 1.64 (1980s), 1.53 (1990s), 1.91 (2000s), 2.40 (2010s) and 2.62 in 2020–2025: three times the 1960s. The fastest years are El Niño years: 2024 (+3.52), 2016 (+3.40) and 1998 (+2.96); the dip to 0.84 and 0.67 ppm/yr in 1992–1993 followed the Pinatubo eruption. The global average tracks Mauna Loa within a few tenths.\n\n$$\\text{growth}_y = \\overline{\\text{CO}_2}_{\\,y} - \\overline{\\text{CO}_2}_{\\,y-1}$$\n\n**Caveat:** NOAA's [official growth rates](https://gml.noaa.gov/ccgg/trends/gr.html) are December-to-January differences of the trend and differ by a few tenths in single years; one ppm is about 2.1 Gt of carbon in the air, not emissions (about half of emissions stays airborne).\n\n**Next:** expand to emissions (Global Carbon Budget) for the airborne fraction, or to ENSO for the wobble.",
+  "graph/dynamic?": false,
+  "graph/id": "c00ddbb8-e6c2-5cf5-b0e0-c8956bdf7140",
+  "graph/inputs": [],
+  "graph/language": "javascript",
+  "graph/name": "The climb is accelerating: growth per year and per decade",
+  "graph/node": {
+    "node/created": 2,
+    "node/x": 2380,
+    "node/y": 800
+  },
+  "graph/parent": ["data/id", "6fdbe78e-b575-562c-936c-b8ffa49cd9c0"]
+}

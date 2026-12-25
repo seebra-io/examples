@@ -1,0 +1,18 @@
+{
+  "graph/caption": "side",
+  "graph/content": {
+    "$file": "graphs/seven-days-of-checking-every-run-by-tool-and.js"
+  },
+  "graph/description": "**Every check on the verification pages**, as a bar from start to finish (UTC; a tick where only the finish is known). The original's 61.6 GB export took Lean's own kernel 48 hours (82.6 GiB) and its paranoid mode 72 hours; the short editions pass the same battery in hours.\n\nThe checkers are independent programs: Lean's kernel (default and paranoid), **nanoda** (Rust), **lean4lean** (a kernel written and partly verified in Lean), **con-leche** and **con-ron**; the **comparator** checks that the proved statement is exactly the one in the challenge file, which imports only Mathlib.\n\n**Red outline:** the readable edition's second paranoid run did not finish: lean4lean needed 332 GB on a 128 GB machine (all other stages accepted; the run on the 1.5 TB machine passed). **Click** a bar for its log. **Caveat:** checks say the kernels accept the proof from Lean's three standard axioms, not that anyone has read it.",
+  "graph/dynamic?": false,
+  "graph/id": "877f8789-cc02-5c95-a33c-e3f1da6ade16",
+  "graph/inputs": [],
+  "graph/language": "javascript",
+  "graph/name": "Seven days of checking: every run, by tool and machine",
+  "graph/node": {
+    "node/created": 2,
+    "node/x": 1000,
+    "node/y": 1040
+  },
+  "graph/parent": ["data/id", "0e94b246-8e8b-50e5-a10d-82a65bbc4cf5"]
+}

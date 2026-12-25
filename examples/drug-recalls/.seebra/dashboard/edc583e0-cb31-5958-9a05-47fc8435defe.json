@@ -1,4 +1,5 @@
 {
+  "buttons": [],
   "dashboard/id": "edc583e0-cb31-5958-9a05-47fc8435defe",
   "datas": [
     ["data/id", "1dcb21c8-6095-5cf4-8931-86ff90bdbf88"],
@@ -12,11 +13,13 @@
     ["datasource/id", "a32ef27f-9c3e-51e9-a973-4aa7b31099cb"]
   ],
   "description": "The 100 most recently reported drug recalls in openFDA's enforcement reports: which firms, how serious (Class I: may cause serious harm or death; II: temporary or reversible harm; III: unlikely to harm) and why. A count needs an exposure: all recalls per route of administration are divided by the products listed per route in the NDC directory, with a 95% Poisson interval, so a route with many products doesn't look riskier just for being big. A firm's count has no such denominator here. Reports are weekly; openFDA data are not for medical decisions.",
+  "fits": [],
   "graphs": [
     ["graph/id", "4bad04da-de88-5230-bc92-bf966badb055"],
     ["graph/id", "10971506-4bb1-577e-9224-f9048d82e8ad"]
   ],
   "grids": [],
+  "models": [],
   "name": "US drug recalls",
   "parameters": [],
   "queries": [

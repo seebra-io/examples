@@ -1,0 +1,10 @@
+{
+  "data/id": "1560bd07-87b0-5d1f-bb63-0521400cc996",
+  "data/name": "Each opening's share of the games in each band, and its tilt toward strong players data",
+  "data/node": {
+    "node/x": 690,
+    "node/y": 1520
+  },
+  "data/parent": ["transformation/id", "9a7b371d-d835-55e5-96b0-4e1a808b16db"],
+  "data/type": "json"
+}

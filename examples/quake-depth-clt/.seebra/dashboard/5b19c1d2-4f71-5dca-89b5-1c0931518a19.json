@@ -1,4 +1,5 @@
 {
+  "buttons": [],
   "dashboard/id": "5b19c1d2-4f71-5dca-89b5-1c0931518a19",
   "datas": [
     ["data/id", "d8958a5c-8849-5113-9aa4-8ee473b441d4"],
@@ -12,11 +13,13 @@
     ["datasource/id", "f2a7ddaf-e008-56ea-8694-3b4766d36ae1"]
   ],
   "description": "Depths of the past month's M2.5+ earthquakes from the USGS feed: a strongly skewed population (most are shallow, a few are hundreds of kilometres deep). Statistics idea: the central limit theorem. 500 random samples of n = 1, 5, 30 and 100 quakes are drawn (with replacement, by a deterministic pseudo-random generator in Polars), and their standardised means approach the normal curve while their spread shrinks as σ/√n and their skewness as γ/√n. Caveats: the population is this month's feed, not all quakes (it over-represents well-monitored networks), and aftershock clusters make the quakes themselves dependent; resampling makes the draws independent.",
+  "fits": [],
   "graphs": [
     ["graph/id", "8d192682-6a13-5611-b585-e53f0e2370ae"],
     ["graph/id", "bd5dbe49-bcd6-58c8-9e9f-de6fad445081"]
   ],
   "grids": [],
+  "models": [],
   "name": "Central limit theorem: earthquake depths",
   "parameters": [],
   "queries": [

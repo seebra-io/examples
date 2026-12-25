@@ -1,0 +1,19 @@
+{
+  "transformation/content": {
+    "$file": "transforms/about-sources-how-to-watch-caveats.js"
+  },
+  "transformation/data-child": ["data/id", "e3eeaf83-a0c9-5caa-9299-4847792cb432"],
+  "transformation/dynamic?": true,
+  "transformation/environment": "js-web-worker",
+  "transformation/id": "f24b0c6f-238f-5552-ac9b-9f48dbc6ab06",
+  "transformation/inputs": [],
+  "transformation/language": "javascript",
+  "transformation/name": "About, sources, how to watch, caveats",
+  "transformation/name?": true,
+  "transformation/node": {
+    "node/x": 540,
+    "node/y": 1040
+  },
+  "transformation/parent": ["data/id", "af15f9b0-5b17-5cc8-9fb0-120d02698cf6"],
+  "transformation/units": "{}"
+}

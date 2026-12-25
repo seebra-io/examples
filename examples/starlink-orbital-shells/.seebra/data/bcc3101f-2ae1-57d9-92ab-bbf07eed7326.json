@@ -1,0 +1,10 @@
+{
+  "data/id": "bcc3101f-2ae1-57d9-92ab-bbf07eed7326",
+  "data/name": "OneWeb: current element sets data",
+  "data/node": {
+    "node/x": 820,
+    "node/y": 320
+  },
+  "data/parent": ["query/id", "0f61df10-12b3-5c38-b88f-ea6a8c7064b6"],
+  "data/type": "json"
+}

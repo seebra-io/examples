@@ -1,0 +1,63 @@
+{
+  "buttons": [
+    ["button/id", "830d7525-5549-58fd-a0bc-e06c0f2b73d5"]
+  ],
+  "dashboard/id": "2d26d9c7-5c34-59c8-ab8f-019f8b88ab3b",
+  "datas": [
+    ["data/id", "0d7c2153-3ae8-5165-a30b-b05e772fe8cc"],
+    ["data/id", "715df6ad-7b21-53f5-8606-80d1499afb12"],
+    ["data/id", "a3810a84-3598-5b05-b27d-af59a0ad2241"],
+    ["data/id", "e8f94c19-a350-56a1-9e28-359f7c98e6ec"],
+    ["data/id", "fa935633-da81-5201-8ce3-50494eef0973"],
+    ["data/id", "749c4b4c-3732-5de5-8e5d-61c7077f7d6f"],
+    ["data/id", "a021310b-480b-5f68-b515-ceb9337cbd08"],
+    ["data/id", "1560bd07-87b0-5d1f-bb63-0521400cc996"],
+    ["data/id", "56ec20f2-4963-5fd0-8444-44e118e3beed"],
+    ["data/id", "ad74fb1c-b9d5-53b7-9ee9-06caae281c1b"],
+    ["data/id", "adc33906-1708-584b-93e3-f99a843092fd"],
+    ["data/id", "df6f2f08-1058-5938-a3e1-28f83389e76e"],
+    ["data/id", "4ccc1b23-44ab-5333-bc28-da96bd0afab2"],
+    ["data/id", "3f166dc8-4ef6-5963-bc8c-2616d5a8a1cc"],
+    ["data/id", "53b61b2d-cd40-59f6-b91a-461fdf9a1268"]
+  ],
+  "datasources": [
+    ["datasource/id", "6bd8f9e0-fcc7-504f-8034-3fb1199bf6af"]
+  ],
+  "description": "Question: do openings work differently at different ratings, and do strong players draw more? Data: 255,673 rated Lichess blitz games from 1 November 2026 (the Lichess open database, CC0; kept with the board), by rating band and opening family, and the Lichess masters explorer (classical over-the-board games, read live). Findings: draws are 3.3% of blitz games at 1200–1399 and 7.7% at 2400+, but 49% of masters' games; White's score stays near 52% at every level; the Sicilian is 4.6% of the games at 800–999 and 18.3% at 2400+, and Black does slightly better with it than average below 1600; White's gambits (King's, Danish, Blackmar-Diemer) score up to 56.5% for White in club bands and fall from 5% of the games to 2% at 2200+; masters moved from the Sicilian (47% of 1.e4 replies before 2000, 43% since 2015) to 1...e5 (19% to 30%). Pick an opening in the dropdown (or click the heatmap); `since` sets the masters' years. Caveats: one day of blitz; Lichess ratings aren't FIDE ratings; masters play classical chess, a different game; openings are named by Lichess's classification of the first moves. Next: Lichess's own explorer (with a token) for rapid and classical online games; deeper positions in the masters explorer (play=e2e4,c7c5,...).",
+  "fits": [],
+  "graphs": [
+    ["graph/id", "2abbcf40-8a6e-5900-843d-c4d5efec6c03"],
+    ["graph/id", "2d2f897b-15c6-544c-a7fb-88aeb4cfb757"],
+    ["graph/id", "4fec8efd-60e3-50e5-b583-e43afe0cb485"],
+    ["graph/id", "659c3d00-0c75-55e7-8f70-46bdbd8933dc"],
+    ["graph/id", "6cdfde84-7f4f-5ba4-9186-050f2f5e1997"],
+    ["graph/id", "db66445e-ddee-5589-8a38-28d3f5ca364f"]
+  ],
+  "grids": [],
+  "models": [],
+  "name": "Chess openings by rating: what works at 1200, 1600 and 2400",
+  "parameters": [
+    ["data/id", "0d7c2153-3ae8-5165-a30b-b05e772fe8cc"]
+  ],
+  "queries": [
+    ["query/id", "8a6821b7-9e3a-5b92-875a-0b42aa9cb2b7"],
+    ["query/id", "eba67cb9-0608-5f01-a36b-4417f5435092"],
+    ["query/id", "bb1b4ed4-dda5-562b-b220-9fd4e5f86633"]
+  ],
+  "studies": [],
+  "tables": [],
+  "texts": [],
+  "timers": [],
+  "transformations": [
+    ["transformation/id", "05061d6e-a115-546a-bb72-37bad44cedf5"],
+    ["transformation/id", "32520dd0-8528-5278-a8aa-4365659069cc"],
+    ["transformation/id", "9a7b371d-d835-55e5-96b0-4e1a808b16db"],
+    ["transformation/id", "3e7845e5-658f-5b35-a157-eb238bd5c7b5"],
+    ["transformation/id", "97a7db1d-848a-5631-a909-1b8d875b3d58"],
+    ["transformation/id", "d29e4d4d-d712-5386-8255-c4c263e479fc"],
+    ["transformation/id", "44cf0418-fd68-5796-a449-75535a7c8d94"],
+    ["transformation/id", "ece25168-7430-5122-931f-710c25e20202"],
+    ["transformation/id", "81c1eafb-237e-5d6e-8c93-df285c488d83"],
+    ["transformation/id", "99655695-49c4-50ae-b012-2a8cb7502d49"]
+  ]
+}

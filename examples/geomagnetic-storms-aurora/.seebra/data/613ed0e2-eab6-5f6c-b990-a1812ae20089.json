@@ -1,0 +1,10 @@
+{
+  "data/id": "613ed0e2-eab6-5f6c-b990-a1812ae20089",
+  "data/name": "ACE interplanetary magnetic field, hourly, 30 days (MAG) data",
+  "data/node": {
+    "node/x": 820,
+    "node/y": 800
+  },
+  "data/parent": ["query/id", "c3ba84fc-c34d-5141-a4d2-48fa36d43de8"],
+  "data/type": "json"
+}

@@ -1,0 +1,10 @@
+{
+  "data/id": "d02d8c64-7371-5ef2-887e-7f877868f1ad",
+  "data/name": "Each year's minimum and maximum and their dates data",
+  "data/node": {
+    "node/x": 2070,
+    "node/y": 80
+  },
+  "data/parent": ["transformation/id", "a9a9b324-8bfe-56fb-b704-8df0eb21da30"],
+  "data/type": "json"
+}

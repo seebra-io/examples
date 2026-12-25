@@ -1,0 +1,21 @@
+{
+  "transformation/content": {
+    "$file": "transforms/power-law-fit-over-vei-vei-lo-vei-hi-and.polars.py"
+  },
+  "transformation/data-child": ["data/id", "b5cec45d-31d5-5ee9-8635-edf5f82971ee"],
+  "transformation/dynamic?": true,
+  "transformation/environment": "runtime",
+  "transformation/id": "1509a9d9-04f4-5c5a-8b9e-2abd511a2061",
+  "transformation/inputs": [
+    ["data/id", "cadd3aa2-5beb-58cb-baf0-b66101dc7b8e"]
+  ],
+  "transformation/language": "polars",
+  "transformation/name": "Power-law fit over VEI {{vei_lo}}–{{vei_hi}} and recurrence",
+  "transformation/name?": true,
+  "transformation/node": {
+    "node/x": 1920,
+    "node/y": 80
+  },
+  "transformation/parent": ["data/id", "869aa68e-f08d-52ae-989c-a45a8f31facd"],
+  "transformation/units": "{}"
+}

@@ -1,0 +1,21 @@
+{
+  "transformation/content": {
+    "$file": "transforms/fitted-curves.sql"
+  },
+  "transformation/data-child": ["data/id", "94b33997-a3c8-5da7-8c92-187a5d4e7b88"],
+  "transformation/dynamic?": true,
+  "transformation/environment": "runtime",
+  "transformation/id": "d7746d03-2a69-581e-9aca-346cea3d1852",
+  "transformation/inputs": [
+    ["data/id", "de15b777-bcbf-5265-a226-61e283f70e98"]
+  ],
+  "transformation/language": "sql",
+  "transformation/name": "Fitted curves",
+  "transformation/name?": true,
+  "transformation/node": {
+    "node/x": 1460,
+    "node/y": 560
+  },
+  "transformation/parent": ["data/id", "8227b272-4463-50d5-b1ee-8e196849ca31"],
+  "transformation/units": "{}"
+}

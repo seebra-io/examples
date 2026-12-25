@@ -1,0 +1,12 @@
+{
+  "data/id": "68d7ccca-3218-5076-a019-901b85958ef7",
+  "data/name": "Interest per fiscal year and the effective rate",
+  "data/node": {
+    "node/created": 6,
+    "node/x": 1610,
+    "node/y": 320
+  },
+  "data/parent": ["transformation/id", "37696829-157e-543f-b9be-6fa3cacb0d6e"],
+  "data/presentation?": true,
+  "data/type": "json"
+}

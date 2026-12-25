@@ -1,0 +1,18 @@
+{
+  "graph/caption": "side",
+  "graph/content": {
+    "$file": "graphs/who-pays-whom-64-deals-between-ai-companies.js"
+  },
+  "graph/description": "**Every deal as an arrow from payer to payee**: width by the headline amount, colour by kind, line style by how sure it is (solid firm, dashed *up to* or conditional, dotted press-reported, estimated or a lapsed letter of intent). The labs sit in the middle; hyperscalers, chip makers, neoclouds and financiers around them.\n\n**Read it:** almost every big arrow ends at or starts from OpenAI or Anthropic. OpenAI has signed ~$250B with Azure, ~$300B with Oracle (reported) and $138B with AWS; Anthropic ≥$121B with Google Cloud, ≥$110B with AWS and $161B of TPU leases with Broadcom. Arrows also run *back*: Nvidia, Amazon, Google, Microsoft and Broadcom fund the labs that buy from them.\n\n**Hover** a company to isolate its deals (paid out and received, firm and headline); **hover** an arrow for the deal and **click** it for the source. **Filter** by kind, or *Firm only* to drop ceilings and reports. **Next:** the matrix sums each pair; the round-trip slide picks out the loops.",
+  "graph/dynamic?": false,
+  "graph/id": "b266ea21-6f7f-5f66-be53-77d6539d35b6",
+  "graph/inputs": [],
+  "graph/language": "javascript",
+  "graph/name": "Who pays whom: 64 deals between AI companies",
+  "graph/node": {
+    "node/created": 1,
+    "node/x": 540,
+    "node/y": 2000
+  },
+  "graph/parent": ["data/id", "5778e2c7-6bc6-5e24-a02e-700bdd345b9b"]
+}

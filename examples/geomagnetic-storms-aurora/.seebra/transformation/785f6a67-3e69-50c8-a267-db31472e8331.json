@@ -1,0 +1,21 @@
+{
+  "transformation/content": {
+    "$file": "transforms/lag-correlation-kp-against-the-solar-wind-0-24-h.polars.py"
+  },
+  "transformation/data-child": ["data/id", "1a7dfcac-ac5f-5b91-995a-dc0671cc808b"],
+  "transformation/dynamic?": true,
+  "transformation/environment": "runtime",
+  "transformation/id": "785f6a67-3e69-50c8-a267-db31472e8331",
+  "transformation/inputs": [
+    ["data/id", "7f46490b-2700-56ad-83df-a687e7040c2b"]
+  ],
+  "transformation/language": "polars",
+  "transformation/name": "Lag correlation: Kp against the solar wind 0–24 h earlier",
+  "transformation/name?": true,
+  "transformation/node": {
+    "node/x": 1460,
+    "node/y": 80
+  },
+  "transformation/parent": ["data/id", "0a6f9a81-2cbe-5ae7-8e87-9d62bbd7cdae"],
+  "transformation/units": "{}"
+}

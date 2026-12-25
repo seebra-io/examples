@@ -1,0 +1,10 @@
+{
+  "data/id": "3f166dc8-4ef6-5963-bc8c-2616d5a8a1cc",
+  "data/name": "Each reply to 1.e4 and 1.d4: White's score and draws, club blitz against masters data",
+  "data/node": {
+    "node/x": 1150,
+    "node/y": 560
+  },
+  "data/parent": ["transformation/id", "81c1eafb-237e-5d6e-8c93-df285c488d83"],
+  "data/type": "json"
+}

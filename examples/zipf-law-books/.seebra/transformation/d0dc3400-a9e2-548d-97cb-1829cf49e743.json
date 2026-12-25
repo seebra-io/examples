@@ -1,0 +1,19 @@
+{
+  "transformation/content": {
+    "$file": "transforms/where-each-word-first-appears.polars.py"
+  },
+  "transformation/data-child": ["data/id", "cf981349-70fd-5cb3-b6dd-825f8790122d"],
+  "transformation/dynamic?": true,
+  "transformation/environment": "runtime",
+  "transformation/id": "d0dc3400-a9e2-548d-97cb-1829cf49e743",
+  "transformation/inputs": [],
+  "transformation/language": "polars",
+  "transformation/name": "Where each word first appears",
+  "transformation/name?": true,
+  "transformation/node": {
+    "node/x": 1920,
+    "node/y": 320
+  },
+  "transformation/parent": ["data/id", "5f07fbcf-75d5-5422-93f3-b60e1450c421"],
+  "transformation/units": "{}"
+}

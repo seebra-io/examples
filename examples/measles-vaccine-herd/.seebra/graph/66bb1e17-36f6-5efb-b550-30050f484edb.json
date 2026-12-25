@@ -1,0 +1,18 @@
+{
+  "graph/caption": "side",
+  "graph/content": {
+    "$file": "graphs/country-coverage-and-cases.js"
+  },
+  "graph/description": "**One country at a time.** Pick one in the dropdown (or set the parameter `country`).\n\nRomania is a textbook slide: MCV1 at 97–98% in the early 2000s, then down every few years to **66% in 2024**, the estimated immune share from 95% to **64%**. The outbreaks came in waves as unprotected cohorts built up: 2011–12 (7,450 cases), 2016–19 (9,076 in 2017) and **25,505 in 2024**, 1,339 per million, fifth per head in the world that year (countries over a million people).\n\n**Hover** a year for both doses, the immune estimate, cases and cases per million. **Open** WHO's country page from the slipping slide or the outbreak table.\n\n**Caveat:** a country's reported cases depend on its surveillance; small countries jump from 0 to hundreds. **Drill down:** WHO's subnational coverage on [immunizationdata.who.int](https://immunizationdata.who.int/). **Expand:** compare a neighbour (Moldova, Bulgaria) or a country with the same coverage and no outbreak.",
+  "graph/dynamic?": false,
+  "graph/id": "66bb1e17-36f6-5efb-b550-30050f484edb",
+  "graph/inputs": [],
+  "graph/language": "javascript",
+  "graph/name": "{{country}}: coverage and cases",
+  "graph/node": {
+    "node/created": 3,
+    "node/x": 1920,
+    "node/y": 1280
+  },
+  "graph/parent": ["data/id", "89a3ff07-a57c-581e-a762-be7878132bbc"]
+}

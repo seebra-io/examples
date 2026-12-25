@@ -1,0 +1,18 @@
+{
+  "graph/caption": "side",
+  "graph/content": {
+    "$file": "graphs/the-interest-bill-trailing-12-months.js"
+  },
+  "graph/description": "**Interest accrued over the trailing 12 months** ([Interest Expense on the Public Debt Outstanding](https://fiscaldata.treasury.gov/datasets/interest-expense-debt-outstanding/), summed by the API per category): on debt held by the public it is **$1,098 billion in the 12 months to November 2026**, 3.2 times the $343 billion of the 12 months to March 2021. The effective rate (that interest over month-end debt held by the public) went from **1.56% (March 2021) to 3.32%**.\n\nOn the trust funds' Government Account Series another $307 billion accrued: the Treasury pays that to itself, so it moves money between government accounts rather than out of them. Fiscal year 2026 in total: $1,068 billion on public issues, $1,360 billion with the trust funds (table, last slide).\n\n**Caveat:** accrual basis, so it includes the inflation compensation on TIPS ($12.7 billion in November 2026 alone) and the discount on bills as it is earned; it is larger than the Monthly Treasury Statement's *net interest*, which subtracts interest the government receives. The dataset starts in May 2010, so the first 12-month total is May 2011.\n\n**Next:** drill by security (`expense_type_desc` in the same dataset: bills, notes, bonds, TIPS); expand with receipts (MTS table 9, receipts lines) for interest as a share of revenue.",
+  "graph/dynamic?": false,
+  "graph/id": "69e7a1c1-8600-5b07-b75e-317726798989",
+  "graph/inputs": [],
+  "graph/language": "javascript",
+  "graph/name": "The interest bill: trailing 12 months",
+  "graph/node": {
+    "node/created": 3,
+    "node/x": 1460,
+    "node/y": 1040
+  },
+  "graph/parent": ["data/id", "88645586-c122-59d5-8dc0-ff25429c69de"]
+}

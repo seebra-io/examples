@@ -1,0 +1,18 @@
+{
+  "graph/caption": "side",
+  "graph/content": {
+    "$file": "graphs/the-most-active-volcanoes-since-since.js"
+  },
+  "graph/description": "**The most active volcanoes since `since`**, by confirmed eruptions (each eruption counted once), coloured by the largest VEI among them. Since 1900: **Piton de la Fournaise 102**, Asosan 75, Klyuchevskoy 74, Bezymianny 57 (including the VEI 5 eruption of 1955–56 with its lateral blast), Ruapehu 55, Raung and Karangetang 51.\n\nFrequent eruptions are mostly small: none of the top 25 has a VEI 6, and most top out at VEI 2–3 (Klyuchevskoy, Ambrym, Ulawun and Manam reached 4, Bezymianny 5). Japan, Indonesia, Kamchatka, New Zealand, Vanuatu and Central America dominate the list, as do well-watched volcanoes: a volcano with an observatory next to it has more of its small eruptions counted.\n\n**Hover** for its years and type; **click** for its GVP page. **Caveat:** long, continuous eruptions count as one and fall off the list (Stromboli's since 1934 is one eruption; Yasur's, going on since about 1270, adds none after 1900); counts depend on how GVP splits activity into eruptions. **Next:** drill into one volcano's eruptions (GVP's page), or expand to eruption *durations* (EndDateYear in the same WFS layer).",
+  "graph/dynamic?": false,
+  "graph/id": "e76236f6-7eee-5024-a1c0-ede387c6c337",
+  "graph/inputs": [],
+  "graph/language": "javascript",
+  "graph/name": "The most active volcanoes since {{since}}",
+  "graph/node": {
+    "node/created": 6,
+    "node/x": 1460,
+    "node/y": 1040
+  },
+  "graph/parent": ["data/id", "46b0ff61-97ec-5071-ad63-b1ae48d7f6b6"]
+}

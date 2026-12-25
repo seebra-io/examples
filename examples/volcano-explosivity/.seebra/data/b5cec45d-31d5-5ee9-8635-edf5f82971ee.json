@@ -1,0 +1,12 @@
+{
+  "data/id": "b5cec45d-31d5-5ee9-8635-edf5f82971ee",
+  "data/name": "The power-law fit and recurrence intervals",
+  "data/node": {
+    "node/created": 8,
+    "node/x": 2070,
+    "node/y": 80
+  },
+  "data/parent": ["transformation/id", "1509a9d9-04f4-5c5a-8b9e-2abd511a2061"],
+  "data/presentation?": true,
+  "data/type": "json"
+}

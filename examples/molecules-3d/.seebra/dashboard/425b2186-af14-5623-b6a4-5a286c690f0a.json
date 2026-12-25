@@ -1,4 +1,5 @@
 {
+  "buttons": [],
   "dashboard/id": "425b2186-af14-5623-b6a4-5a286c690f0a",
   "datas": [
     ["data/id", "fa8ca6d4-4e9b-588c-9d5b-2c12888ce4ea"],
@@ -16,12 +17,14 @@
     ["datasource/id", "f274b9da-8e9d-5c1c-b049-bb0da40697d9"]
   ],
   "description": "A small molecule from PubChem (caffeine; change the name in the query's path) as ball and stick from its computed 3D conformer, with its properties; and a protein from the RCSB Protein Data Bank (haemoglobin, 4HHB) as a backbone per chain with its haem groups. Statistics: the bond lengths, computed from the atoms' coordinates, form a distribution per bond kind: bands by kind, double bonds shorter than single ones, and the conjugated ring's C–N bonds spread between the two (a computed conformer with few bonds per kind, not a measurement). Hover atoms, bonds and chains; drag to orbit.",
+  "fits": [],
   "graphs": [
     ["graph/id", "f86b81c4-4f43-544a-bb5e-8050d0dc40ed"],
     ["graph/id", "9f3bc811-1c47-57f6-83c1-2ce8e0ff934e"],
     ["graph/id", "346c25c3-4594-59e4-bada-55b385ac2936"]
   ],
   "grids": [],
+  "models": [],
   "name": "Molecules in 3D",
   "parameters": [],
   "queries": [

@@ -1,4 +1,5 @@
 {
+  "buttons": [],
   "dashboard/id": "ebafe464-baaa-583e-a24c-a7bc9eaf8d4c",
   "datas": [
     ["data/id", "32c6ddae-a164-5787-951a-699da51e9a62"],
@@ -30,12 +31,14 @@
     ["datasource/id", "4e41c75c-f2d4-5d5e-a7bb-0c2383428021"]
   ],
   "description": "Question: who is gaining ground in Ukraine, where are the forces, and what do markets give for a ceasefire, a peace deal or territorial concessions by a given month? The map lays DeepStateMap's areas of control (now, and the line of 1 January 2026 dashed) on GMRT terrain, with its attack directions, the Russian units and airfields it places, and 120 days of its located updates (each a place it reports changing hands). The area step measures the net change in km² since 1 January; the weekly chart counts reported advances by side. The odds chart is the ontology's 'outcome by deadline': each Polymarket 'by ...?' event is a probability curve over its deadlines (a cumulative distribution), so you can read the chance of a ceasefire before a month and year; Manifold adds play-money forecasts; UN News and GDELT the diplomacy. Caveats: DeepStateMap is a Ukrainian volunteer project (sources: its own, the General Staff, geolocated footage); its unit positions are its placements, not verified here, and a quiet sector is unreported rather than unchanged. Market prices are not probabilities (fees, thin trading; hollow dots break the ordering). GDELT allows one request every 5 seconds per address and often refuses (its table then stays empty; UN News doesn't depend on it): rerun it. Terrain is about 7 km per cell.",
+  "fits": [],
   "graphs": [
     ["graph/id", "97879f27-9a66-58dd-85f0-1f96347a4288"],
     ["graph/id", "6617496a-3e53-53e3-93a9-5eb96aaaeedc"],
     ["graph/id", "bb750155-11ea-574d-9c71-246d3b45d1a2"]
   ],
   "grids": [],
+  "models": [],
   "name": "Ukraine: front, forces, odds and diplomacy",
   "ontology": {
     "$file": ".seebra/dashboard/ebafe464-baaa-583e-a24c-a7bc9eaf8d4c.ontology.json",

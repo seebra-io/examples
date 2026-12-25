@@ -1,0 +1,19 @@
+{
+  "transformation/content": {
+    "$file": "transforms/pkg-each-python-version-now-and-five-months-ago.polars.py"
+  },
+  "transformation/data-child": ["data/id", "824c75a8-3261-5cef-a6cc-230afe322c90"],
+  "transformation/dynamic?": true,
+  "transformation/environment": "runtime",
+  "transformation/id": "3aeba817-55bb-5e2f-a756-cf85c5f13b1f",
+  "transformation/inputs": [],
+  "transformation/language": "polars",
+  "transformation/name": "{{pkg}}: each Python version now and five months ago",
+  "transformation/name?": true,
+  "transformation/node": {
+    "node/x": 1460,
+    "node/y": 80
+  },
+  "transformation/parent": ["data/id", "20e0ea93-da1d-5180-a4c1-fbce17f1e176"],
+  "transformation/units": "{\"share_now_pc\":\"%\",\"share_then_pc\":\"%\",\"age_years\":\"a\",\"years_to_eol\":\"a\"}"
+}

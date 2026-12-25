@@ -1,0 +1,19 @@
+{
+  "transformation/content": {
+    "$file": "transforms/guide-curves-for-a-sun-like-star-k-1-and-10-m-s.polars.py"
+  },
+  "transformation/data-child": ["data/id", "c1fd6066-43ba-504d-8778-e0ed11d1220c"],
+  "transformation/dynamic?": true,
+  "transformation/environment": "runtime",
+  "transformation/id": "380bd24e-27f8-59b0-91ac-261f245dd535",
+  "transformation/inputs": [],
+  "transformation/language": "polars",
+  "transformation/name": "Guide curves for a Sun-like star: K = 1 and 10 m/s, transit chance, the valley's centre",
+  "transformation/name?": true,
+  "transformation/node": {
+    "node/x": 1460,
+    "node/y": 320
+  },
+  "transformation/parent": ["data/id", "b73424bd-fd02-5c35-9de0-7e6c635ba542"],
+  "transformation/units": "{}"
+}

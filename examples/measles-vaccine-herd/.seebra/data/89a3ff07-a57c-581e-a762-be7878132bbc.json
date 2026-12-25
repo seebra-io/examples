@@ -1,0 +1,10 @@
+{
+  "data/id": "89a3ff07-a57c-581e-a762-be7878132bbc",
+  "data/name": "The chosen country: {{country}} data",
+  "data/node": {
+    "node/x": 1610,
+    "node/y": 560
+  },
+  "data/parent": ["transformation/id", "87e13e2f-b7b4-599f-973c-5dd4655d1205"],
+  "data/type": "json"
+}

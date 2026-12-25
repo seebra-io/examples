@@ -2,11 +2,14 @@
  "visuals": [
   {
    "n": 2,
-   "file": "2.29f4a0bbd9daf9953afdcc67dc1973f3.glb",
+   "file": "2.ea38d3408cd497949de45bb2d50aa05c.glb",
    "kind": "glb",
    "static": true,
-   "at": "2026-11-18T14:40:16.385Z",
-   "title": "Four Mars missions in 3D (hover one, switch the scale top right)"
+   "at": "2026-12-25T12:02:12.712Z",
+   "title": "Four Mars missions in 3D (hover one, switch the scale top right)",
+   "width": 1000,
+   "height": 500,
+   "poster": "2.2d2ae4adcec5a52b2bc80fa5b88a34eb.webp"
   }
  ]
 }

@@ -1,0 +1,19 @@
+{
+  "query/data-child": ["data/id", "c82bf53f-6883-5870-b865-def0c741e70f"],
+  "query/datasource": ["datasource/id", "9ea298bd-d3bb-589a-a159-4e22c21d5199"],
+  "query/dynamic?": true,
+  "query/format": "",
+  "query/headers": "{}",
+  "query/id": "144f62c4-25fd-509f-abe3-cadb038867e6",
+  "query/key": "",
+  "query/method": "GET",
+  "query/name": "Every confirmed planet: method, facility, period, radius, mass and its provenance (pscomppars)",
+  "query/node": {
+    "node/x": 540,
+    "node/y": 80
+  },
+  "query/params": "{\"query\":\"select pl_name,hostname,discoverymethod,disc_year,disc_facility,pl_orbper,pl_rade,pl_radeerr1,pl_bmasse,pl_bmassprov,st_teff,st_rad,st_mass,sy_dist from pscomppars\",\"format\":\"json\"}",
+  "query/path": "/sync",
+  "query/request-body": "",
+  "query/units": "{}"
+}

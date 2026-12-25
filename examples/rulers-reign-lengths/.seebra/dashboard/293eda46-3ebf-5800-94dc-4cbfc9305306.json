@@ -1,0 +1,57 @@
+{
+  "buttons": [],
+  "dashboard/id": "293eda46-3ebf-5800-94dc-4cbfc9305306",
+  "datas": [
+    ["data/id", "296477c5-c389-52ca-9637-a5131f98c32d"],
+    ["data/id", "4f18d186-1de0-5deb-871e-f667421b33da"],
+    ["data/id", "dd303804-d7ab-5cc2-90b0-2ce95d4c2915"],
+    ["data/id", "4880d9f8-7c6a-5277-8a62-a2a27164edbd"],
+    ["data/id", "c40d1c37-0581-5c38-99ef-460aa94505cf"],
+    ["data/id", "49c0b8ff-bbe5-5c97-a709-971b6070a21f"],
+    ["data/id", "45b91ad6-43ea-5b7c-8ce9-c3077b02c67e"],
+    ["data/id", "3aea02b2-39cb-5c77-90fc-e2af639c6c36"],
+    ["data/id", "9f20e586-c4d9-51cd-8c66-f02fed1bf936"],
+    ["data/id", "7be01236-89f0-582d-a065-91a1ddd776d6"]
+  ],
+  "datasources": [
+    ["datasource/id", "0a9ce9c1-9a0e-5a88-ae88-12ace81b171f"]
+  ],
+  "description": "Question: how long did a monarch reign, and how often did a reign end with the ruler killed? Wikidata's 'position held' statements for thirteen offices (Roman, Byzantine, Chinese, Japanese and Holy Roman emperors, Ottoman sultans, the monarchs of England, Scotland, Sweden, Denmark and France, the Tsars, the Popes) give 1,269 historical reigns with dates, the ruler's birth and death and the manner of death. Polars turns them into reign lengths, Kaplan–Meier survival curves (reigns still running are censored), how each reign ended, and the rate of being killed per year of reign. Roman emperors reigned a median 3.1 years and 44% were killed in office; Danish monarchs reigned 15.8 and one was. The first year is the most dangerous (6.2% per reign-year for Rome, Byzantium and the Ottomans). Caveat: Wikidata records what its editors entered: a reign is a P39 'position held' statement with start and end qualifiers, many dated only to the year (those read 1 January), rulers with two separate reigns get one span from the first start to the last end, co-emperors each count, and offices are modelled unevenly (Western and Eastern Roman emperors overlap; 'Emperor of China' spans every dynasty). Manner of death (P1196) is blank for 57% of reigns, so 'killed' counts are lower bounds. Japan's 28 legendary emperors before 539 are kept in the data but left out of every statistic. Next: drill into one office's timeline (parameter office), split by dynasty, or add offices by their Q-id.",
+  "fits": [],
+  "graphs": [
+    ["graph/id", "c31ac55d-8884-5db7-9541-d6657cb3157c"],
+    ["graph/id", "6118e810-cad6-579c-8455-05f657207c3f"],
+    ["graph/id", "4058d2ca-bd07-541e-acd2-6c5c43d932b0"],
+    ["graph/id", "e5a23e99-2eab-551e-b3a5-d8f4129120a7"],
+    ["graph/id", "f43babaa-77bd-5f5b-a91c-310e3537ebbb"],
+    ["graph/id", "42d7ba6d-9dde-51a6-86f3-e450e8212099"],
+    ["graph/id", "38319aaf-0439-5be7-88fd-582976fd37da"]
+  ],
+  "grids": [],
+  "models": [],
+  "name": "How long a reign lasts, and how it ends",
+  "ontology": {
+    "$file": ".seebra/dashboard/293eda46-3ebf-5800-94dc-4cbfc9305306.ontology.json",
+    "$json": true
+  },
+  "parameters": [
+    ["data/id", "296477c5-c389-52ca-9637-a5131f98c32d"]
+  ],
+  "queries": [
+    ["query/id", "ce41c357-0dff-55de-8eb7-d96977b13b3d"]
+  ],
+  "studies": [],
+  "tables": [],
+  "texts": [],
+  "timers": [],
+  "transformations": [
+    ["transformation/id", "33326d63-5a7b-51b1-aced-4a9a49937cb9"],
+    ["transformation/id", "2a4978ec-833c-54de-9560-c8e3b0ce2577"],
+    ["transformation/id", "73322fbe-3e2f-59e8-a269-6dcc316f69b7"],
+    ["transformation/id", "e54c8fdf-f084-5b5d-8a2e-81f3cd996030"],
+    ["transformation/id", "af5a649c-ed8a-53fe-8d1f-2571f8706630"],
+    ["transformation/id", "38b4fdcf-0c15-54ad-aaa3-900ab7dd3129"],
+    ["transformation/id", "f0514499-1ab2-51eb-9494-735577157f0d"],
+    ["transformation/id", "27c2d7b4-6880-581e-b850-5bbb14ba350a"]
+  ]
+}

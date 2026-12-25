@@ -1,0 +1,19 @@
+{
+  "query/data-child": ["data/id", "edaf4639-97d6-5465-8731-d65b0274ea01"],
+  "query/datasource": ["datasource/id", "46d3a7cf-7d9c-5b83-bfb3-58f1a71d888d"],
+  "query/dynamic?": true,
+  "query/format": "csv",
+  "query/headers": "{}",
+  "query/id": "98180090-8ffa-5781-ad13-d10375241184",
+  "query/key": "",
+  "query/method": "GET",
+  "query/name": "South Pole in-situ monthly CO₂ since 1975 (ppm)",
+  "query/node": {
+    "node/x": 540,
+    "node/y": 800
+  },
+  "query/params": "{}",
+  "query/path": "/co2_spo_surface-insitu_1_ccgg_MonthlyData.txt",
+  "query/request-body": "",
+  "query/units": "{}"
+}

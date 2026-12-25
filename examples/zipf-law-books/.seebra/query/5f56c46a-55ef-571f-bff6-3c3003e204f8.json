@@ -1,0 +1,19 @@
+{
+  "query/data-child": ["data/id", "9870a99c-fa4e-5850-8498-11cc17435f55"],
+  "query/datasource": ["datasource/id", "ba7022c5-2143-5a04-ad95-f7981c07fe4e"],
+  "query/dynamic?": true,
+  "query/format": "text",
+  "query/headers": "{}",
+  "query/id": "5f56c46a-55ef-571f-bff6-3c3003e204f8",
+  "query/key": "",
+  "query/method": "GET",
+  "query/name": "Book 2: plain text of Gutenberg #{{book2}}",
+  "query/node": {
+    "node/x": 540,
+    "node/y": 320
+  },
+  "query/params": "{}",
+  "query/path": "/cache/epub/{{book2}}/pg{{book2}}.txt",
+  "query/request-body": "",
+  "query/units": "{}"
+}

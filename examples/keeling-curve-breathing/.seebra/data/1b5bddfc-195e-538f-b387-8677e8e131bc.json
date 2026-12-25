@@ -1,0 +1,10 @@
+{
+  "data/id": "1b5bddfc-195e-538f-b387-8677e8e131bc",
+  "data/name": "Monthly CO₂ with mid-month time data",
+  "data/node": {
+    "node/x": 1610,
+    "node/y": 80
+  },
+  "data/parent": ["transformation/id", "c7c86326-38f8-5112-98c0-da5127740059"],
+  "data/type": "json"
+}

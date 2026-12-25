@@ -1,0 +1,19 @@
+{
+  "transformation/content": {
+    "$file": "transforms/the-25-most-disturbed-days-since-1932.polars.py"
+  },
+  "transformation/data-child": ["data/id", "de885685-1470-54ae-a57b-485d4dd8cb43"],
+  "transformation/dynamic?": true,
+  "transformation/environment": "runtime",
+  "transformation/id": "de1bf837-b658-50f9-b862-4809a2c18d8d",
+  "transformation/inputs": [],
+  "transformation/language": "polars",
+  "transformation/name": "The 25 most disturbed days since 1932",
+  "transformation/name?": true,
+  "transformation/node": {
+    "node/x": 1000,
+    "node/y": 1040
+  },
+  "transformation/parent": ["data/id", "9a606e17-6b8d-53cb-abc6-0511dfe9750b"],
+  "transformation/units": "{}"
+}

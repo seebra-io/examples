@@ -1,0 +1,10 @@
+{
+  "data/id": "facd6c63-2b91-50cc-b747-7919f4a543bf",
+  "data/name": "Chebyshev's ψ(x) to 10⁷ against Schoenfeld's bound data",
+  "data/node": {
+    "node/x": 690,
+    "node/y": 1760
+  },
+  "data/parent": ["transformation/id", "c02ee8ad-f0a7-5e89-bded-e997d956e2e6"],
+  "data/type": "json"
+}

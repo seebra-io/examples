@@ -1,4 +1,5 @@
 {
+  "buttons": [],
   "dashboard/id": "df83eabe-3714-5768-a887-81101f08200e",
   "datas": [
     ["data/id", "36170991-0450-5e9c-ad88-6aff26eac88d"],
@@ -13,11 +14,13 @@
     ["datasource/id", "9ea7504d-c434-593d-af13-d7fceb5a6878"]
   ],
   "description": "Developing against a REST API: call endpoints, join their answers and check the shape of the data: which fields every record has, which users and posts match in a full join, and the distribution of body lengths with its quantiles before averaging it. Uses JSONPlaceholder as a stand-in (a fixture: every user has exactly 10 posts); point the datasource at http://localhost:<port> and Seebra calls your local API straight from the browser.",
+  "fits": [],
   "graphs": [
     ["graph/id", "2d7f250d-a05a-51c1-a611-1ad0d8b722ef"],
     ["graph/id", "55dc3660-a765-57ec-b2bf-4091630e2677"]
   ],
   "grids": [],
+  "models": [],
   "name": "REST API workbench",
   "parameters": [],
   "queries": [

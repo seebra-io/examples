@@ -1,0 +1,18 @@
+{
+  "graph/caption": "side",
+  "graph/content": {
+    "$file": "graphs/below-the-threshold-now-the-30-largest-falls.js"
+  },
+  "graph/description": "**Who is below the threshold now, and who slipped there.** In the latest year (2025), **135 countries** have an estimated immune share below the band's lower end (91.7% for $R_0 = 12$). **27 of them were at or above it in 2019** (red): among them Moldova (94.0% → 76.6%), Nauru, Albania, Botswana and Georgia (96.0% → 83.2%, 526 cases in 2025). The other 108 were already below.\n\nThe largest falls: Venezuela (87% → 51%), Bosnia and Herzegovina (76% → 45%), Romania (87% → 64%), Sudan (87% → 66%) and Samoa (92% → 74%; 83 deaths in its 2019 epidemic).\n\n**Click** a filled dot for WHO's country page; **hover** for both doses and cases.\n\n**Caveat:** WUENIC revises past years every July, so the 2019 value is today's estimate of 2019; a change of R0 (parameters `r0_low`, `r0_high`) moves the line and the counts. **Next:** sort by cases per million now, or set `base_year` to 2015.",
+  "graph/dynamic?": false,
+  "graph/id": "9b6fc012-a715-5f17-897d-396353a4e310",
+  "graph/inputs": [],
+  "graph/language": "javascript",
+  "graph/name": "Below the threshold now: the 30 largest falls since {{base_year}}",
+  "graph/node": {
+    "node/created": 4,
+    "node/x": 2380,
+    "node/y": 80
+  },
+  "graph/parent": ["data/id", "8e81ce7c-f644-5d7c-b21d-d24715e69943"]
+}

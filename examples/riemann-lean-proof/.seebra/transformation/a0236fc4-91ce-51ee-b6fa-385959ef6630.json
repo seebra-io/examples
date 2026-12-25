@@ -1,0 +1,19 @@
+{
+  "transformation/content": {
+    "$file": "transforms/the-five-theorems.js"
+  },
+  "transformation/data-child": ["data/id", "b5f25e21-9f3b-5abf-a82f-d8303303b3d4"],
+  "transformation/dynamic?": true,
+  "transformation/environment": "js-web-worker",
+  "transformation/id": "a0236fc4-91ce-51ee-b6fa-385959ef6630",
+  "transformation/inputs": [],
+  "transformation/language": "javascript",
+  "transformation/name": "The five theorems",
+  "transformation/name?": true,
+  "transformation/node": {
+    "node/x": 540,
+    "node/y": 1280
+  },
+  "transformation/parent": ["data/id", "1396be3b-9af7-5eda-bef4-a45905584d00"],
+  "transformation/units": "{}"
+}

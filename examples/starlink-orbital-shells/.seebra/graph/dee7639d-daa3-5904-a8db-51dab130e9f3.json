@@ -1,0 +1,18 @@
+{
+  "graph/caption": "side",
+  "graph/content": {
+    "$file": "graphs/retirement-by-launch-year.js"
+  },
+  "graph/description": "**Retirement goes by vintage.** 30% of the 10 satellites left from the 2019 launch and 23% of 2020's 132 are decaying now; 2021 (544 left) and 2022 (1,407) lose 4–5%; from 2023 on it is 0.1–0.7%, mostly early failures. The counts left in orbit tell the same story: 2019–2021 launched far more satellites than remain.\n\n**Caveat:** satellites that already re-entered are gone from the group, so a launch year's share decaying understates how much of it is already gone. **Next:** CelesTrak's SATCAT (`DECAY_DATE`) gives the re-entered ones; group them by launch year for the full survival curve (Kaplan–Meier by cohort).",
+  "graph/dynamic?": false,
+  "graph/id": "dee7639d-daa3-5904-a8db-51dab130e9f3",
+  "graph/inputs": [],
+  "graph/language": "javascript",
+  "graph/name": "Retirement by launch year",
+  "graph/node": {
+    "node/created": 4,
+    "node/x": 2380,
+    "node/y": 800
+  },
+  "graph/parent": ["data/id", "d19038e9-8715-576f-af33-0748391a4fd7"]
+}

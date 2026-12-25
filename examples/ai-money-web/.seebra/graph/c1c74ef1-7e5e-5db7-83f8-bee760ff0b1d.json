@@ -1,0 +1,20 @@
+{
+  "graph/caption": "side",
+  "graph/content": {
+    "$file": "graphs/backlog-years-of-today-s-revenue-already-sold.js"
+  },
+  "graph/description": "**Remaining performance obligations** (contracted revenue not yet recognised) divided by the last twelve months' revenue: how many years of current revenue are booked. Live from SEC's frames at `quarter` where reported, else from the filing.\n\n**Read it:** Oracle has booked ~9 years of its revenue ($664B), CoreWeave ~13 years ($132B): both borrow to build the capacity to deliver it, and much of it is owed by OpenAI (more than half of Oracle's, per Bank of America). Microsoft's $683B is two years, Alphabet's $568B just over one.\n\n**Caveat:** backlog is only as good as the customer's ability to pay; a lab whose revenue disappoints would show up in several of these bars at once. Amazon's figure is AWS's backlog against all of Amazon's revenue. **Hover** for amounts and dates.",
+  "graph/dynamic?": false,
+  "graph/id": "c1c74ef1-7e5e-5db7-83f8-bee760ff0b1d",
+  "graph/inputs": [
+    ["data/id", "bd39e61f-a985-5861-9c69-4c69f9c22475"]
+  ],
+  "graph/language": "javascript",
+  "graph/name": "Backlog: years of today's revenue already sold",
+  "graph/node": {
+    "node/created": 5,
+    "node/x": 1000,
+    "node/y": 800
+  },
+  "graph/parent": ["data/id", "a2b1e0d7-22dc-505c-a563-ce7330cba2c5"]
+}

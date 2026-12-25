@@ -1,0 +1,18 @@
+{
+  "graph/caption": "side",
+  "graph/content": {
+    "$file": "graphs/office-every-reign-on-a-timeline.js"
+  },
+  "graph/description": "**Drill down:** the reigns of one office (parameter `office`; click a step on the survival slide), each a bar from accession to the end of the reign, coloured by how it ended.\n\nFor the Roman emperors, the third-century crisis shows as a dense stack of short bars between 235 and 284: 30 reigns in 50 years, 13 of them ended by the emperor's killing. **Click** a bar to open the ruler's Wikidata page: the reign statement, its sources, family and the people around them.\n\n*Expand:* the same query works for any office with P39 statements: add its Q-id to the `VALUES` list in `q_reigns` (e.g. Q1201066 for the Shogun, Q186354 for Mughal emperors) and a label to `t_reigns`.",
+  "graph/dynamic?": true,
+  "graph/id": "42d7ba6d-9dde-51a6-86f3-e450e8212099",
+  "graph/inputs": [],
+  "graph/language": "javascript",
+  "graph/name": "{{office}}: every reign on a timeline",
+  "graph/node": {
+    "node/created": 6,
+    "node/x": 1920,
+    "node/y": 1040
+  },
+  "graph/parent": ["data/id", "7be01236-89f0-582d-a065-91a1ddd776d6"]
+}

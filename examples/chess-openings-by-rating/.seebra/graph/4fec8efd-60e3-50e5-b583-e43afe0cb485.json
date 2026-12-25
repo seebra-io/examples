@@ -1,0 +1,18 @@
+{
+  "graph/caption": "side",
+  "graph/content": {
+    "$file": "graphs/who-plays-what-each-opening-s-share-of-the-games.js"
+  },
+  "graph/description": "**What you play depends on your rating.** The Sicilian is 4.6% of the games at 800–999 and 18.3% at 2400+; the English Opening rises from 1.3% (below 800) to 7.9%, the Queen's Gambit Declined from 0.7% to 4.0%, the Slav most steeply of all (tilt +2.2). The Scandinavian (7.1% at 800–999, 1.3% at 2400+), the Bishop's Opening and the 'King's Pawn Game' (1.e4 e5 with an odd second move: 10.9% below 800, 0.1% at 2400+, tilt −3.9) are club openings. Rows are ordered by tilt: log₂ of an opening's share among 2000+ players over its share below 1200 (the number on the right; +1 = twice as common among the strong).\n\n**Hover** a cell for its games, share and White's score; **click** a cell to show that opening on the opening slide.\n\n**Caveat:** opening names come from Lichess's classification of the first moves, so 'Queen's Pawn Game' holds the London System and other quiet 1.d4 lines; 31 families with at least 2,500 games are shown (the rest are in 'Other openings').\n\n**Next:** drill into one family's variations by band; expand to rapid and classical online games, where the clock no longer rewards quick, aggressive systems.",
+  "graph/dynamic?": false,
+  "graph/id": "4fec8efd-60e3-50e5-b583-e43afe0cb485",
+  "graph/inputs": [],
+  "graph/language": "javascript",
+  "graph/name": "Who plays what: each opening's share of the games by rating",
+  "graph/node": {
+    "node/created": 3,
+    "node/x": 1000,
+    "node/y": 1520
+  },
+  "graph/parent": ["data/id", "1560bd07-87b0-5d1f-bb63-0521400cc996"]
+}

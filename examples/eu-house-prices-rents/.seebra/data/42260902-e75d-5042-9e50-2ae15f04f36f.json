@@ -1,0 +1,10 @@
+{
+  "data/id": "42260902-e75d-5042-9e50-2ae15f04f36f",
+  "data/name": "Price-to-rent against price-to-income, latest year data",
+  "data/node": {
+    "node/x": 2990,
+    "node/y": 80
+  },
+  "data/parent": ["transformation/id", "04805d1f-1c52-5a5b-aa3f-adf0c8c83222"],
+  "data/type": "json"
+}

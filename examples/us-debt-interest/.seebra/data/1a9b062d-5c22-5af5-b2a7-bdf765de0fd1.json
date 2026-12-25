@@ -1,0 +1,10 @@
+{
+  "data/id": "1a9b062d-5c22-5af5-b2a7-bdf765de0fd1",
+  "data/name": "Marketable debt by kind of security (MSPD table 1), monthly since {{since}} data",
+  "data/node": {
+    "node/x": 820,
+    "node/y": 560
+  },
+  "data/parent": ["query/id", "8e70a981-21b0-5ae2-95b6-26ab8a8bc8ff"],
+  "data/type": "json"
+}

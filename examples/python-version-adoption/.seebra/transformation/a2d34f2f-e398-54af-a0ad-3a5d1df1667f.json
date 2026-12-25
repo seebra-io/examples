@@ -1,0 +1,19 @@
+{
+  "transformation/content": {
+    "$file": "transforms/python-releases-with-their-support-dates.polars.py"
+  },
+  "transformation/data-child": ["data/id", "f3dba164-409b-597c-95a6-666813332eb6"],
+  "transformation/dynamic?": true,
+  "transformation/environment": "runtime",
+  "transformation/id": "a2d34f2f-e398-54af-a0ad-3a5d1df1667f",
+  "transformation/inputs": [],
+  "transformation/language": "polars",
+  "transformation/name": "Python releases with their support dates",
+  "transformation/name?": true,
+  "transformation/node": {
+    "node/x": 1000,
+    "node/y": 80
+  },
+  "transformation/parent": ["data/id", "455270bc-58d3-5810-b210-49e9d7e7b26c"],
+  "transformation/units": "{}"
+}

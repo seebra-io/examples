@@ -1,0 +1,19 @@
+{
+  "transformation/content": {
+    "$file": "transforms/all-five-constellations-per-inclination-and-20.polars.py"
+  },
+  "transformation/data-child": ["data/id", "10628d7f-beb2-5e07-8a05-f26a5cd79091"],
+  "transformation/dynamic?": true,
+  "transformation/environment": "runtime",
+  "transformation/id": "b55ccf10-3f79-5373-b368-ac4b68269aee",
+  "transformation/inputs": [],
+  "transformation/language": "polars",
+  "transformation/name": "All five constellations per inclination and 20-km band",
+  "transformation/name?": true,
+  "transformation/node": {
+    "node/x": 1920,
+    "node/y": 1280
+  },
+  "transformation/parent": ["data/id", "2b8b0123-7dbb-50b2-89a7-23d57dc244b2"],
+  "transformation/units": "{}"
+}

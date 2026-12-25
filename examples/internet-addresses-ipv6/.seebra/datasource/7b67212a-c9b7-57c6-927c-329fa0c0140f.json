@@ -1,0 +1,16 @@
+{
+  "datasource/api-key-key": "api_key",
+  "datasource/auth-type": "none",
+  "datasource/headers": "{}",
+  "datasource/id": "7b67212a-c9b7-57c6-927c-329fa0c0140f",
+  "datasource/name": "APNIC Labs IPv6 measurement",
+  "datasource/node": {
+    "inputs": 1,
+    "node/x": 80,
+    "node/y": 1760,
+    "outputs": 1
+  },
+  "datasource/params": "{}",
+  "datasource/type": "openapi",
+  "datasource/url": "https://data1.labs.apnic.net/v6stats"
+}

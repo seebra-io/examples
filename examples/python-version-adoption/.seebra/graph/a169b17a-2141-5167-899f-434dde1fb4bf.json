@@ -1,0 +1,20 @@
+{
+  "graph/caption": "side",
+  "graph/content": {
+    "$file": "graphs/the-long-tail-19-big-packages-on-end-of-life.js"
+  },
+  "graph/description": "**Downloads by Python version for 19 of PyPI's biggest packages** (30 days to 11 December 2026, kept), sorted by the share on end-of-life Python (red, labelled). **boto3 72%** and awscli 43%: AWS tooling runs on old system Pythons; scikit-learn 36%, pandas 27%, torch 27% and numpy 23%: long-lived data-science environments. The web frameworks have moved: **fastapi 5%**, polars 7%, django 9%, pydantic 10%; django leads on 3.14 (21%).\n\n**Caveat:** one 30-day window; end of life as on 11 December 2026 (3.10 reached it on 1 October). **Next:** click a bar for its pypistats page; join with each package's own `Requires-Python` (the PyPI JSON API) to see who has dropped the old versions.",
+  "graph/dynamic?": false,
+  "graph/id": "a169b17a-2141-5167-899f-434dde1fb4bf",
+  "graph/inputs": [
+    ["data/id", "18a1c779-f135-55e3-ad41-dcb1b269ea97"]
+  ],
+  "graph/language": "javascript",
+  "graph/name": "The long tail: 19 big packages on end-of-life Python",
+  "graph/node": {
+    "node/created": 5,
+    "node/x": 1000,
+    "node/y": 800
+  },
+  "graph/parent": ["data/id", "9d70b810-1669-5cfe-af23-da6e22f0ce16"]
+}

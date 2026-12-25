@@ -1,0 +1,10 @@
+{
+  "data/id": "b3cb8206-e53f-55ae-8b50-1a53e3518ef6",
+  "data/name": "Kelvin per branch, per isomer group data",
+  "data/node": {
+    "node/x": 1610,
+    "node/y": 1040
+  },
+  "data/parent": ["transformation/id", "19287d5b-adb5-5739-b7df-d9e38e343107"],
+  "data/type": "json"
+}

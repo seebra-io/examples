@@ -1,0 +1,13 @@
+{
+  "data/content": "{\"zeros\":\"100\"}",
+  "data/id": "ba5837aa-de18-5893-bb92-86a702844871",
+  "data/name": "Parameters",
+  "data/node": {
+    "node/width": 420,
+    "node/x": 80,
+    "node/y": 80
+  },
+  "data/parameter?": true,
+  "data/render?": true,
+  "data/type": "parameters"
+}

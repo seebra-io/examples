@@ -1,0 +1,19 @@
+{
+  "transformation/content": {
+    "$file": "transforms/per-method-medians-how-many-masses-are-measured.polars.py"
+  },
+  "transformation/data-child": ["data/id", "8535be6f-7125-5786-8db6-d736d83b60ce"],
+  "transformation/dynamic?": true,
+  "transformation/environment": "runtime",
+  "transformation/id": "6070453e-6221-55e8-bf98-d0a9689e720c",
+  "transformation/inputs": [],
+  "transformation/language": "polars",
+  "transformation/name": "Per method: medians, how many masses are measured, share with K < 1 m/s",
+  "transformation/name?": true,
+  "transformation/node": {
+    "node/x": 1460,
+    "node/y": 1040
+  },
+  "transformation/parent": ["data/id", "b73424bd-fd02-5c35-9de0-7e6c635ba542"],
+  "transformation/units": "{}"
+}

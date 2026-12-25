@@ -1,0 +1,10 @@
+{
+  "data/id": "f3dba164-409b-597c-95a6-666813332eb6",
+  "data/name": "Python releases with their support dates data",
+  "data/node": {
+    "node/x": 1150,
+    "node/y": 80
+  },
+  "data/parent": ["transformation/id", "a2d34f2f-e398-54af-a0ad-3a5d1df1667f"],
+  "data/type": "json"
+}

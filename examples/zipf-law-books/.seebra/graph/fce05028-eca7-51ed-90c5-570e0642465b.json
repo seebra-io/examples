@@ -1,0 +1,18 @@
+{
+  "graph/caption": "side",
+  "graph/content": {
+    "$file": "graphs/the-focus-book-s-most-frequent-words.js"
+  },
+  "graph/description": "**Drill down** into one book (parameter `focus`, a Gutenberg id among book1–book5; click a point on the first slide): its 40 most frequent words with the fitted Zipf line's prediction.\n\nIn *Pride and Prejudice* 'the' (4,663 times, 3.6% of the text), 'to', 'of' and 'and' are almost equally common, where Zipf's law wants each rank well below the one before: rank × frequency climbs from 0.036 at rank 1 to 0.136 at rank 10. 'her' at rank 5 and 'she' at 10, above 'it' and 'he', is the book's subject showing through the function words.\n\n**Hover** a bar for its share and rank × frequency.\n\n*Next:* drop the function words (a stop-word list joined in a Polars step) and see whether names and topics still follow the law.",
+  "graph/dynamic?": true,
+  "graph/id": "fce05028-eca7-51ed-90c5-570e0642465b",
+  "graph/inputs": [],
+  "graph/language": "javascript",
+  "graph/name": "The focus book's most frequent words",
+  "graph/node": {
+    "node/created": 5,
+    "node/x": 2840,
+    "node/y": 1040
+  },
+  "graph/parent": ["data/id", "5a9498ee-e5a5-5883-8fe7-da9e8184868a"]
+}

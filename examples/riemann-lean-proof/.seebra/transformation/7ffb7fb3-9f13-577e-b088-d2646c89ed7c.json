@@ -1,0 +1,19 @@
+{
+  "transformation/content": {
+    "$file": "transforms/our-zeros-against-odlyzko-s.js"
+  },
+  "transformation/data-child": ["data/id", "ed5c3c96-7d31-5f65-a7cc-5d91e5070430"],
+  "transformation/dynamic?": true,
+  "transformation/environment": "js-web-worker",
+  "transformation/id": "7ffb7fb3-9f13-577e-b088-d2646c89ed7c",
+  "transformation/inputs": [],
+  "transformation/language": "javascript",
+  "transformation/name": "Our zeros against Odlyzko's",
+  "transformation/name?": true,
+  "transformation/node": {
+    "node/x": 1460,
+    "node/y": 80
+  },
+  "transformation/parent": ["data/id", "ed088157-1b60-54ec-b042-c331010a85ab"],
+  "transformation/units": "{}"
+}

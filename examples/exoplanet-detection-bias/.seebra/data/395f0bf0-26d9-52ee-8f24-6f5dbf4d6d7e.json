@@ -1,0 +1,10 @@
+{
+  "data/id": "395f0bf0-26d9-52ee-8f24-6f5dbf4d6d7e",
+  "data/name": "Precise small transiting planets for the period–radius plane data",
+  "data/node": {
+    "node/x": 1610,
+    "node/y": 1760
+  },
+  "data/parent": ["transformation/id", "effff3f4-3516-5a45-94ef-140d466efc2f"],
+  "data/type": "json"
+}

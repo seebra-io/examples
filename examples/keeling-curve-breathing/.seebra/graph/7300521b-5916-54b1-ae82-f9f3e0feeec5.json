@@ -1,0 +1,18 @@
+{
+  "graph/caption": "side",
+  "graph/content": {
+    "$file": "graphs/the-planet-breathing-at-station-decade-by-decade.js"
+  },
+  "graph/description": "**The mean seasonal cycle per decade** (ppm above or below the local trend) at the station in parameter `station` (default BRW, Utqiaġvik). At Barrow the cycle grew from 14.3 ppm peak to trough in the 1970s to 19.0 ppm in the 2020s, and most of the growth is in the summer drawdown: the August trough deepened from −9.6 to −13.0 ppm while the April peak rose from 4.7 to 6.0. Northern plants take up more each summer and release more each winter. Set `station` to MLO (6.0 → 6.9 ppm by the 2010s, peak in May, trough September/October), GLOBAL (4.1 → 4.7) or SPO (about 1 ppm, peak in September: the south's seasons and the north's cycle arriving late and damped).\n\n**Caveat:** the 1970s and 2020s are part-decades (Barrow from 1975, the 2020s to 2024); each decade's curve averages its complete detrended years.\n\n**Next:** drill down to the timing with NOAA's daily in-situ files (Keeling et al. 1996 found the spring drawdown starting about a week earlier).",
+  "graph/dynamic?": false,
+  "graph/id": "7300521b-5916-54b1-ae82-f9f3e0feeec5",
+  "graph/inputs": [],
+  "graph/language": "javascript",
+  "graph/name": "The planet breathing at {{station}}, decade by decade",
+  "graph/node": {
+    "node/created": 3,
+    "node/x": 2840,
+    "node/y": 560
+  },
+  "graph/parent": ["data/id", "dafa813a-efc4-5cdc-ae8d-47b7868a5ad6"]
+}

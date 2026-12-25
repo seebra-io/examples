@@ -1,0 +1,20 @@
+{
+  "graph/caption": "side",
+  "graph/content": {
+    "$file": "graphs/draws-rise-with-rating-masters-draw-half-their.js"
+  },
+  "graph/description": "**Draws are rare in club blitz and climb slowly with rating; among masters at the board they are half the games.** In 255,673 Lichess blitz games from 1 November 2026 (players within 150 points of each other, no bots), 3.3% were drawn at 1200–1399, 4.0% at 1600–1799, 5.0% at 2000–2199, 6.7% at 2200–2399 and 7.7% at 2400+. Among masters (classical, over the board: the masters database's 929,315 games after 1.e4 and 1.d4 since 2015, read live), 49.4% end drawn. White's score barely moves with rating (51.5–53%): the first-move edge is there at every level, it is the draws that change. Games lost on the clock (orange) are a quarter of all results at every level: in blitz, time is a third result.\n\n**Hover** a point for the band's games, results, White's score and mean rating gap.\n\n**Caveat:** one day of games (1 Nov 2026, from midnight UTC, so Europe's night and America's evening); bands are the mean of both ratings, Lichess ratings run higher than FIDE's; masters play classical chess, so their row compares a different game, not only stronger players.\n\n**Next:** drill into one band's games by time control (3+0 against 5+3) in the Lichess database; expand with Lichess's own explorer (explorer.lichess.ovh/lichess, a token as a stored secret) for rapid and classical online games.",
+  "graph/dynamic?": false,
+  "graph/id": "2abbcf40-8a6e-5900-843d-c4d5efec6c03",
+  "graph/inputs": [
+    ["data/id", "df6f2f08-1058-5938-a3e1-28f83389e76e"]
+  ],
+  "graph/language": "javascript",
+  "graph/name": "Draws rise with rating; masters draw half their games",
+  "graph/node": {
+    "node/created": 1,
+    "node/x": 1000,
+    "node/y": 1040
+  },
+  "graph/parent": ["data/id", "749c4b4c-3732-5de5-8e5d-61c7077f7d6f"]
+}

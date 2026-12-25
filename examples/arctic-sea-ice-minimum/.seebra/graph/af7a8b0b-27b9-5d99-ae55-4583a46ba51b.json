@@ -1,0 +1,18 @@
+{
+  "graph/caption": "side",
+  "graph/content": {
+    "$file": "graphs/every-year-s-ice-arctic-and-antarctic-year-in.js"
+  },
+  "graph/description": "**Sea-ice extent through every year since 1979** (weekly means, million km²), dark blue the recent years, red the year in parameter `year`, black each hemisphere's record-low year (Arctic 2012, Antarctic 2023). The Arctic curves slide down year after year, most at the end of summer: the 1980s minima averaged 7.0 million km², the 2020s 4.4. The Antarctic, which grows from about 2 to 18–19 million km² each year, stayed in one band for 35 years and then dropped out of it in 2016 and again in 2022–2024.\n\nHover for the year, the week and its extent. Source: [NSIDC Sea Ice Index](https://nsidc.org/data/g02135/versions/4), and NSIDC's [Arctic Sea Ice News](https://nsidc.org/arcticseaicenews/) for each season's story.\n\n**Caveat:** extent counts every grid cell with at least 15% ice; a melting, broken pack can keep its extent while losing area and thickness.\n\n**Next:** the minimum and maximum year by year (next slide).",
+  "graph/dynamic?": false,
+  "graph/id": "af7a8b0b-27b9-5d99-ae55-4583a46ba51b",
+  "graph/inputs": [],
+  "graph/language": "javascript",
+  "graph/name": "Every year's ice, Arctic and Antarctic ({{year}} in red)",
+  "graph/node": {
+    "node/created": 1,
+    "node/x": 2380,
+    "node/y": 320
+  },
+  "graph/parent": ["data/id", "bc092d6d-2b63-59f3-9b50-225493015c42"]
+}

@@ -1,0 +1,10 @@
+{
+  "data/id": "f8d3f298-7bf5-52ce-a854-0cf3bf21b5b2",
+  "data/name": "Boiling points on Wikidata for the same CIDs (P2102, with pressure) data",
+  "data/node": {
+    "node/x": 820,
+    "node/y": 560
+  },
+  "data/parent": ["query/id", "221f690a-f0c5-52e5-8cef-b697e4259c4d"],
+  "data/type": "json"
+}

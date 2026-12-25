@@ -1,0 +1,10 @@
+{
+  "data/id": "cb979b44-9876-5286-846b-74d1237f36a9",
+  "data/name": "Book 3: plain text of Gutenberg #{{book3}} data",
+  "data/node": {
+    "node/x": 820,
+    "node/y": 560
+  },
+  "data/parent": ["query/id", "e93c70f1-7738-5345-ab2f-5655f140442f"],
+  "data/type": "json"
+}

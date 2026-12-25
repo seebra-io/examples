@@ -1,0 +1,8 @@
+{
+  "file": {
+    "file/example": "starlink-orbital-shells"
+  },
+  "format": 2,
+  "root": ["dashboard/id", "2aee9acb-3789-5b58-a142-b9c7fa9e1fb9"],
+  "seebra": "board"
+}

@@ -1,0 +1,10 @@
+{
+  "data/id": "2a6d1706-9ea5-5baa-8879-b189ca3aebc4",
+  "data/name": "Three editions, four measures data",
+  "data/node": {
+    "node/x": 690,
+    "node/y": 800
+  },
+  "data/parent": ["transformation/id", "ca02b7d7-6c50-5d53-8e90-389614b8a2ea"],
+  "data/type": "json"
+}

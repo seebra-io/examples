@@ -1,0 +1,13 @@
+{
+  "data/description": "From the same NRO file: per year of the record's date and per RIR, the IPv4 addresses and blocks, IPv6 /48s and blocks and AS numbers delegated. The date is the one in today's file: a block returned and handed out again, or transferred (ARIN dates transfers), carries its new date, so early years show what is still held from them, not all that was ever delegated. 136 legacy AS numbers with no date are left out.",
+  "data/file": {
+    "$file": "data/registry_years.json"
+  },
+  "data/id": "81b1f11f-a5c2-5d70-8d9f-28b053c669d8",
+  "data/name": "Delegations per year and RIR (NRO, 12 Dec 2026)",
+  "data/node": {
+    "node/x": 80,
+    "node/y": 560
+  },
+  "data/type": "application/json"
+}

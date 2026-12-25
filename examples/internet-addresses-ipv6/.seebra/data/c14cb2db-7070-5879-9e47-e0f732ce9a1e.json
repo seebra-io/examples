@@ -1,0 +1,13 @@
+{
+  "data/description": "Counted from the NRO's combined extended delegation file of the five regional internet registries (AFRINIC, APNIC, ARIN, LACNIC, RIPE NCC), https://ftp.ripe.net/pub/stats/ripencc/nro-stats/latest/nro-delegated-stats, generated 12 December 2026 (777,815 records). Per country code (the holder's country as the RIR records it): delegated IPv4 addresses and blocks, IPv6 in /48 units and blocks, AS numbers, and holders: distinct opaque holder ids per RIR that hold IPv4 (holders_v4), IPv6 (holders_v6), both (holders_both), an AS number (holders_asn) or any (holders_any). `rir` is the registry with most of the country's records. Statuses allocated and assigned count; available and reserved don't. The RIRs publish these files openly for statistics; holder ids are opaque hashes and none are kept here. Credit: NRO and the five RIRs.",
+  "data/file": {
+    "$file": "data/registry_countries.json"
+  },
+  "data/id": "c14cb2db-7070-5879-9e47-e0f732ce9a1e",
+  "data/name": "Registry holdings per country (NRO, 12 Dec 2026)",
+  "data/node": {
+    "node/x": 80,
+    "node/y": 320
+  },
+  "data/type": "application/json"
+}

@@ -1,0 +1,10 @@
+{
+  "data/id": "7be01236-89f0-582d-a065-91a1ddd776d6",
+  "data/name": "The chosen office's reigns data",
+  "data/node": {
+    "node/x": 1610,
+    "node/y": 1520
+  },
+  "data/parent": ["transformation/id", "27c2d7b4-6880-581e-b850-5bbb14ba350a"],
+  "data/type": "json"
+}

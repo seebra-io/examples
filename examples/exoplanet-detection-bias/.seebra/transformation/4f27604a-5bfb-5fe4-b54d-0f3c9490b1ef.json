@@ -1,0 +1,19 @@
+{
+  "transformation/content": {
+    "$file": "transforms/small-transiting-planets-per-radius-bin-all-and.polars.py"
+  },
+  "transformation/data-child": ["data/id", "885592e0-7aca-5027-a53d-ff8236a72735"],
+  "transformation/dynamic?": true,
+  "transformation/environment": "runtime",
+  "transformation/id": "4f27604a-5bfb-5fe4-b54d-0f3c9490b1ef",
+  "transformation/inputs": [],
+  "transformation/language": "polars",
+  "transformation/name": "Small transiting planets per radius bin: all, and those with precise radii",
+  "transformation/name?": true,
+  "transformation/node": {
+    "node/x": 1460,
+    "node/y": 1520
+  },
+  "transformation/parent": ["data/id", "b73424bd-fd02-5c35-9de0-7e6c635ba542"],
+  "transformation/units": "{}"
+}

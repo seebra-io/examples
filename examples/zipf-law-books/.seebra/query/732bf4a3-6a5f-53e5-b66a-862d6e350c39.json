@@ -1,0 +1,19 @@
+{
+  "query/data-child": ["data/id", "cb318891-353f-5f78-a6de-8531f444587f"],
+  "query/datasource": ["datasource/id", "ba7022c5-2143-5a04-ad95-f7981c07fe4e"],
+  "query/dynamic?": true,
+  "query/format": "text",
+  "query/headers": "{}",
+  "query/id": "732bf4a3-6a5f-53e5-b66a-862d6e350c39",
+  "query/key": "",
+  "query/method": "GET",
+  "query/name": "Book 4: plain text of Gutenberg #{{book4}}",
+  "query/node": {
+    "node/x": 540,
+    "node/y": 800
+  },
+  "query/params": "{}",
+  "query/path": "/cache/epub/{{book4}}/pg{{book4}}.txt",
+  "query/request-body": "",
+  "query/units": "{}"
+}

@@ -1,0 +1,19 @@
+{
+  "query/data-child": ["data/id", "99f7935b-818a-5783-9708-e0e8e4d23618"],
+  "query/datasource": ["datasource/id", "26cb5ab0-6ef2-575e-9b0b-8c34151fd747"],
+  "query/dynamic?": true,
+  "query/format": "text",
+  "query/headers": "{}",
+  "query/id": "fbd80615-5aa1-5fc6-8f3e-570ba8d2a9ac",
+  "query/key": "",
+  "query/method": "GET",
+  "query/name": "OFAC consolidated non-SDN lists (CONS_PRIM.CSV)",
+  "query/node": {
+    "node/x": 540,
+    "node/y": 560
+  },
+  "query/params": "{}",
+  "query/path": "/api/PublicationPreview/exports/CONS_PRIM.CSV",
+  "query/request-body": "",
+  "query/units": "{}"
+}

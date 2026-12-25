@@ -1,0 +1,58 @@
+{
+  "buttons": [
+    ["button/id", "ad73c29b-3d9a-59b1-92bb-5ff8daa4aa1b"]
+  ],
+  "dashboard/id": "de67e8b6-aead-550b-be37-05be2e3ff4c5",
+  "datas": [
+    ["data/id", "33b9bd3d-36e2-553c-811c-6cc5db4bfa5d"],
+    ["data/id", "b69cbe86-62dd-50e6-8c90-58d83311f330"],
+    ["data/id", "455270bc-58d3-5810-b210-49e9d7e7b26c"],
+    ["data/id", "5e1fe436-06f3-576f-bb2f-58d328ee875b"],
+    ["data/id", "f3dba164-409b-597c-95a6-666813332eb6"],
+    ["data/id", "20e0ea93-da1d-5180-a4c1-fbce17f1e176"],
+    ["data/id", "824c75a8-3261-5cef-a6cc-230afe322c90"],
+    ["data/id", "5e37232f-ae3c-5e69-93e4-073036544689"],
+    ["data/id", "4ccb4bce-c20c-52bc-a8a4-ad853335dcf3"],
+    ["data/id", "5de18e06-b6fc-50e5-8bf8-0962db8ae772"],
+    ["data/id", "9d70b810-1669-5cfe-af23-da6e22f0ce16"],
+    ["data/id", "18a1c779-f135-55e3-ad41-dcb1b269ea97"]
+  ],
+  "datasources": [
+    ["datasource/id", "ce1ae0aa-caba-5a69-8ae6-55eb2acd3530"],
+    ["datasource/id", "4beb6036-9548-5271-88eb-3073fc19603d"]
+  ],
+  "description": "Question: how fast do new Python versions get used, and how many downloads still come from Pythons past their end of life? Data: pypistats.org's daily downloads by Python minor version for the package in the dropdown (180 days, live), endoflife.date's Python release calendar (live), and a 30-day snapshot for 19 of PyPI's biggest packages (12 Dec 2026). Method: Polars and SQL only: weekly shares, each version's share now and five months ago with its monthly growth rate, its age and support status, the newest release's first days, and the share on end-of-life Python per package. Caveat: downloads are installs, mostly CI and containers, not users; pypistats keeps only 180 days.",
+  "fits": [],
+  "graphs": [
+    ["graph/id", "832a2c00-d997-560b-b5a7-8f781ec0564e"],
+    ["graph/id", "2b54973d-a6ef-5280-8f60-f533265a55d4"],
+    ["graph/id", "ce580d8f-d7e0-52e4-91d5-09c8b030632c"],
+    ["graph/id", "a66835d2-9c8b-5ee3-b493-bc30d2ec782a"],
+    ["graph/id", "a169b17a-2141-5167-899f-434dde1fb4bf"],
+    ["graph/id", "84b25bff-14b0-5576-82f1-865737a52bde"]
+  ],
+  "grids": [],
+  "models": [],
+  "name": "Python versions: how fast new releases arrive and how long old ones linger",
+  "parameters": [
+    ["data/id", "33b9bd3d-36e2-553c-811c-6cc5db4bfa5d"]
+  ],
+  "queries": [
+    ["query/id", "3da21aa9-75d1-58c9-916b-65dd167314ee"],
+    ["query/id", "3de52850-64d1-59f9-a242-1558b94d4739"]
+  ],
+  "studies": [],
+  "tables": [],
+  "texts": [],
+  "timers": [],
+  "transformations": [
+    ["transformation/id", "a2d34f2f-e398-54af-a0ad-3a5d1df1667f"],
+    ["transformation/id", "ff4494c6-3444-5f28-93a0-fb0df0821947"],
+    ["transformation/id", "3aeba817-55bb-5e2f-a756-cf85c5f13b1f"],
+    ["transformation/id", "89fc3c9e-a201-504c-b063-d42a54255519"],
+    ["transformation/id", "374cdffd-3bf9-52a2-b1d6-8eab640a5e2c"],
+    ["transformation/id", "3a8cf64b-556c-59d2-8634-9a0d48e3ef88"],
+    ["transformation/id", "4d49fa84-c5fd-5a8e-908f-dc0d32e46152"],
+    ["transformation/id", "22829566-f835-5491-ad06-7de2ba55e58f"]
+  ]
+}

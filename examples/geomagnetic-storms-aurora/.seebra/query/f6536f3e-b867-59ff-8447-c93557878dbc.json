@@ -1,0 +1,19 @@
+{
+  "query/data-child": ["data/id", "3aee32a5-fbe0-58c8-b8d3-ea01da1eec89"],
+  "query/datasource": ["datasource/id", "d94c0ca6-a32f-599c-aa28-04995d023c36"],
+  "query/dynamic?": true,
+  "query/format": "json",
+  "query/headers": "{}",
+  "query/id": "f6536f3e-b867-59ff-8447-c93557878dbc",
+  "query/key": "",
+  "query/method": "GET",
+  "query/name": "GFZ nowcast Kp since {{recent_from}}",
+  "query/node": {
+    "node/x": 540,
+    "node/y": 320
+  },
+  "query/params": "{\"start\":\"{{recent_from}}T00:00:00Z\",\"end\":\"2100-01-01T00:00:00Z\",\"index\":\"Kp\"}",
+  "query/path": "/",
+  "query/request-body": "",
+  "query/units": "{}"
+}

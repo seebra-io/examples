@@ -1,0 +1,20 @@
+{
+  "graph/caption": "side",
+  "graph/content": {
+    "$file": "graphs/the-minimum-s-date-stays-put-freeze-up-comes.js"
+  },
+  "graph/description": "**The day each year's minimum and maximum fell, and freeze-up** (the first day after the minimum with the 5-day extent back at `freeze_at`, default 10 million km²). In the Arctic the minimum stays around 13–15 September (+0.4 ± 0.5 days per decade, not significant) and the maximum around 12 March, but freeze-up moves 6.8 ± 0.6 days later per decade (r = 0.87): about 3 November in the 1980s, 27 November in the 2020s and 4 December in 2026. The open-water season lengthens at its end: the ocean, which absorbed more sunlight in summer, must lose that heat before it can freeze. In the Antarctic neither the minimum (around 24 February) nor freeze-up (back at 10 million km² around late May) has a significant trend.\n\nHover a dot for its date. **Caveat:** freeze-up depends on the threshold; try `freeze_at` = 8 or 12. The dates of the minimum and maximum are those of a 5-day mean on a flat curve, so single years jump by a week or more.\n\n**Next:** drill down to the melt onset from passive-microwave melt data (NSIDC-0105), or by region in NSIDC's regional files.",
+  "graph/dynamic?": false,
+  "graph/id": "c9078910-d660-5529-b95e-0737c6f29657",
+  "graph/inputs": [
+    ["data/id", "87f31165-a961-5acd-94cd-9090445065fd"]
+  ],
+  "graph/language": "javascript",
+  "graph/name": "The minimum's date stays put; freeze-up comes later",
+  "graph/node": {
+    "node/created": 3,
+    "node/x": 2380,
+    "node/y": 800
+  },
+  "graph/parent": ["data/id", "481a277f-1841-5e4f-ab23-176543f6a960"]
+}

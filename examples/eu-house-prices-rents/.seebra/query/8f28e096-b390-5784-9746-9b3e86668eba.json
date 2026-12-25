@@ -1,0 +1,19 @@
+{
+  "query/data-child": ["data/id", "05072c34-cd98-54a7-b698-2706e1941862"],
+  "query/datasource": ["datasource/id", "1edf9564-14d9-58a0-94d4-6ee28a6deefc"],
+  "query/dynamic?": true,
+  "query/format": "",
+  "query/headers": "{}",
+  "query/id": "8f28e096-b390-5784-9746-9b3e86668eba",
+  "query/key": "",
+  "query/method": "GET",
+  "query/name": "Median equivalised net income, national currency (ilc_di03, EU-SILC), since {{since}}",
+  "query/node": {
+    "node/x": 540,
+    "node/y": 560
+  },
+  "query/params": "{\"format\":\"SDMX-CSV\",\"startPeriod\":\"{{since}}\"}",
+  "query/path": "/data/ilc_di03/A.TOTAL.T.MED_EI.NAC.EU27_2020+AT+BE+BG+CY+CZ+DE+DK+EE+ES+FI+FR+HR+HU+IE+IT+LT+LU+LV+MT+NL+PL+PT+RO+SE+SI+SK+NO",
+  "query/request-body": "",
+  "query/units": "{}"
+}

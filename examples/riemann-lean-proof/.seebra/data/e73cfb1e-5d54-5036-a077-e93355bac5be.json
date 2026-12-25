@@ -1,0 +1,10 @@
+{
+  "data/id": "e73cfb1e-5d54-5036-a077-e93355bac5be",
+  "data/name": "The first 100,000 zeros (accurate to 3·10⁻⁹, 1.8 MB) data",
+  "data/node": {
+    "node/x": 820,
+    "node/y": 80
+  },
+  "data/parent": ["query/id", "e696e43a-899c-517d-ad75-e94e5dd99243"],
+  "data/type": "json"
+}

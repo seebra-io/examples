@@ -1,0 +1,8 @@
+{
+  "file": {
+    "file/example": "internet-addresses-ipv6"
+  },
+  "format": 2,
+  "root": ["dashboard/id", "505b736a-f291-5cdc-a9f1-ee2a73fbf8e9"],
+  "seebra": "board"
+}

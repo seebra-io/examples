@@ -1,0 +1,19 @@
+{
+  "transformation/content": {
+    "$file": "transforms/population-per-country-and-year.polars.py"
+  },
+  "transformation/data-child": ["data/id", "7e0d67d4-06db-5b80-853c-c15d25c3fa96"],
+  "transformation/dynamic?": true,
+  "transformation/environment": "runtime",
+  "transformation/id": "57056c54-ccd5-5272-99a3-c5a9957d8f7d",
+  "transformation/inputs": [],
+  "transformation/language": "polars",
+  "transformation/name": "Population per country and year",
+  "transformation/name?": true,
+  "transformation/node": {
+    "node/x": 1000,
+    "node/y": 80
+  },
+  "transformation/parent": ["data/id", "a7691475-b44a-5d17-8de1-e97a9fe64ca9"],
+  "transformation/units": "{}"
+}

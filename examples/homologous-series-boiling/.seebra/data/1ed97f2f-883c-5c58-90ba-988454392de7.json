@@ -1,0 +1,10 @@
+{
+  "data/id": "1ed97f2f-883c-5c58-90ba-988454392de7",
+  "data/name": "Wikidata boiling points in K at normal pressure data",
+  "data/node": {
+    "node/x": 1150,
+    "node/y": 320
+  },
+  "data/parent": ["transformation/id", "2913b0a2-0e9b-5e69-ab93-e1abc103a555"],
+  "data/type": "json"
+}

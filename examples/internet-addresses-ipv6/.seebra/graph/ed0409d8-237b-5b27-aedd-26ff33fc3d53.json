@@ -1,0 +1,18 @@
+{
+  "graph/caption": "side",
+  "graph/content": {
+    "$file": "graphs/the-switch-ipv4-and-ipv6-blocks-handed-out-per.js"
+  },
+  "graph/description": "**Blocks delegated per year, IPv4 (grey) against IPv6 (blue)**, one panel per registry. Only **LACNIC** has handed out more IPv6 than IPv4 blocks every year since 2020 (2026: 669 IPv6 against 106 IPv4), and the RIPE NCC in most years since (2026: 985 against 657). APNIC is close to even (1,063 against 1,189); ARIN (952 against 2,388) and AFRINIC (140 against 282) still hand out more IPv4, much of it small blocks from transfers and waiting lists.\n\n**Caveat:** a count of records, not of address space: one IPv6 /32 holds 2^96 times the addresses of all of IPv4, so comparing space makes no sense. **Next:** the AS numbers per year (in the hover of slide 1) for who joins the routing table; per country, the next slides.",
+  "graph/dynamic?": false,
+  "graph/id": "ed0409d8-237b-5b27-aedd-26ff33fc3d53",
+  "graph/inputs": [],
+  "graph/language": "javascript",
+  "graph/name": "The switch: IPv4 and IPv6 blocks handed out per year",
+  "graph/node": {
+    "node/created": 2,
+    "node/x": 1000,
+    "node/y": 1040
+  },
+  "graph/parent": ["data/id", "d1800398-7d8b-5798-94f0-a25251112711"]
+}

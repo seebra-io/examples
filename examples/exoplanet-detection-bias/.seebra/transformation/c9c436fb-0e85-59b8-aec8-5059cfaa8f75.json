@@ -1,0 +1,19 @@
+{
+  "transformation/content": {
+    "$file": "transforms/planets-with-method-group-mass-provenance.polars.py"
+  },
+  "transformation/data-child": ["data/id", "b73424bd-fd02-5c35-9de0-7e6c635ba542"],
+  "transformation/dynamic?": true,
+  "transformation/environment": "runtime",
+  "transformation/id": "c9c436fb-0e85-59b8-aec8-5059cfaa8f75",
+  "transformation/inputs": [],
+  "transformation/language": "polars",
+  "transformation/name": "Planets with method group, mass provenance, transit chance R★/a and RV wobble K",
+  "transformation/name?": true,
+  "transformation/node": {
+    "node/x": 1000,
+    "node/y": 80
+  },
+  "transformation/parent": ["data/id", "c82bf53f-6883-5870-b865-def0c741e70f"],
+  "transformation/units": "{}"
+}

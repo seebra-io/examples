@@ -1,0 +1,18 @@
+{
+  "graph/caption": "side",
+  "graph/content": {
+    "$file": "graphs/the-gap-revenue-needed-against-revenue-earned.js"
+  },
+  "graph/description": "**What the build-out needs to earn**, from published estimates (red), against what the two largest labs earn (green) and the yearly depreciation of 2026's capex (gold) at the useful life you choose with the **buttons**.\n\nGoldman puts break-even on depreciation and running costs at ~$350B a year; JPMorgan says ~$650B a year in perpetuity for a 10% return; Bain says $2T of new revenue by 2030 (2025) and $6T by 2031 (2026). OpenAI and Anthropic together earn ~$115B a year. Depreciating 2026's ~$865B of guided capex over 5 years costs ~$173B a year; over 3 years, as sceptics such as Michael Burry argue servers really last, ~$288B.\n\n**Caveat:** the estimates use different scopes (all AI revenue, data-centre revenue, new revenue) and dates; hyperscalers also earn AI revenue that isn't the labs' (cloud, ads, Copilot). Depreciation lives in the books are 5.5–6 years (Meta, Alphabet, Amazon). **Next:** the sources in the data file's `projections`.",
+  "graph/dynamic?": false,
+  "graph/id": "17d919b6-5d9c-589f-af94-ab7b7f21171d",
+  "graph/inputs": [],
+  "graph/language": "javascript",
+  "graph/name": "The gap: revenue needed against revenue earned",
+  "graph/node": {
+    "node/created": 8,
+    "node/x": 540,
+    "node/y": 2240
+  },
+  "graph/parent": ["data/id", "5778e2c7-6bc6-5e24-a02e-700bdd345b9b"]
+}

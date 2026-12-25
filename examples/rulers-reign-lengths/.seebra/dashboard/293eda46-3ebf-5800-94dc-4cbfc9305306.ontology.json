@@ -1,0 +1,101 @@
+{
+  "title": "Monarchs and their reigns",
+  "summary": "A reign is a span in an office; its length, how it ended and the ruler's manner of death come from Wikidata.",
+  "concepts": [
+    {
+      "cid": "c1",
+      "label": "Monarch",
+      "kind": "entity",
+      "description": "A ruler holding one of the offices (Wikidata person).",
+      "fields": [
+        "ruler",
+        "link",
+        "age_at_start",
+        "dynasty"
+      ],
+      "in_data": true,
+      "wikidata": "Q116",
+      "children": [
+        {
+          "cid": "c2",
+          "label": "Manner of death",
+          "kind": "category",
+          "as": "property",
+          "description": "P1196: homicide, capital punishment, death in battle, natural causes ...",
+          "fields": [
+            "manner",
+            "death_kind"
+          ],
+          "in_data": true
+        },
+        {
+          "cid": "c3",
+          "label": "Dynasty",
+          "kind": "category",
+          "as": "property",
+          "description": "P53 family.",
+          "fields": [
+            "dynasty"
+          ],
+          "in_data": true
+        }
+      ]
+    },
+    {
+      "cid": "c4",
+      "label": "Reign",
+      "kind": "event",
+      "description": "A P39 position-held statement with start (P580) and end (P582).",
+      "fields": [
+        "start",
+        "end",
+        "years",
+        "ending"
+      ],
+      "in_data": true,
+      "children": [
+        {
+          "cid": "c5",
+          "label": "Reign survival",
+          "kind": "measure",
+          "as": "property",
+          "description": "Kaplan–Meier share of reigns still running after t years.",
+          "fields": [
+            "surv"
+          ],
+          "in_data": true
+        },
+        {
+          "cid": "c6",
+          "label": "Killed in office",
+          "kind": "event",
+          "as": "subtype",
+          "description": "Death within 0.1 year of the reign's end, by violence.",
+          "fields": [
+            "violent"
+          ],
+          "in_data": true
+        }
+      ]
+    },
+    {
+      "cid": "c7",
+      "label": "Office",
+      "kind": "category",
+      "description": "Roman emperor, Pope, Monarch of Sweden ...",
+      "fields": [
+        "office",
+        "tradition"
+      ],
+      "in_data": true
+    },
+    {
+      "cid": "c8",
+      "label": "Succession crisis",
+      "kind": "event",
+      "description": "Usurpation, civil war; not in the data, read from clusters of short reigns.",
+      "fields": [],
+      "in_data": false
+    }
+  ]
+}

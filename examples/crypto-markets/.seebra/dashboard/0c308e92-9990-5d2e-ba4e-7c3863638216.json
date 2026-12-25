@@ -1,4 +1,5 @@
 {
+  "buttons": [],
   "dashboard/id": "0c308e92-9990-5d2e-ba4e-7c3863638216",
   "datas": [
     ["data/id", "7947c4b2-936f-5146-96dc-a47338a9b6e8"],
@@ -11,12 +12,14 @@
     ["datasource/id", "0d109f6d-9f00-5423-9a39-f68bfc4b4cee"]
   ],
   "description": "CoinGecko's 20 largest coins by market cap: Polars turns the answer into rows and the 7-day hourly price sparkline into log returns, then a chart shows the day's moves, each coin's volatility against its week, and the correlation matrix of hourly returns (most coins move with Bitcoin). Prices are in US$; a week of hours is a small sample.",
+  "fits": [],
   "graphs": [
     ["graph/id", "60617103-f769-55aa-a608-948b760cda5a"],
     ["graph/id", "23883875-b140-53c3-810d-02a125d94509"],
     ["graph/id", "a720308b-7613-57bf-8806-73dae85b6344"]
   ],
   "grids": [],
+  "models": [],
   "name": "Crypto: the top 20 today",
   "parameters": [],
   "queries": [

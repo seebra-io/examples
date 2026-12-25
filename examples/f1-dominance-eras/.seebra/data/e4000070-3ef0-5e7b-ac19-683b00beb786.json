@@ -1,0 +1,10 @@
+{
+  "data/id": "e4000070-3ef0-5e7b-ac19-683b00beb786",
+  "data/name": "{{season}}: every race result (flattened) data",
+  "data/node": {
+    "node/x": 1150,
+    "node/y": 560
+  },
+  "data/parent": ["transformation/id", "ed674938-3343-53a0-92e1-f89b5a660c18"],
+  "data/type": "json"
+}

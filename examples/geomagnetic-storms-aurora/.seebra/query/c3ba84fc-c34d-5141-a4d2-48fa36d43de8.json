@@ -1,0 +1,19 @@
+{
+  "query/data-child": ["data/id", "613ed0e2-eab6-5f6c-b990-a1812ae20089"],
+  "query/datasource": ["datasource/id", "aa23a586-6690-5a37-9d84-7c58e6158c49"],
+  "query/dynamic?": true,
+  "query/format": "json",
+  "query/headers": "{}",
+  "query/id": "c3ba84fc-c34d-5141-a4d2-48fa36d43de8",
+  "query/key": "",
+  "query/method": "GET",
+  "query/name": "ACE interplanetary magnetic field, hourly, 30 days (MAG)",
+  "query/node": {
+    "node/x": 540,
+    "node/y": 800
+  },
+  "query/params": "{}",
+  "query/path": "/json/ace/mag/ace_mag_1h.json",
+  "query/request-body": "",
+  "query/units": "{\"gsm_bz\":\"nT\",\"gsm_by\":\"nT\",\"bt\":\"nT\"}"
+}

@@ -1,0 +1,18 @@
+{
+  "graph/caption": "side",
+  "graph/content": {
+    "$file": "graphs/starlink-oneweb-kuiper-guowang-qianfan.js"
+  },
+  "graph/description": "**Five constellations, five strategies.** Starlink (11,156 satellites, 426 launches) flies at 350–485 km in five inclinations. OneWeb's 683 are at about 1,200 km and 88° (near-polar, one shell). Amazon's Kuiper (427 so far, 15 launches) has filled one shell at 52° and 630 km, with 32 more still near 450 km, climbing. China's two: Guowang (248) at 1,149 km and 50° plus a 86.5° shell near 1,168 km; Qianfan (275) at 1,068 km and 89°, with a few dozen still lower, near 800–900 km. Low orbits clear a dead satellite within years; above about 900 km it stays for centuries, which is why the height choice matters for debris.\n\n**Caveat:** CelesTrak's groups are its own selections by name; satellites not yet named (or failed before naming) may be missing, and counts change daily. **Expand:** add GROUP=iridium-NEXT, globalstar or telesat to the same SQL union; or CelesTrak's SOCRATES conjunction reports for close approaches between shells.",
+  "graph/dynamic?": false,
+  "graph/id": "0b370470-e73f-5c72-af78-afad20d4aafe",
+  "graph/inputs": [],
+  "graph/language": "javascript",
+  "graph/name": "Starlink, OneWeb, Kuiper, Guowang, Qianfan",
+  "graph/node": {
+    "node/created": 5,
+    "node/x": 2380,
+    "node/y": 1040
+  },
+  "graph/parent": ["data/id", "10628d7f-beb2-5e07-8a05-f26a5cd79091"]
+}

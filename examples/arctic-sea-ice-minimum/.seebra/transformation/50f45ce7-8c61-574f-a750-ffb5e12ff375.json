@@ -1,0 +1,21 @@
+{
+  "transformation/content": {
+    "$file": "transforms/extremes-with-the-freeze-up-day.polars.py"
+  },
+  "transformation/data-child": ["data/id", "481a277f-1841-5e4f-ab23-176543f6a960"],
+  "transformation/dynamic?": true,
+  "transformation/environment": "runtime",
+  "transformation/id": "50f45ce7-8c61-574f-a750-ffb5e12ff375",
+  "transformation/inputs": [
+    ["data/id", "d02d8c64-7371-5ef2-887e-7f877868f1ad"]
+  ],
+  "transformation/language": "polars",
+  "transformation/name": "Extremes with the freeze-up day",
+  "transformation/name?": true,
+  "transformation/node": {
+    "node/x": 1920,
+    "node/y": 320
+  },
+  "transformation/parent": ["data/id", "fc02b05c-34ec-5021-ac42-13db5fff6bc0"],
+  "transformation/units": "{}"
+}

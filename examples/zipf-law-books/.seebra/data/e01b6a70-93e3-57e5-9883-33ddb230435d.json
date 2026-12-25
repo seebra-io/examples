@@ -1,0 +1,13 @@
+{
+  "data/content": "{\"book1\":\"1342\",\"book2\":\"17489\",\"book3\":\"7000\",\"book4\":\"5200\",\"book5\":\"22367\",\"focus\":\"1342\",\"zipf_lo\":\"10\",\"zipf_hi\":\"1000\"}",
+  "data/id": "e01b6a70-93e3-57e5-9883-33ddb230435d",
+  "data/name": "Parameters",
+  "data/node": {
+    "node/width": 420,
+    "node/x": 80,
+    "node/y": 80
+  },
+  "data/parameter?": true,
+  "data/render?": true,
+  "data/type": "parameters"
+}

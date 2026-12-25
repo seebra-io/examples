@@ -1,0 +1,19 @@
+{
+  "transformation/content": {
+    "$file": "transforms/seasonal-amplitude-per-station-and-year.polars.py"
+  },
+  "transformation/data-child": ["data/id", "3ba94fed-bb19-548e-a489-eddf820592f9"],
+  "transformation/dynamic?": true,
+  "transformation/environment": "runtime",
+  "transformation/id": "a73511e2-b0df-56fa-bd93-d238ebbd73ab",
+  "transformation/inputs": [],
+  "transformation/language": "polars",
+  "transformation/name": "Seasonal amplitude per station and year",
+  "transformation/name?": true,
+  "transformation/node": {
+    "node/x": 2380,
+    "node/y": 80
+  },
+  "transformation/parent": ["data/id", "8c61c1eb-d74d-5b0f-82c5-4fbf12a9489d"],
+  "transformation/units": "{}"
+}

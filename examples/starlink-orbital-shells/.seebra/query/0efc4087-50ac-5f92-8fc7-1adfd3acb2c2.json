@@ -1,0 +1,19 @@
+{
+  "query/data-child": ["data/id", "b5023b2c-a742-55d8-9a71-e472141b213b"],
+  "query/datasource": ["datasource/id", "ab98822a-7bfb-5b85-84b1-94aed035eeaf"],
+  "query/dynamic?": true,
+  "query/format": "json",
+  "query/headers": "{}",
+  "query/id": "0efc4087-50ac-5f92-8fc7-1adfd3acb2c2",
+  "query/key": "",
+  "query/method": "GET",
+  "query/name": "Starlink: current element sets (OMM JSON)",
+  "query/node": {
+    "node/x": 540,
+    "node/y": 80
+  },
+  "query/params": "{\"GROUP\":\"starlink\",\"FORMAT\":\"json\"}",
+  "query/path": "/NORAD/elements/gp.php",
+  "query/request-body": "",
+  "query/units": "{}"
+}

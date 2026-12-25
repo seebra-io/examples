@@ -1,0 +1,12 @@
+{
+  "data/id": "2c83569d-f027-5a51-b013-6c2d5b463462",
+  "data/name": "Starlink's shells, largest first",
+  "data/node": {
+    "node/created": 6,
+    "node/x": 2070,
+    "node/y": 320
+  },
+  "data/parent": ["transformation/id", "789a103c-6edc-5eb6-bed9-72cadb372662"],
+  "data/presentation?": true,
+  "data/type": "json"
+}

@@ -1,0 +1,19 @@
+{
+  "transformation/content": {
+    "$file": "transforms/divisor-sums-to-106-against-robin-s-inequality.js"
+  },
+  "transformation/data-child": ["data/id", "486d5fd9-a0f7-5abb-b600-c016ad011c16"],
+  "transformation/dynamic?": true,
+  "transformation/environment": "js-web-worker",
+  "transformation/id": "036f3f41-4de2-5810-8531-4192e102c55a",
+  "transformation/inputs": [],
+  "transformation/language": "javascript",
+  "transformation/name": "Divisor sums to 10⁶ against Robin's inequality",
+  "transformation/name?": true,
+  "transformation/node": {
+    "node/x": 540,
+    "node/y": 2000
+  },
+  "transformation/parent": ["data/id", "1396be3b-9af7-5eda-bef4-a45905584d00"],
+  "transformation/units": "{}"
+}

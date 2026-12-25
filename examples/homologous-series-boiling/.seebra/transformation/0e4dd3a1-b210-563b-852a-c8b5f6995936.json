@@ -1,0 +1,19 @@
+{
+  "transformation/content": {
+    "$file": "transforms/alkane-isomers-c5-c8-against-the-straight-chain.polars.py"
+  },
+  "transformation/data-child": ["data/id", "78026bf9-855b-560d-bd7f-f4b1249e2575"],
+  "transformation/dynamic?": true,
+  "transformation/environment": "runtime",
+  "transformation/id": "0e4dd3a1-b210-563b-852a-c8b5f6995936",
+  "transformation/inputs": [],
+  "transformation/language": "polars",
+  "transformation/name": "Alkane isomers C5-C8 against the straight chain",
+  "transformation/name?": true,
+  "transformation/node": {
+    "node/x": 1000,
+    "node/y": 800
+  },
+  "transformation/parent": ["data/id", "a098f5e8-ebc2-5860-bb30-597b2b54ae4e"],
+  "transformation/units": "{}"
+}

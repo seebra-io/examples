@@ -1,0 +1,18 @@
+{
+  "graph/caption": "side",
+  "graph/content": {
+    "$file": "graphs/zipf-s-s-and-heaps-book-by-book.js"
+  },
+  "graph/description": "Two laws, two exponents: Zipf's $s$ (how steeply frequency falls with rank) and Heaps' $\\beta$ (how fast new words keep coming, $V \\propto N^{\\beta}$). For an endless text that follows Zipf's law exactly, $\\beta = 1/s$ (for $s > 1$).\n\nThe order agrees: the Kalevala has the flattest Zipf line ($1/s = 1.38$) and the fastest-growing vocabulary ($\\beta = 0.77$); Austen the steepest line and the slowest growth ($\\beta = 0.54$). But at book length $\\beta$ sits well below $1/s$ for every book (0.54 against 0.88 for Austen): the asymptotic relation needs far longer texts, and a book reuses its own names and topics.\n\n**Hover** for the values and the fit's $r^2$.\n\n*Next:* move the fitting window (parameters `zipf_lo`, `zipf_hi`) and watch $s$ move: past rank 1000 the hapax plateau pulls it up.",
+  "graph/dynamic?": false,
+  "graph/id": "52d6d822-f515-555c-9b29-43c201a9cf65",
+  "graph/inputs": [],
+  "graph/language": "javascript",
+  "graph/name": "Zipf's s and Heaps' β, book by book",
+  "graph/node": {
+    "node/created": 2,
+    "node/x": 2840,
+    "node/y": 320
+  },
+  "graph/parent": ["data/id", "23ea4b25-fc74-5ed8-99a8-1267c909f6b3"]
+}

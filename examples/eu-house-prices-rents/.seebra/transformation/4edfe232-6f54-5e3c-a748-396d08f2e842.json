@@ -1,0 +1,19 @@
+{
+  "transformation/content": {
+    "$file": "transforms/each-country-now-prices-rents-ratio-peak.polars.py"
+  },
+  "transformation/data-child": ["data/id", "80b85bde-78be-5cb4-9050-94605a856877"],
+  "transformation/dynamic?": true,
+  "transformation/environment": "runtime",
+  "transformation/id": "4edfe232-6f54-5e3c-a748-396d08f2e842",
+  "transformation/inputs": [],
+  "transformation/language": "polars",
+  "transformation/name": "Each country now: prices, rents, ratio, peak",
+  "transformation/name?": true,
+  "transformation/node": {
+    "node/x": 1920,
+    "node/y": 80
+  },
+  "transformation/parent": ["data/id", "07bac10c-e7a1-5591-9202-fbd27a0341f4"],
+  "transformation/units": "{}"
+}

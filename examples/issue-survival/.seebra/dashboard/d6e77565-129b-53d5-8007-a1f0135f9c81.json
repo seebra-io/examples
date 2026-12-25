@@ -1,4 +1,5 @@
 {
+  "buttons": [],
   "dashboard/id": "d6e77565-129b-53d5-8007-a1f0135f9c81",
   "datas": [
     ["data/id", "4c384403-ef93-5abc-9e92-21c8f0813240"],
@@ -11,11 +12,13 @@
     ["datasource/id", "3b316dd2-f7ac-5073-81bd-4d053efeaa65"]
   ],
   "description": "The 100 issues opened in the Polars repository in the first half of March 2025, from GitHub's search API: when each was closed, or that it is still open. Statistics idea: survival analysis with censoring. An issue still open is censored: it lasted at least this long. The Kaplan–Meier estimator (with Greenwood's 95% band) gives the share still open after t days, for all issues and for bugs against enhancements, and its median is compared with the median of the closed issues only, which is biased low. Caveats: one repository and two weeks; 'closed' includes 'not planned'; unauthenticated GitHub search allows 10 requests a minute.",
+  "fits": [],
   "graphs": [
     ["graph/id", "8afdc64f-b80c-5784-adc3-aa0bb69b3193"],
     ["graph/id", "166f3426-3969-5809-a495-5ebcaeb97251"]
   ],
   "grids": [],
+  "models": [],
   "name": "How long issues stay open",
   "parameters": [],
   "queries": [

@@ -1,0 +1,18 @@
+{
+  "graph/caption": "side",
+  "graph/content": {
+    "$file": "graphs/zipf-s-law-in-five-books-and-four-languages.js"
+  },
+  "graph/description": "Each book's words ranked by how often they occur, **frequency against rank on log-log axes**. Zipf's law says $f(r) \\propto r^{-s}$ with $s \\approx 1$: the second word is half as common as the first, the tenth a tenth as common.\n\nFitted over ranks 10–1000, *Pride and Prejudice* gives $s = 1.13$ ($r^2 = 0.998$), *Les Misérables I* 1.12, Kafka's *Metamorphosis* 1.16 in English and 1.11 in German. The Finnish *Kalevala* is the outlier at $s = 0.73$: Finnish glues case endings and suffixes onto words, so one lemma becomes many rare word forms, and its most common word ('on', *is*) is only 1.3% of the text against 3.6% for 'the' in Austen.\n\nThe top ten ranks bend below the line (the function words share the top more evenly than the law); the flat steps at the right are the words used once or twice.\n\n**Hover** a point for the word and its count; **click** it to make that book the focus (parameter `focus`) for the word list.\n\n*Be aware:* A word here is a run of letters after lowercasing: 'don't' is two words, 'Elizabeth' and 'elizabeth' one, inflected forms (Finnish talossa, talosta) are all different words, and the Gutenberg front matter (title page, contents, illustration captions) inside the START/END markers is counted. Different editions and translators change the counts; the fitted s depends on the rank window (parameters zipf_lo, zipf_hi).",
+  "graph/dynamic?": false,
+  "graph/id": "d9d14d06-e0b6-5123-8b93-b67f9a1c3140",
+  "graph/inputs": [],
+  "graph/language": "javascript",
+  "graph/name": "Zipf's law in five books and four languages",
+  "graph/node": {
+    "node/created": 1,
+    "node/x": 2840,
+    "node/y": 80
+  },
+  "graph/parent": ["data/id", "59e6190d-45d5-50ac-8299-d111982c0555"]
+}

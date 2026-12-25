@@ -1,0 +1,19 @@
+{
+  "query/data-child": ["data/id", "8aa7e59b-ef3c-5f95-a1f7-b521e5d198dc"],
+  "query/datasource": ["datasource/id", "42d978d9-3998-5c0c-9185-7afb959bf7ef"],
+  "query/dynamic?": true,
+  "query/format": "json",
+  "query/headers": "{}",
+  "query/id": "80d1c4ca-075a-55e2-a8a6-99c3f1eb8387",
+  "query/key": "",
+  "query/method": "GET",
+  "query/name": "Assets, every US filer, at {{quarter}}",
+  "query/node": {
+    "node/x": 540,
+    "node/y": 560
+  },
+  "query/params": "{}",
+  "query/path": "/frames/us-gaap/Assets/USD/{{quarter}}.json",
+  "query/request-body": "",
+  "query/units": "{}"
+}

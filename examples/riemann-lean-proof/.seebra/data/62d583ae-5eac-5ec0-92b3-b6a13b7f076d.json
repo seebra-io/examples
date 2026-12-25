@@ -1,0 +1,10 @@
+{
+  "data/id": "62d583ae-5eac-5ec0-92b3-b6a13b7f076d",
+  "data/name": "Gaps between zeros near the 10²¹-th data",
+  "data/node": {
+    "node/x": 1150,
+    "node/y": 560
+  },
+  "data/parent": ["transformation/id", "00393f6f-82c9-5947-9e1f-7f2b60387874"],
+  "data/type": "json"
+}

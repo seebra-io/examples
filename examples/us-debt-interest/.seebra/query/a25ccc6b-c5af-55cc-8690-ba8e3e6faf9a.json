@@ -1,0 +1,19 @@
+{
+  "query/data-child": ["data/id", "af7c77df-5a43-570b-be0c-ac457e18334a"],
+  "query/datasource": ["datasource/id", "dc2f1513-500a-57fc-869c-2c385e520b51"],
+  "query/dynamic?": true,
+  "query/format": "",
+  "query/headers": "{}",
+  "query/id": "a25ccc6b-c5af-55cc-8690-ba8e3e6faf9a",
+  "query/key": "",
+  "query/method": "GET",
+  "query/name": "Outlays by function per fiscal year (Monthly Treasury Statement, table 9, September)",
+  "query/node": {
+    "node/x": 540,
+    "node/y": 1040
+  },
+  "query/params": "{\"fields\":\"record_date,classification_desc,line_code_nbr,current_fytd_rcpt_outly_amt\",\"filter\":\"record_calendar_month:eq:09,line_code_nbr:in:(140,240,250,260,270,280,320,340)\",\"sort\":\"record_date\",\"page[size]\":\"1000\"}",
+  "query/path": "/v1/accounting/mts/mts_table_9",
+  "query/request-body": "",
+  "query/units": "{}"
+}

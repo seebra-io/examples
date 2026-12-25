@@ -1,0 +1,50 @@
+{
+  "buttons": [],
+  "dashboard/id": "0dfa9f0d-7abb-50d5-91b3-3e13aff234f7",
+  "datas": [
+    ["data/id", "a97c3835-2bdf-53b5-99bf-a67d5c433ea6"],
+    ["data/id", "6b6c0560-ac1d-5e38-869c-ba3461973927"],
+    ["data/id", "6350b75b-ed77-5ab1-908f-c057e946cdae"],
+    ["data/id", "cadd3aa2-5beb-58cb-baf0-b66101dc7b8e"],
+    ["data/id", "869aa68e-f08d-52ae-989c-a45a8f31facd"],
+    ["data/id", "b5cec45d-31d5-5ee9-8635-edf5f82971ee"],
+    ["data/id", "ce341b9c-3db5-5a10-aa78-f057f5433261"],
+    ["data/id", "d389a2f0-dd97-5601-8712-3fc2c0ca37b7"],
+    ["data/id", "46b0ff61-97ec-5071-ad63-b1ae48d7f6b6"]
+  ],
+  "datasources": [
+    ["datasource/id", "8fdde127-9e0f-5c60-92f3-ab22ae3fd78c"]
+  ],
+  "description": "Question: how often do eruptions of each size happen, is it a power law like earthquakes, and how much of what we see is the record rather than the Earth? Data: the Smithsonian Global Volcanism Program's Volcanoes of the World (11,109 Holocene eruptions at 1,209 volcanoes), read live from its GeoServer WFS as CSV. Steps (all Polars): eruptions joined to their volcanoes and classed by dating method; rates per century per VEI from `since` (default 1900) to 2025; a log-linear fit over VEI `vei_lo`–`vei_hi`; tephra per century from class volumes; per-century counts since 1000 CE by VEI class and dating; rates against the start year (completeness); and volcanoes ranked by eruptions. Findings: since 1900 each VEI step is 5.3 times rarer (log₁₀ N = 4.66 − 0.725 VEI, R² = 0.994), so N ∝ V^−0.73, and the three VEI 6 eruptions erupted 55% of the tephra; the fit predicts a VEI 7 every 257 years, but the Holocene has one per 1,718; recorded small eruptions grew 167-fold from the 1000s to the 1900s against 6-fold for VEI 4+, as the share dated by observation rose from 18% to 99%; Piton de la Fournaise (102 eruptions since 1900) is the most active. Caveats: VEI is coarse and 11% uncertain; eruptions are counted once however long; recent small eruptions are still being added. Next: eruption durations (EndDateYear), eruptions by tectonic setting, or USGS's volcano alert levels for the ones erupting now.",
+  "fits": [],
+  "graphs": [
+    ["graph/id", "b1f729d4-e624-5de5-9928-f70ff9a48349"],
+    ["graph/id", "9fb083c0-9953-5ae7-8470-c7d42740dd48"],
+    ["graph/id", "677a4649-5632-5d73-838e-f20ea872085d"],
+    ["graph/id", "c1eb83d9-c399-55bb-9525-c031f75ad118"],
+    ["graph/id", "f84819f8-783c-5007-8086-60d67fd25d46"],
+    ["graph/id", "e76236f6-7eee-5024-a1c0-ede387c6c337"]
+  ],
+  "grids": [],
+  "models": [],
+  "name": "Volcanic explosivity: a power law, and a record that grows with observation",
+  "parameters": [
+    ["data/id", "a97c3835-2bdf-53b5-99bf-a67d5c433ea6"]
+  ],
+  "queries": [
+    ["query/id", "058226ed-eb7e-56e2-b506-69b6859f64ff"],
+    ["query/id", "e50fa8a7-10de-5441-bf27-0a053d9d92f7"]
+  ],
+  "studies": [],
+  "tables": [],
+  "texts": [],
+  "timers": [],
+  "transformations": [
+    ["transformation/id", "5b62afbb-1551-56c1-8526-5da964aa216c"],
+    ["transformation/id", "4c2e8fd5-45f5-56fb-9c0e-6932bfe0d22d"],
+    ["transformation/id", "1509a9d9-04f4-5c5a-8b9e-2abd511a2061"],
+    ["transformation/id", "cc96e71e-71ac-58f0-a366-318731a02e9f"],
+    ["transformation/id", "36b5848e-2720-5535-bd3a-fc6eac77750d"],
+    ["transformation/id", "70000a0b-eaa2-59af-a4c4-413fb3b5b4c0"]
+  ]
+}

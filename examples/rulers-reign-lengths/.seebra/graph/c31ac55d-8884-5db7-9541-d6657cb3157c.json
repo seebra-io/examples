@@ -1,0 +1,20 @@
+{
+  "graph/caption": "side",
+  "graph/content": {
+    "$file": "graphs/how-long-a-reign-lasts-1-269-reigns-of-13.js"
+  },
+  "graph/description": "Every reign of thirteen offices in Wikidata, **one dot per reign**, its length in years on a square-root scale; offices sorted by their median reign (orange).\n\nRoman emperors had the shortest reigns: a median of **3.1 years**, and 41% lasted under two. Popes come next (median **5.3 years**: they are elected old), then the Emperors of China (5.4, across every dynasty). Hereditary European crowns sit at 13–16 years, Denmark longest (median 15.8). The longest reigns are the Kangxi Emperor's 61.9 years and Hirohito's 62.0.\n\n**Hover** a dot for the ruler, dates, ending and dynasty; **click** it to open the ruler on Wikidata.\n\n*Be aware:* Wikidata records what its editors entered: a reign is a P39 'position held' statement with start and end qualifiers, many dated only to the year (those read 1 January), rulers with two separate reigns get one span from the first start to the last end, co-emperors each count, and offices are modelled unevenly (Western and Eastern Roman emperors overlap; 'Emperor of China' spans every dynasty). Manner of death (P1196) is blank for 57% of reigns, so 'killed' counts are lower bounds. Japan's 28 legendary emperors before 539 are kept in the data but left out of every statistic.",
+  "graph/dynamic?": false,
+  "graph/id": "c31ac55d-8884-5db7-9541-d6657cb3157c",
+  "graph/inputs": [
+    ["data/id", "c40d1c37-0581-5c38-99ef-460aa94505cf"]
+  ],
+  "graph/language": "javascript",
+  "graph/name": "How long a reign lasts: 1,269 reigns of 13 offices",
+  "graph/node": {
+    "node/created": 1,
+    "node/x": 1460,
+    "node/y": 1760
+  },
+  "graph/parent": ["data/id", "dd303804-d7ab-5cc2-90b0-2ce95d4c2915"]
+}

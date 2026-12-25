@@ -1,0 +1,19 @@
+{
+  "query/data-child": ["data/id", "a36329f3-2f0f-56fc-a2d6-7c0181ca9da9"],
+  "query/datasource": ["datasource/id", "68791dca-f284-5eb1-92d5-94bd5cd91d47"],
+  "query/dynamic?": true,
+  "query/format": "",
+  "query/headers": "{}",
+  "query/id": "1948d6ff-3869-5878-8c3a-56251287dbb3",
+  "query/key": "",
+  "query/method": "GET",
+  "query/name": "{{season}}: every race result, page 3 of 6",
+  "query/node": {
+    "node/x": 540,
+    "node/y": 3680
+  },
+  "query/params": "{\"limit\":\"100\",\"offset\":\"200\"}",
+  "query/path": "/{{season}}/results/",
+  "query/request-body": "",
+  "query/units": "{}"
+}

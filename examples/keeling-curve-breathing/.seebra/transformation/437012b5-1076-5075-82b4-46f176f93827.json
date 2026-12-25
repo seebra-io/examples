@@ -1,0 +1,19 @@
+{
+  "transformation/content": {
+    "$file": "transforms/mean-seasonal-cycle-per-decade-at-station.polars.py"
+  },
+  "transformation/data-child": ["data/id", "dafa813a-efc4-5cdc-ae8d-47b7868a5ad6"],
+  "transformation/dynamic?": true,
+  "transformation/environment": "runtime",
+  "transformation/id": "437012b5-1076-5075-82b4-46f176f93827",
+  "transformation/inputs": [],
+  "transformation/language": "polars",
+  "transformation/name": "Mean seasonal cycle per decade at {{station}}",
+  "transformation/name?": true,
+  "transformation/node": {
+    "node/x": 2380,
+    "node/y": 560
+  },
+  "transformation/parent": ["data/id", "8c61c1eb-d74d-5b0f-82c5-4fbf12a9489d"],
+  "transformation/units": "{}"
+}

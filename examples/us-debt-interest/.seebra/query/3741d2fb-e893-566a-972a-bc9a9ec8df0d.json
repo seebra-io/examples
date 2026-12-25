@@ -1,0 +1,19 @@
+{
+  "query/data-child": ["data/id", "6a1caeb8-1856-5c71-a84f-0e68c67de90e"],
+  "query/datasource": ["datasource/id", "dc2f1513-500a-57fc-869c-2c385e520b51"],
+  "query/dynamic?": true,
+  "query/format": "",
+  "query/headers": "{}",
+  "query/id": "3741d2fb-e893-566a-972a-bc9a9ec8df0d",
+  "query/key": "",
+  "query/method": "GET",
+  "query/name": "Debt to the Penny, every business day since {{since}}",
+  "query/node": {
+    "node/x": 540,
+    "node/y": 80
+  },
+  "query/params": "{\"fields\":\"record_date,debt_held_public_amt,intragov_hold_amt,tot_pub_debt_out_amt\",\"filter\":\"record_date:gte:{{since}}-01-01\",\"sort\":\"record_date\",\"page[size]\":\"10000\"}",
+  "query/path": "/v2/accounting/od/debt_to_penny",
+  "query/request-body": "",
+  "query/units": "{}"
+}

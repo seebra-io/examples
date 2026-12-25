@@ -1,6 +1,6 @@
 {
   "transformation/content": {
-    "$file": "transforms/cop-against-carnot-and-lift.polars.py"
+    "$file": "transforms/carnot-curves-theory.polars.py"
   },
   "transformation/data-child": ["data/id", "e103d2fa-1a2e-5f74-bf8c-b78f9f428793"],
   "transformation/dynamic?": true,
@@ -8,12 +8,12 @@
   "transformation/id": "670b4af9-e009-5062-af1d-5c2a2033383b",
   "transformation/inputs": [],
   "transformation/language": "polars",
-  "transformation/name": "COP against Carnot and lift",
+  "transformation/name": "Carnot curves (theory)",
   "transformation/name?": true,
   "transformation/node": {
-    "node/x": 1920,
-    "node/y": 560
+    "node/x": 1460,
+    "node/y": 800
   },
-  "transformation/parent": ["data/id", "b9a5e1a2-3f25-53ed-8582-0228fb139519"],
+  "transformation/parent": ["data/id", "233d4b88-d447-544a-b30d-00204b805109"],
   "transformation/units": "{}"
 }

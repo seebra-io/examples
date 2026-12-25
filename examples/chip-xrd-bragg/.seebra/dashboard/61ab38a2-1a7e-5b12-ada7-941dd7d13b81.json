@@ -1,4 +1,5 @@
 {
+  "buttons": [],
   "dashboard/id": "61ab38a2-1a7e-5b12-ada7-941dd7d13b81",
   "datas": [
     ["data/id", "54e5421a-d48e-541a-b152-4ea33f7059a5"],
@@ -20,12 +21,14 @@
     ["datasource/id", "23b72160-7ab1-5dec-b6cc-a89c4f0432e2"]
   ],
   "description": "Question: how does an X-ray diffractometer tell silicon from gallium arsenide, and how does it measure a film a few nanometres thick on a wafer? Data: the Crystallography Open Database's entries for Si, Ge, C, GaAs, AlAs and InP (keyless JSON), the cubic cell edge a of each (the entry nearest the median of its cubic entries), and PubChem's atomic numbers. Steps: Bragg's law nλ = 2d sin θ with d = a/√(h²+k²+l²) for Cu Kα1 (1.5406 Å); the structure factor of an fcc lattice with a two-atom basis (|F|² = 16(f_A ± f_B)² or 16(f_A² + f_B²) by the parity of h, k, l); intensities with multiplicity and the Lorentz-polarisation factor; and the splitting between a film's and a substrate's peaks, Δ2θ ≈ −2 tan θ · Δa/a. Aha: the (200) reflection is extinct in Si, Ge and diamond (one kind of atom, so the two atoms of the basis cancel), almost invisible in GaAs (Ga and As have 31 and 33 electrons: 0.1% of the strongest peak) and strong in AlAs and InP (17% and 24%): the pattern reads the chemistry of the basis. And the splitting of a nearly lattice-matched film like AlAs on GaAs (0.13% mismatch) grows with tan θ, which is why epitaxial layers are measured on high-angle reflections. Caveats: atomic scattering factors are approximated by Z (no fall-off with angle, no Debye–Waller factor), so high-angle intensities are too large; real silicon shows a weak 'forbidden' (222) from its bonding charge; Kα2, absorption, preferred orientation and peak widths are ignored; COD entries were measured at different temperatures (thermal expansion shifts a by about 0.01% per 40 K in Si). Next: open a COD entry (click a peak), compare a measured pattern, or follow the lattice-matching example (chip-vegard-epitaxy) for alloys.",
+  "fits": [],
   "graphs": [
     ["graph/id", "db521f39-4a85-56c4-82a1-108b71265880"],
     ["graph/id", "34945a57-d9db-51f7-8314-7b87e326d4dd"],
     ["graph/id", "467e1e26-2edb-5bac-a1b7-70481f525a34"]
   ],
   "grids": [],
+  "models": [],
   "name": "Bragg's law and the selection rules of semiconductor crystals",
   "ontology": {
     "$file": ".seebra/dashboard/61ab38a2-1a7e-5b12-ada7-941dd7d13b81.ontology.json",

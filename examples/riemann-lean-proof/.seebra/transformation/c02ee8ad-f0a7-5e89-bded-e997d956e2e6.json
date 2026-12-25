@@ -1,0 +1,19 @@
+{
+  "transformation/content": {
+    "$file": "transforms/chebyshev-s-x-to-107-against-schoenfeld-s-bound.js"
+  },
+  "transformation/data-child": ["data/id", "facd6c63-2b91-50cc-b747-7919f4a543bf"],
+  "transformation/dynamic?": true,
+  "transformation/environment": "js-web-worker",
+  "transformation/id": "c02ee8ad-f0a7-5e89-bded-e997d956e2e6",
+  "transformation/inputs": [],
+  "transformation/language": "javascript",
+  "transformation/name": "Chebyshev's ψ(x) to 10⁷ against Schoenfeld's bound",
+  "transformation/name?": true,
+  "transformation/node": {
+    "node/x": 540,
+    "node/y": 1760
+  },
+  "transformation/parent": ["data/id", "1396be3b-9af7-5eda-bef4-a45905584d00"],
+  "transformation/units": "{}"
+}

@@ -1,0 +1,16 @@
+{
+  "datasource/api-key-key": "api_key",
+  "datasource/auth-type": "none",
+  "datasource/headers": "{}",
+  "datasource/id": "1edf9564-14d9-58a0-94d4-6ee28a6deefc",
+  "datasource/name": "Eurostat SDMX 2.1 API",
+  "datasource/node": {
+    "inputs": 1,
+    "node/x": 80,
+    "node/y": 320,
+    "outputs": 1
+  },
+  "datasource/params": "{}",
+  "datasource/type": "openapi",
+  "datasource/url": "https://ec.europa.eu/eurostat/api/dissemination/sdmx/2.1"
+}

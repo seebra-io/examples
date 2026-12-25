@@ -1,0 +1,19 @@
+{
+  "transformation/content": {
+    "$file": "transforms/masters-after-1-e4-each-reply-s-games-and.polars.py"
+  },
+  "transformation/data-child": ["data/id", "ad74fb1c-b9d5-53b7-9ee9-06caae281c1b"],
+  "transformation/dynamic?": true,
+  "transformation/environment": "runtime",
+  "transformation/id": "97a7db1d-848a-5631-a909-1b8d875b3d58",
+  "transformation/inputs": [],
+  "transformation/language": "polars",
+  "transformation/name": "Masters after 1.e4: each reply's games and results",
+  "transformation/name?": true,
+  "transformation/node": {
+    "node/x": 1000,
+    "node/y": 80
+  },
+  "transformation/parent": ["data/id", "a3810a84-3598-5b05-b27d-af59a0ad2241"],
+  "transformation/units": "{}"
+}

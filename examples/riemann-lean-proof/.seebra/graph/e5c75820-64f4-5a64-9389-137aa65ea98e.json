@@ -1,0 +1,18 @@
+{
+  "graph/caption": "side",
+  "graph/content": {
+    "$file": "graphs/robin-s-criterion-divisor-sums-below-e-n-log-log.js"
+  },
+  "graph/description": "**RH as a statement about divisors.** Robin (1984): RH holds if and only if\n\n$$\\sigma(n) < e^{\\gamma}\\, n \\log\\log n \\quad \\text{for every } n > 5040,$$\n\n$\\sigma(n)$ the sum of $n$'s divisors and $\\gamma$ Euler's constant. It fails for 26 numbers from 3 to 5040 (red: those from 100), the last one $5040 = 7!$. The original Lean proof derives this inequality from RH (`robin_inequality`, with [kimihiro64/Robin1984](https://github.com/kimihiro64/Robin1984)). Dots: per bin of $n$, the $n$ with the largest ratio (highly abundant numbers). **Hover** for $n$ and $\\sigma(n)$. **Caveat:** checked to $10^6$ here; the ratio's lim sup is $e^\\gamma$ (Gronwall, 1913), approached only very slowly.",
+  "graph/dynamic?": false,
+  "graph/id": "e5c75820-64f4-5a64-9389-137aa65ea98e",
+  "graph/inputs": [],
+  "graph/language": "javascript",
+  "graph/name": "Robin's criterion: divisor sums below e^γ n log log n",
+  "graph/node": {
+    "node/created": 9,
+    "node/x": 1000,
+    "node/y": 1520
+  },
+  "graph/parent": ["data/id", "486d5fd9-a0f7-5abb-b600-c016ad011c16"]
+}

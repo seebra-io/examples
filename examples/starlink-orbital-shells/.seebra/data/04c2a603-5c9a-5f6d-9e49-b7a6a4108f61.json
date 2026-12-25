@@ -1,0 +1,10 @@
+{
+  "data/id": "04c2a603-5c9a-5f6d-9e49-b7a6a4108f61",
+  "data/name": "Qianfan (Spacesail): current element sets data",
+  "data/node": {
+    "node/x": 820,
+    "node/y": 800
+  },
+  "data/parent": ["query/id", "9e905f72-936a-5482-8740-3549940368c6"],
+  "data/type": "json"
+}

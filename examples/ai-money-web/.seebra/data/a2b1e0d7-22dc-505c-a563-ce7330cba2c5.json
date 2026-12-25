@@ -1,0 +1,12 @@
+{
+  "data/id": "a2b1e0d7-22dc-505c-a563-ce7330cba2c5",
+  "data/name": "Balance sheets and ratios from the filings",
+  "data/node": {
+    "node/created": 10,
+    "node/x": 690,
+    "node/y": 1280
+  },
+  "data/parent": ["transformation/id", "dcdab751-bbed-5fe2-8a43-b4ef439af5fd"],
+  "data/presentation?": true,
+  "data/type": "json"
+}

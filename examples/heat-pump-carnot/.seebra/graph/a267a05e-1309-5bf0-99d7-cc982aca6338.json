@@ -1,0 +1,19 @@
+{
+  "graph/caption": "side",
+  "graph/content": {
+    "$file": "graphs/cop-against-outdoor-temperature-four-houses.js"
+  },
+  "graph/description": "",
+  "graph/dynamic?": false,
+  "graph/id": "a267a05e-1309-5bf0-99d7-cc982aca6338",
+  "graph/inputs": [
+    ["data/id", "b9a5e1a2-3f25-53ed-8582-0228fb139519"]
+  ],
+  "graph/language": "javascript",
+  "graph/name": "COP against outdoor temperature, four houses",
+  "graph/node": {
+    "node/x": 1460,
+    "node/y": 1040
+  },
+  "graph/parent": ["data/id", "233d4b88-d447-544a-b30d-00204b805109"]
+}

@@ -1,0 +1,19 @@
+{
+  "transformation/content": {
+    "$file": "transforms/tokens-one-row-per-word-in-order.polars.py"
+  },
+  "transformation/data-child": ["data/id", "5f07fbcf-75d5-5422-93f3-b60e1450c421"],
+  "transformation/dynamic?": true,
+  "transformation/environment": "runtime",
+  "transformation/id": "071fe5e7-d414-5bdc-8ada-1a1f31cea207",
+  "transformation/inputs": [],
+  "transformation/language": "polars",
+  "transformation/name": "Tokens: one row per word, in order",
+  "transformation/name?": true,
+  "transformation/node": {
+    "node/x": 1460,
+    "node/y": 320
+  },
+  "transformation/parent": ["data/id", "abb3cb24-4ff3-5edf-9d1d-e1d5bed12379"],
+  "transformation/units": "{}"
+}

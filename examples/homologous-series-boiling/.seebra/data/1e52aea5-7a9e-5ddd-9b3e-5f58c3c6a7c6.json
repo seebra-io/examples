@@ -1,0 +1,10 @@
+{
+  "data/id": "1e52aea5-7a9e-5ddd-9b3e-5f58c3c6a7c6",
+  "data/name": "PubChem against Wikidata data",
+  "data/node": {
+    "node/x": 1150,
+    "node/y": 1040
+  },
+  "data/parent": ["transformation/id", "33f4374a-a645-55c9-9495-085d7ef320c9"],
+  "data/type": "json"
+}

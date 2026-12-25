@@ -1,4 +1,5 @@
 {
+  "buttons": [],
   "dashboard/id": "06e7ab5b-f236-5622-b777-b329006fa7a4",
   "datas": [
     ["data/id", "34815029-a708-59e0-a488-4cefcb3a38be"],
@@ -15,6 +16,7 @@
     ["datasource/id", "d32d300d-59e1-50b0-84da-cc8ab473e8b6"]
   ],
   "description": "Three years of hourly air temperature and soil temperature in four layers down to 2.55 m under Berlin (Open-Meteo's historical weather API, ERA5-Land reanalysis). Systems idea: the frequency response of a diffusive system. Heat soaks into the ground by diffusion, and the heat equation says a temperature cycle of angular frequency ω is damped as e^(−z/d) and delayed by z/d radians, with damping depth d = √(2κ/ω): the faster the cycle, the shallower it reaches. The steps lay the layers side by side (SQL), take each layer's daily and annual harmonic with a one-frequency Fourier transform (SQL), compare amplitude and phase with the top layer's (Polars), and fit the damping depth for each cycle, the soil's thermal diffusivity κ, and the ratio of the two depths against √(8766 h / 24 h) ≈ 19. The aha: the daily swing is gone below about 30 cm while the yearly one still reaches 2 m two months late, and the lag passes 90°, which no single first-order (RC) stage can do: the ground is a distributed low-pass, a chain of infinitely many RC stages (like a wall, a cable or a transmission line). Caveats: ERA5-Land soil temperatures are a land-surface model's output (which itself solves heat diffusion), not thermometers; the layers are thick averages; snow, frost and moisture change κ through the year; daily amplitudes under 1% of the top layer's are left out of the fit. Change the latitude and longitude for another place's soil.",
+  "fits": [],
   "graphs": [
     ["graph/id", "7e7c45db-3450-5367-81a5-a0a40778a727"],
     ["graph/id", "2ec35acf-4976-556e-af1c-f510223e471b"],
@@ -22,6 +24,7 @@
     ["graph/id", "5cb1d6cd-fad8-5012-9bbd-ec45e7da0ec3"]
   ],
   "grids": [],
+  "models": [],
   "name": "The ground is a low-pass filter",
   "ontology": {
     "$file": ".seebra/dashboard/06e7ab5b-f236-5622-b777-b329006fa7a4.ontology.json",

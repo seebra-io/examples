@@ -1,0 +1,19 @@
+{
+  "query/data-child": ["data/id", "a747aa4f-e31d-5ec0-b25c-8fb578a7679e"],
+  "query/datasource": ["datasource/id", "aa23a586-6690-5a37-9d84-7c58e6158c49"],
+  "query/dynamic?": true,
+  "query/format": "json",
+  "query/headers": "{}",
+  "query/id": "43e226a7-19d8-59ae-aee8-5269ab0d59ef",
+  "query/key": "",
+  "query/method": "GET",
+  "query/name": "SWPC Kp: last 7 days observed, today estimated, 3 days forecast",
+  "query/node": {
+    "node/x": 540,
+    "node/y": 80
+  },
+  "query/params": "{}",
+  "query/path": "/products/noaa-planetary-k-index-forecast.json",
+  "query/request-body": "",
+  "query/units": "{}"
+}

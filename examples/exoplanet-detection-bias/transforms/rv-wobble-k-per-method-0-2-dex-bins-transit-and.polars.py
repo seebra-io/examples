@@ -1,0 +1,7 @@
+data.filter(col("log_k").is_not_null() & ((col("method") == "Transit") | (col("method") == "Radial velocity")))
+    .with_columns(bin = (col("log_k") / 0.2).floor() * 0.2)
+    .group_by("method", "bin")
+    .agg(planets = len(), mass_estimated = (col("mass_kind") == "estimated from radius").cast(Float64).sum(), median_mass = col("mass_me").median())
+    .with_columns(k_lo = lit(10.0).pow(col("bin")), k_hi = lit(10.0).pow(col("bin") + 0.2), share = col("planets") / col("planets").sum().over("method"))
+    .with_columns(k_lo = col("k_lo").round(3), k_hi = col("k_hi").round(3), share = col("share").round(4), median_mass = col("median_mass").round(2))
+    .sort("method", "bin")

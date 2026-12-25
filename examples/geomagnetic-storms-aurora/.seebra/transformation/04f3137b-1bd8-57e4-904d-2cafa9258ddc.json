@@ -1,0 +1,19 @@
+{
+  "transformation/content": {
+    "$file": "transforms/best-lag-per-driver.polars.py"
+  },
+  "transformation/data-child": ["data/id", "48daef0d-e4fe-5c60-88e0-e23ef9078228"],
+  "transformation/dynamic?": true,
+  "transformation/environment": "runtime",
+  "transformation/id": "04f3137b-1bd8-57e4-904d-2cafa9258ddc",
+  "transformation/inputs": [],
+  "transformation/language": "polars",
+  "transformation/name": "Best lag per driver",
+  "transformation/name?": true,
+  "transformation/node": {
+    "node/x": 1920,
+    "node/y": 80
+  },
+  "transformation/parent": ["data/id", "1a7dfcac-ac5f-5b91-995a-dc0671cc808b"],
+  "transformation/units": "{}"
+}

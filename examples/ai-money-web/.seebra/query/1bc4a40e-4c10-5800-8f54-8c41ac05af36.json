@@ -1,0 +1,19 @@
+{
+  "query/data-child": ["data/id", "618ebae0-666b-50d9-b6c9-b077ee437468"],
+  "query/datasource": ["datasource/id", "42d978d9-3998-5c0c-9185-7afb959bf7ef"],
+  "query/dynamic?": true,
+  "query/format": "json",
+  "query/headers": "{}",
+  "query/id": "1bc4a40e-4c10-5800-8f54-8c41ac05af36",
+  "query/key": "",
+  "query/method": "GET",
+  "query/name": "Liabilities, every US filer, at {{quarter}}",
+  "query/node": {
+    "node/x": 540,
+    "node/y": 80
+  },
+  "query/params": "{}",
+  "query/path": "/frames/us-gaap/Liabilities/USD/{{quarter}}.json",
+  "query/request-body": "",
+  "query/units": "{}"
+}

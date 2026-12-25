@@ -1,0 +1,19 @@
+{
+  "transformation/content": {
+    "$file": "transforms/bills-share-and-rates-as-panels.sql"
+  },
+  "transformation/data-child": ["data/id", "f9affd9d-03d8-5c01-b712-b45ae5d7fdd0"],
+  "transformation/dynamic?": true,
+  "transformation/environment": "runtime",
+  "transformation/id": "2e8b33ee-c21b-5523-aab8-f539c0bd0df6",
+  "transformation/inputs": [],
+  "transformation/language": "sql",
+  "transformation/name": "Bills share and rates as panels",
+  "transformation/name?": true,
+  "transformation/node": {
+    "node/x": 1460,
+    "node/y": 80
+  },
+  "transformation/parent": ["data/id", "666c4d6f-4592-5fc6-b725-f261a7fbfd27"],
+  "transformation/units": "{}"
+}

@@ -1,0 +1,18 @@
+{
+  "graph/caption": "side",
+  "graph/content": {
+    "$file": "graphs/where-the-record-is-complete-rate-against-the.js"
+  },
+  "graph/description": "**Where is the record complete?** For each VEI class, the rate per century counted from a start year to 2025. If the record were complete from that start, moving it later would leave the rate flat.\n\n**VEI 5+** is almost flat from 1500 (8.0 a century from 1500, 10.3 from 1900); **VEI 2** levels off from about 1850 (1,443 from 1850, 1,491 from 1900, 1,391 from 1950); **VEI 0, 1, 3 and 4 still climb** even from 1950 (VEI 3: 357 from 1900, 446 from 1950): small and mid-sized eruptions in remote arcs are still being added by satellites, and recent eruptions are classified more finely.\n\nSo a power law fitted from 1900 is complete for VEI 2 and the large classes but underestimates VEI 0–1 (and slightly VEI 3–4). **Caveat:** after 1950 the large classes hold only a handful of eruptions, so their rates are noisy. **Next:** set `since` to 1950 or 1800 and watch the slope on the frequency–magnitude slide.",
+  "graph/dynamic?": false,
+  "graph/id": "f84819f8-783c-5007-8086-60d67fd25d46",
+  "graph/inputs": [],
+  "graph/language": "javascript",
+  "graph/name": "Where the record is complete: rate against the start year",
+  "graph/node": {
+    "node/created": 5,
+    "node/x": 1920,
+    "node/y": 1040
+  },
+  "graph/parent": ["data/id", "d389a2f0-dd97-5601-8712-3fc2c0ca37b7"]
+}

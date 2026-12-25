@@ -1,0 +1,12 @@
+{
+  "data/id": "481a277f-1841-5e4f-ab23-176543f6a960",
+  "data/name": "Every year's minimum, maximum and freeze-up",
+  "data/node": {
+    "node/created": 6,
+    "node/x": 2070,
+    "node/y": 320
+  },
+  "data/parent": ["transformation/id", "50f45ce7-8c61-574f-a750-ffb5e12ff375"],
+  "data/presentation?": true,
+  "data/type": "json"
+}

@@ -1,0 +1,19 @@
+{
+  "transformation/content": {
+    "$file": "transforms/caveats.js"
+  },
+  "transformation/data-child": ["data/id", "95660dfb-c6c6-5a95-bc03-74b72cdcdf7f"],
+  "transformation/dynamic?": true,
+  "transformation/environment": "js-web-worker",
+  "transformation/id": "c5bdbd83-0612-55a2-a4eb-1dc9d30fc6ca",
+  "transformation/inputs": [],
+  "transformation/language": "javascript",
+  "transformation/name": "Caveats",
+  "transformation/name?": true,
+  "transformation/node": {
+    "node/x": 540,
+    "node/y": 1520
+  },
+  "transformation/parent": ["data/id", "1396be3b-9af7-5eda-bef4-a45905584d00"],
+  "transformation/units": "{}"
+}

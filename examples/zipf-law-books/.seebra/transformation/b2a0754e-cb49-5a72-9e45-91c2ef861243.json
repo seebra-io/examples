@@ -1,0 +1,21 @@
+{
+  "transformation/content": {
+    "$file": "transforms/vocabulary-growth-with-heaps-and-k.polars.py"
+  },
+  "transformation/data-child": ["data/id", "d965ebf2-32b0-5eba-8060-6f5438263f68"],
+  "transformation/dynamic?": true,
+  "transformation/environment": "runtime",
+  "transformation/id": "b2a0754e-cb49-5a72-9e45-91c2ef861243",
+  "transformation/inputs": [
+    ["data/id", "862be55d-087b-5c82-9215-491055f8e6cf"]
+  ],
+  "transformation/language": "polars",
+  "transformation/name": "Vocabulary growth with Heaps' β and K",
+  "transformation/name?": true,
+  "transformation/node": {
+    "node/x": 2380,
+    "node/y": 560
+  },
+  "transformation/parent": ["data/id", "cf981349-70fd-5cb3-b6dd-825f8790122d"],
+  "transformation/units": "{}"
+}

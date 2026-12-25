@@ -1,0 +1,19 @@
+{
+  "transformation/content": {
+    "$file": "transforms/reigns-length-in-years-how-each-ended-link-to.polars.py"
+  },
+  "transformation/data-child": ["data/id", "dd303804-d7ab-5cc2-90b0-2ce95d4c2915"],
+  "transformation/dynamic?": true,
+  "transformation/environment": "runtime",
+  "transformation/id": "33326d63-5a7b-51b1-aced-4a9a49937cb9",
+  "transformation/inputs": [],
+  "transformation/language": "polars",
+  "transformation/name": "Reigns: length in years, how each ended, link to Wikidata",
+  "transformation/name?": true,
+  "transformation/node": {
+    "node/x": 1000,
+    "node/y": 80
+  },
+  "transformation/parent": ["data/id", "4f18d186-1de0-5deb-871e-f667421b33da"],
+  "transformation/units": "{\"years\":\"a\",\"start\":\"a\",\"end\":\"a\",\"age_at_start\":\"a\"}"
+}

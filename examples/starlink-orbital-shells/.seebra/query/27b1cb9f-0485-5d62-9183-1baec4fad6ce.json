@@ -1,0 +1,19 @@
+{
+  "query/data-child": ["data/id", "134e1825-9c0b-5f01-8e06-d69af4756b62"],
+  "query/datasource": ["datasource/id", "ab98822a-7bfb-5b85-84b1-94aed035eeaf"],
+  "query/dynamic?": true,
+  "query/format": "json",
+  "query/headers": "{}",
+  "query/id": "27b1cb9f-0485-5d62-9183-1baec4fad6ce",
+  "query/key": "",
+  "query/method": "GET",
+  "query/name": "Amazon Kuiper: current element sets",
+  "query/node": {
+    "node/x": 540,
+    "node/y": 560
+  },
+  "query/params": "{\"GROUP\":\"kuiper\",\"FORMAT\":\"json\"}",
+  "query/path": "/NORAD/elements/gp.php",
+  "query/request-body": "",
+  "query/units": "{}"
+}

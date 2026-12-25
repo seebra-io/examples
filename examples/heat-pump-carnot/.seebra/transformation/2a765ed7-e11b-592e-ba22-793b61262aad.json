@@ -1,18 +1,22 @@
 {
   "transformation/content": {
-    "$file": "transforms/days-london-radiators.polars.py"
+    "$file": "transforms/all-days-with-the-carnot-cop.sql"
   },
   "transformation/data-child": ["data/id", "233d4b88-d447-544a-b30d-00204b805109"],
   "transformation/dynamic?": true,
   "transformation/environment": "runtime",
   "transformation/id": "2a765ed7-e11b-592e-ba22-793b61262aad",
-  "transformation/inputs": [],
-  "transformation/language": "polars",
-  "transformation/name": "Days: London (radiators)",
+  "transformation/inputs": [
+    ["data/id", "805b87ff-8541-5bb0-9364-56336342d2f3"],
+    ["data/id", "a5c7878e-b76b-534a-8439-fa92428245ef"],
+    ["data/id", "83c22050-b27c-52c3-a0b6-3edabe802ff4"]
+  ],
+  "transformation/language": "sql",
+  "transformation/name": "All days, with the Carnot COP",
   "transformation/name?": true,
   "transformation/node": {
     "node/x": 1000,
-    "node/y": 800
+    "node/y": 80
   },
   "transformation/parent": ["data/id", "fd561c75-e391-5f57-9d20-10901dc07a22"],
   "transformation/units": "{}"

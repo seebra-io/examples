@@ -1,0 +1,10 @@
+{
+  "data/id": "6fe3334a-d3d4-51ed-a60a-52dc69f7fe1c",
+  "data/name": "Global marine-surface monthly CO₂ since 1979 (ppm) data",
+  "data/node": {
+    "node/x": 820,
+    "node/y": 320
+  },
+  "data/parent": ["query/id", "80e44ced-0c4e-5ba7-bf66-d1b19910d981"],
+  "data/type": "json"
+}

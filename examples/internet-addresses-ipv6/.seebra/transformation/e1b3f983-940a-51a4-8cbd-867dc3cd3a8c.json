@@ -1,0 +1,19 @@
+{
+  "transformation/content": {
+    "$file": "transforms/ipv4-delegated-per-year-and-rir.sql"
+  },
+  "transformation/data-child": ["data/id", "407b49e2-49db-53af-b47b-aa71d9c77823"],
+  "transformation/dynamic?": true,
+  "transformation/environment": "runtime",
+  "transformation/id": "e1b3f983-940a-51a4-8cbd-867dc3cd3a8c",
+  "transformation/inputs": [],
+  "transformation/language": "sql",
+  "transformation/name": "IPv4 delegated per year and RIR",
+  "transformation/name?": true,
+  "transformation/node": {
+    "node/x": 540,
+    "node/y": 1040
+  },
+  "transformation/parent": ["data/id", "81b1f11f-a5c2-5d70-8d9f-28b053c669d8"],
+  "transformation/units": "{}"
+}

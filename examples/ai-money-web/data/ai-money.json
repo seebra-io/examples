@@ -1,0 +1,1365 @@
+{
+ "about": "The money between AI companies: deals, balance sheets, commitments and projections, curated from filings and press reports as of 28 November 2026. Amounts in USD billions; payer → payee is the way money goes or would go.",
+ "as_of": "2026-11-28",
+ "companies": [
+  {
+   "id": "openai",
+   "name": "OpenAI",
+   "role": "lab",
+   "cik": null,
+   "ticker": null
+  },
+  {
+   "id": "anthropic",
+   "name": "Anthropic",
+   "role": "lab",
+   "cik": null,
+   "ticker": "ANTH"
+  },
+  {
+   "id": "spacex",
+   "name": "SpaceX (incl. xAI)",
+   "role": "lab",
+   "cik": 1181412,
+   "ticker": "SPCX"
+  },
+  {
+   "id": "microsoft",
+   "name": "Microsoft",
+   "role": "hyperscaler",
+   "cik": 789019,
+   "ticker": "MSFT"
+  },
+  {
+   "id": "google",
+   "name": "Alphabet (Google)",
+   "role": "hyperscaler",
+   "cik": 1652044,
+   "ticker": "GOOGL"
+  },
+  {
+   "id": "amazon",
+   "name": "Amazon (AWS)",
+   "role": "hyperscaler",
+   "cik": 1018724,
+   "ticker": "AMZN"
+  },
+  {
+   "id": "meta",
+   "name": "Meta",
+   "role": "hyperscaler",
+   "cik": 1326801,
+   "ticker": "META"
+  },
+  {
+   "id": "oracle",
+   "name": "Oracle",
+   "role": "hyperscaler",
+   "cik": 1341439,
+   "ticker": "ORCL"
+  },
+  {
+   "id": "nvidia",
+   "name": "Nvidia",
+   "role": "chips",
+   "cik": 1045810,
+   "ticker": "NVDA"
+  },
+  {
+   "id": "amd",
+   "name": "AMD",
+   "role": "chips",
+   "cik": 2488,
+   "ticker": "AMD"
+  },
+  {
+   "id": "broadcom",
+   "name": "Broadcom",
+   "role": "chips",
+   "cik": 1730168,
+   "ticker": "AVGO"
+  },
+  {
+   "id": "intel",
+   "name": "Intel",
+   "role": "chips",
+   "cik": 50863,
+   "ticker": "INTC"
+  },
+  {
+   "id": "cerebras",
+   "name": "Cerebras",
+   "role": "chips",
+   "cik": null,
+   "ticker": null
+  },
+  {
+   "id": "suppliers",
+   "name": "Chip & cloud suppliers (IPO placement)",
+   "role": "chips",
+   "cik": null,
+   "ticker": null
+  },
+  {
+   "id": "coreweave",
+   "name": "CoreWeave",
+   "role": "neocloud",
+   "cik": 1769628,
+   "ticker": "CRWV"
+  },
+  {
+   "id": "nebius",
+   "name": "Nebius",
+   "role": "neocloud",
+   "cik": 1513845,
+   "ticker": "NBIS"
+  },
+  {
+   "id": "iren",
+   "name": "IREN",
+   "role": "neocloud",
+   "cik": null,
+   "ticker": "IREN"
+  },
+  {
+   "id": "nscale",
+   "name": "Nscale",
+   "role": "neocloud",
+   "cik": null,
+   "ticker": null
+  },
+  {
+   "id": "lambda",
+   "name": "Lambda",
+   "role": "neocloud",
+   "cik": null,
+   "ticker": null
+  },
+  {
+   "id": "crusoe",
+   "name": "Crusoe",
+   "role": "neocloud",
+   "cik": null,
+   "ticker": null
+  },
+  {
+   "id": "softbank",
+   "name": "SoftBank Group",
+   "role": "finance",
+   "cik": null,
+   "ticker": "9984.T"
+  },
+  {
+   "id": "tesla",
+   "name": "Tesla",
+   "role": "finance",
+   "cik": 1318605,
+   "ticker": "TSLA"
+  },
+  {
+   "id": "privcredit",
+   "name": "Private credit (Blue Owl, Apollo, Blackstone, PIMCO)",
+   "role": "finance",
+   "cik": null,
+   "ticker": null
+  },
+  {
+   "id": "bonds",
+   "name": "Bond & equity investors, banks",
+   "role": "finance",
+   "cik": null,
+   "ticker": null
+  },
+  {
+   "id": "vc",
+   "name": "Other venture investors",
+   "role": "finance",
+   "cik": null,
+   "ticker": null
+  }
+ ],
+ "deals": [
+  {
+   "id": 1,
+   "payer": "microsoft",
+   "payee": "openai",
+   "type": "equity",
+   "amount_bn": 135,
+   "measure": "stake value",
+   "certainty": "firm",
+   "date": "2025-10-28",
+   "note": "~27% of OpenAI after the recapitalisation, valued ~$135B (≈24% by Sep 2026)",
+   "source": "https://blogs.microsoft.com/blog/2025/10/28/the-next-chapter-of-the-microsoft-openai-partnership/"
+  },
+  {
+   "id": 2,
+   "payer": "openai",
+   "payee": "microsoft",
+   "type": "cloud",
+   "amount_bn": 250,
+   "measure": "contract",
+   "certainty": "firm",
+   "date": "2025-10-28",
+   "note": "Incremental Azure commitment",
+   "source": "https://blogs.microsoft.com/blog/2025/10/28/the-next-chapter-of-the-microsoft-openai-partnership/"
+  },
+  {
+   "id": 3,
+   "payer": "openai",
+   "payee": "microsoft",
+   "type": "revenue",
+   "amount_bn": 24.1,
+   "measure": "recognised FY26",
+   "certainty": "firm",
+   "date": "2026-10-28",
+   "note": "Microsoft's revenue from OpenAI in its FY26 ($10B in the Sep 2026 quarter); 20% revenue share to 2030, capped",
+   "source": "https://techcrunch.com/2026/10/28/microsoft-recorded-10-billion-in-revenue-from-openai/"
+  },
+  {
+   "id": 4,
+   "payer": "openai",
+   "payee": "oracle",
+   "type": "cloud",
+   "amount_bn": 300,
+   "measure": "contract",
+   "certainty": "reported",
+   "date": "2025-09-10",
+   "note": "~$300B over ~5 years from 2027 (WSJ); Oracle doesn't name the customer. BofA: >50% of Oracle's RPO is OpenAI",
+   "source": "https://techcrunch.com/2025/09/10/openai-and-oracle-reportedly-ink-historic-cloud-computing-deal/"
+  },
+  {
+   "id": 5,
+   "payer": "nvidia",
+   "payee": "openai",
+   "type": "equity",
+   "amount_bn": 100,
+   "measure": "letter of intent",
+   "certainty": "loi",
+   "date": "2025-09-22",
+   "note": "'Up to $100B' for 10 GW: a letter of intent, never finalised (halted Jan 2026; Huang: 'never a commitment')",
+   "source": "https://www.bloomberg.com/news/articles/2026-02-01/openai-investment-was-never-a-commitment-nvidia-s-huang-says"
+  },
+  {
+   "id": 6,
+   "payer": "nvidia",
+   "payee": "openai",
+   "type": "equity",
+   "amount_bn": 30,
+   "measure": "investment",
+   "certainty": "firm",
+   "date": "2026-02-27",
+   "note": "$30B in OpenAI's $122B round (closed 31 Mar 2026)",
+   "source": "https://www.cnbc.com/2026/02/27/open-ai-funding-round-amazon.html"
+  },
+  {
+   "id": 7,
+   "payer": "nvidia",
+   "payee": "softbank",
+   "type": "guarantee",
+   "amount_bn": 105,
+   "measure": "guarantee cap",
+   "certainty": "conditional",
+   "date": "2026-08-17",
+   "note": "Residual value guarantees for SB Energy's Ohio campus leased to OpenAI (~4.25 GW), effective at lease start (~FY2029)",
+   "source": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000069/nvda-20260817.htm"
+  },
+  {
+   "id": 8,
+   "payer": "openai",
+   "payee": "amd",
+   "type": "chips",
+   "amount_bn": null,
+   "measure": "6 GW",
+   "certainty": "firm",
+   "date": "2025-10-06",
+   "note": "6 GW of AMD GPUs; AMD gives OpenAI a warrant for 160M AMD shares at $0.01, vesting with GW delivered and share-price hurdles",
+   "source": "https://ir.amd.com/financial-information/sec-filings/content/0001193125-25-230895/d28189dex991.htm"
+  },
+  {
+   "id": 9,
+   "payer": "amd",
+   "payee": "openai",
+   "type": "warrant",
+   "amount_bn": null,
+   "measure": "160M shares at $0.01",
+   "certainty": "conditional",
+   "date": "2025-10-06",
+   "note": "Warrant for up to 160M AMD shares (~10% of AMD), vesting as GW are delivered and AMD's share price clears hurdles up to $600; none vested by Jun 2026",
+   "source": "https://ir.amd.com/financial-information/sec-filings/content/0001193125-25-230895/d28189dex991.htm"
+  },
+  {
+   "id": 10,
+   "payer": "openai",
+   "payee": "broadcom",
+   "type": "chips",
+   "amount_bn": null,
+   "measure": "10 GW",
+   "certainty": "firm",
+   "date": "2025-10-13",
+   "note": "10 GW of custom accelerators, 2H26 to 2029 (value not disclosed)",
+   "source": "https://investors.broadcom.com/news-releases/news-release-details/openai-and-broadcom-announce-strategic-collaboration-deploy-10"
+  },
+  {
+   "id": 11,
+   "payer": "openai",
+   "payee": "coreweave",
+   "type": "cloud",
+   "amount_bn": 22.4,
+   "measure": "contracts",
+   "certainty": "firm",
+   "date": "2025-09-30",
+   "note": "Three contracts: $11.9B + $4B + $6.5B",
+   "source": "https://www.sec.gov/Archives/edgar/data/1769628/000176962825000059/coreweave3q25earningspress.htm"
+  },
+  {
+   "id": 12,
+   "payer": "openai",
+   "payee": "amazon",
+   "type": "cloud",
+   "amount_bn": 138,
+   "measure": "contracts",
+   "certainty": "firm",
+   "date": "2026-02-27",
+   "note": "$38B over 7 years (Nov 2025), expanded by $100B over 8 years",
+   "source": "https://www.cnbc.com/2026/02/27/open-ai-funding-round-amazon.html"
+  },
+  {
+   "id": 13,
+   "payer": "amazon",
+   "payee": "openai",
+   "type": "equity",
+   "amount_bn": 15,
+   "measure": "investment",
+   "certainty": "firm",
+   "date": "2026-02-27",
+   "note": "Initial $15B of a $50B commitment",
+   "source": "https://www.cnbc.com/2026/02/27/open-ai-funding-round-amazon.html"
+  },
+  {
+   "id": 14,
+   "payer": "amazon",
+   "payee": "openai",
+   "type": "equity",
+   "amount_bn": 35,
+   "measure": "conditional investment",
+   "certainty": "conditional",
+   "date": "2026-02-27",
+   "note": "Remaining $35B on milestones and a US listing",
+   "source": "https://techcrunch.com/2026/04/27/openai-ends-microsoft-legal-peril-over-its-50b-amazon-deal/"
+  },
+  {
+   "id": 15,
+   "payer": "softbank",
+   "payee": "openai",
+   "type": "equity",
+   "amount_bn": 64.6,
+   "measure": "invested",
+   "certainty": "firm",
+   "date": "2026-10-01",
+   "note": "Cumulative $64.6B for ~13% (fair value $99.6B at 30 Sep 2026); $30B in the 2026 round",
+   "source": "https://group.softbank/media/Project/sbg/sbg/pdf/ir/presentations/2026/investor-presentation_q2fy2026_01_en.pdf"
+  },
+  {
+   "id": 16,
+   "payer": "bonds",
+   "payee": "softbank",
+   "type": "debt",
+   "amount_bn": 10,
+   "measure": "loan",
+   "certainty": "firm",
+   "date": "2026-09-30",
+   "note": "SVF2 loan secured on OpenAI shares, guaranteed by SoftBank Group",
+   "source": "https://group.softbank/media/Project/sbg/sbg/pdf/ir/presentations/2026/investor-presentation_q2fy2026_01_en.pdf"
+  },
+  {
+   "id": 17,
+   "payer": "openai",
+   "payee": "cerebras",
+   "type": "chips",
+   "amount_bn": 20,
+   "measure": "contract",
+   "certainty": "firm",
+   "date": "2026-01-14",
+   "note": "More than $20B of compute (750 MW) through 2028; OpenAI also holds a warrant for 33.4M Cerebras shares",
+   "source": "https://www.sec.gov/Archives/edgar/data/2021728/000162828026025762/cerebras-sx1april2026.htm"
+  },
+  {
+   "id": 18,
+   "payer": "openai",
+   "payee": "cerebras",
+   "type": "vendor_finance",
+   "amount_bn": 1.0,
+   "measure": "loan",
+   "certainty": "firm",
+   "date": "2026-01-14",
+   "note": "~$1B working-capital loan from customer to supplier",
+   "source": "https://www.sec.gov/Archives/edgar/data/2021728/000162828026025762/cerebras-sx1april2026.htm"
+  },
+  {
+   "id": 19,
+   "payer": "nvidia",
+   "payee": "coreweave",
+   "type": "guarantee",
+   "amount_bn": 6.3,
+   "measure": "capacity backstop",
+   "certainty": "firm",
+   "date": "2025-09-09",
+   "note": "Nvidia buys any unsold CoreWeave capacity, to Apr 2032",
+   "source": "https://www.sec.gov/Archives/edgar/data/1769628/000176962825000047/crwv-20250909.htm"
+  },
+  {
+   "id": 20,
+   "payer": "nvidia",
+   "payee": "coreweave",
+   "type": "equity",
+   "amount_bn": 2,
+   "measure": "investment",
+   "certainty": "firm",
+   "date": "2026-01-26",
+   "note": "$2B at $87.20 a share",
+   "source": "https://www.cnbc.com/2026/01/26/3coreweave-nvidia-stock-ai-data-centers.html"
+  },
+  {
+   "id": 21,
+   "payer": "nvidia",
+   "payee": "spacex",
+   "type": "equity",
+   "amount_bn": 2,
+   "measure": "investment",
+   "certainty": "firm",
+   "date": "2026-01-06",
+   "note": "Up to $2B in xAI's $20B Series E; a GPU SPV buys Nvidia chips and leases them to xAI",
+   "source": "https://x.ai/news/series-e"
+  },
+  {
+   "id": 22,
+   "payer": "vc",
+   "payee": "spacex",
+   "type": "equity",
+   "amount_bn": 18,
+   "measure": "investment",
+   "certainty": "firm",
+   "date": "2026-01-06",
+   "note": "The rest of xAI's $20B Series E (~$230B valuation)",
+   "source": "https://www.cnbc.com/2026/01/06/elon-musk-xai-raises-20-billion-from-nvidia-cisco-investors.html"
+  },
+  {
+   "id": 23,
+   "payer": "tesla",
+   "payee": "spacex",
+   "type": "equity",
+   "amount_bn": 2,
+   "measure": "investment",
+   "certainty": "firm",
+   "date": "2026-01-28",
+   "note": "Tesla's $2B in xAI (xAI merged into SpaceX, Feb 2026)",
+   "source": "https://techcrunch.com/2026/01/28/tesla-invested-2b-in-elon-musks-xai/"
+  },
+  {
+   "id": 24,
+   "payer": "nvidia",
+   "payee": "intel",
+   "type": "equity",
+   "amount_bn": 5,
+   "measure": "investment",
+   "certainty": "firm",
+   "date": "2025-09-18",
+   "note": "$5B stake, worth ~$30B by Sep 2026",
+   "source": "https://www.cnbc.com/2026/09/04/nvidia-ai-investments-99-billion.html"
+  },
+  {
+   "id": 25,
+   "payer": "nvidia",
+   "payee": "anthropic",
+   "type": "equity",
+   "amount_bn": 10,
+   "measure": "up to",
+   "certainty": "up_to",
+   "date": "2025-11-18",
+   "note": "Up to $10B, partly funded in the Feb 2026 round",
+   "source": "https://www.anthropic.com/news/microsoft-nvidia-anthropic-announce-strategic-partnerships"
+  },
+  {
+   "id": 26,
+   "payer": "microsoft",
+   "payee": "anthropic",
+   "type": "equity",
+   "amount_bn": 5,
+   "measure": "up to",
+   "certainty": "up_to",
+   "date": "2025-11-18",
+   "note": "Up to $5B",
+   "source": "https://www.anthropic.com/news/microsoft-nvidia-anthropic-announce-strategic-partnerships"
+  },
+  {
+   "id": 27,
+   "payer": "anthropic",
+   "payee": "microsoft",
+   "type": "cloud",
+   "amount_bn": 47.2,
+   "measure": "non-cancelable",
+   "certainty": "firm",
+   "date": "2026-11-10",
+   "note": "Azure: at least $47.2B (up to $49.2B), Nov 2026 to Jun 2033, owed whatever the usage",
+   "source": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074338/anthropicpbc-sx1ax3.htm"
+  },
+  {
+   "id": 28,
+   "payer": "anthropic",
+   "payee": "google",
+   "type": "cloud",
+   "amount_bn": 121.3,
+   "measure": "non-cancelable",
+   "certainty": "firm",
+   "date": "2026-10-01",
+   "note": "Google Cloud hosting, Apr 2026 to Jul 2033",
+   "source": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074338/anthropicpbc-sx1ax3.htm"
+  },
+  {
+   "id": 29,
+   "payer": "anthropic",
+   "payee": "google",
+   "type": "chips",
+   "amount_bn": 125,
+   "measure": "estimated TPUs",
+   "certainty": "estimate",
+   "date": "2026-10-01",
+   "note": "A further $125–150B of TPUs expected 2028–31, no fixed amount",
+   "source": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074338/anthropicpbc-sx1ax3.htm"
+  },
+  {
+   "id": 30,
+   "payer": "google",
+   "payee": "anthropic",
+   "type": "vendor_finance",
+   "amount_bn": 10,
+   "measure": "note facility",
+   "certainty": "firm",
+   "date": "2026-03-01",
+   "note": "2026 convertible-note facility, $20B cut to $10B; Google owns 13.7% after the IPO",
+   "source": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074338/anthropicpbc-sx1ax3.htm"
+  },
+  {
+   "id": 31,
+   "payer": "google",
+   "payee": "anthropic",
+   "type": "equity",
+   "amount_bn": 10,
+   "measure": "IPO placement",
+   "certainty": "firm",
+   "date": "2026-11-18",
+   "note": "Google's $10B of the $26B private placement alongside the IPO",
+   "source": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074338/anthropicpbc-sx1ax3.htm"
+  },
+  {
+   "id": 32,
+   "payer": "suppliers",
+   "payee": "anthropic",
+   "type": "equity",
+   "amount_bn": 16,
+   "measure": "IPO placement",
+   "certainty": "firm",
+   "date": "2026-11-18",
+   "note": "Nvidia, AMD, Broadcom, Micron, Microsoft and TSMC: the other $16B of the $26B placement (split not disclosed)",
+   "source": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074338/anthropicpbc-sx1ax3.htm"
+  },
+  {
+   "id": 33,
+   "payer": "anthropic",
+   "payee": "amazon",
+   "type": "cloud",
+   "amount_bn": 110,
+   "measure": "non-cancelable",
+   "certainty": "firm",
+   "date": "2026-04-20",
+   "note": "AWS, May 2026 to Apr 2036",
+   "source": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074338/anthropicpbc-sx1ax3.htm"
+  },
+  {
+   "id": 34,
+   "payer": "amazon",
+   "payee": "anthropic",
+   "type": "vendor_finance",
+   "amount_bn": 6.2,
+   "measure": "convertible notes",
+   "certainty": "firm",
+   "date": "2024-11-22",
+   "note": "2023–24 convertible notes outstanding (to settle in shares); Amazon owns 14.7% after the IPO",
+   "source": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074338/anthropicpbc-sx1ax3.htm"
+  },
+  {
+   "id": 35,
+   "payer": "amazon",
+   "payee": "anthropic",
+   "type": "vendor_finance",
+   "amount_bn": 15,
+   "measure": "note facility",
+   "certainty": "conditional",
+   "date": "2026-04-20",
+   "note": "2026 note facility tied to compute milestones",
+   "source": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074338/anthropicpbc-sx1ax3.htm"
+  },
+  {
+   "id": 36,
+   "payer": "anthropic",
+   "payee": "spacex",
+   "type": "cloud",
+   "amount_bn": 120.5,
+   "measure": "up to",
+   "certainty": "up_to",
+   "date": "2026-10-01",
+   "note": "GPU compute from SpaceXAI, ~$3.1B a month at full delivery; cancelable on 90 days' notice after early 2027. Anthropic paid SpaceX >$5B in Q3 (~35% of its revenue)",
+   "source": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074338/anthropicpbc-sx1ax3.htm"
+  },
+  {
+   "id": 37,
+   "payer": "anthropic",
+   "payee": "broadcom",
+   "type": "chips",
+   "amount_bn": 161.2,
+   "measure": "lease rent",
+   "certainty": "firm",
+   "date": "2026-10-01",
+   "note": "TPU equipment finance leases, 5 years (rent before interest); Broadcom assigned parts to an SPV",
+   "source": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074338/anthropicpbc-sx1ax3.htm"
+  },
+  {
+   "id": 38,
+   "payer": "broadcom",
+   "payee": "anthropic",
+   "type": "vendor_finance",
+   "amount_bn": 42,
+   "measure": "note facility",
+   "certainty": "firm",
+   "date": "2026-10-01",
+   "note": "Broadcom lends Anthropic up to $42B in convertible notes to pay Broadcom's own rent: 9% PIK (13% if revenue tests are missed)",
+   "source": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074338/anthropicpbc-sx1ax3.htm"
+  },
+  {
+   "id": 39,
+   "payer": "anthropic",
+   "payee": "broadcom",
+   "type": "chips",
+   "amount_bn": 10,
+   "measure": "order",
+   "certainty": "firm",
+   "date": "2025-12-11",
+   "note": "The $10B 'mystery customer' order",
+   "source": "https://www.cnbc.com/2025/12/11/broadcom-reveals-its-mystery-10-billion-customer-is-anthropic.html"
+  },
+  {
+   "id": 40,
+   "payer": "privcredit",
+   "payee": "anthropic",
+   "type": "debt",
+   "amount_bn": 36,
+   "measure": "SPV debt",
+   "certainty": "reported",
+   "date": "2026-05-28",
+   "note": "Apollo/Blackstone debt for an SPV buying Google chips for Anthropic",
+   "source": "https://www.bloomberg.com/news/articles/2026-05-28/apollo-shops-36-billion-debt-deal-to-buy-google-chips-for-anthropic"
+  },
+  {
+   "id": 41,
+   "payer": "anthropic",
+   "payee": "amd",
+   "type": "chips",
+   "amount_bn": 20,
+   "measure": "more than",
+   "certainty": "conditional",
+   "date": "2026-07-01",
+   "note": "Helios racks from 2027, no fixed amount; AMD buys Anthropic shares",
+   "source": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074338/anthropicpbc-sx1ax3.htm"
+  },
+  {
+   "id": 42,
+   "payer": "amd",
+   "payee": "anthropic",
+   "type": "equity",
+   "amount_bn": null,
+   "measure": "Class N shares",
+   "certainty": "conditional",
+   "date": "2026-07-01",
+   "note": "AMD buys Anthropic shares alongside the Helios order",
+   "source": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074338/anthropicpbc-sx1ax3.htm"
+  },
+  {
+   "id": 43,
+   "payer": "anthropic",
+   "payee": "nscale",
+   "type": "cloud",
+   "amount_bn": 44.6,
+   "measure": "up to",
+   "certainty": "conditional",
+   "date": "2026-08-01",
+   "note": "Depends on Nscale financing the capacity",
+   "source": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074338/anthropicpbc-sx1ax3.htm"
+  },
+  {
+   "id": 44,
+   "payer": "anthropic",
+   "payee": "lambda",
+   "type": "cloud",
+   "amount_bn": 41.3,
+   "measure": "contract",
+   "certainty": "up_to",
+   "date": "2026-08-01",
+   "note": "$34.9B of it currently terminable (a lease deadline was missed)",
+   "source": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074338/anthropicpbc-sx1ax3.htm"
+  },
+  {
+   "id": 45,
+   "payer": "privcredit",
+   "payee": "meta",
+   "type": "debt",
+   "amount_bn": 27,
+   "measure": "SPV debt",
+   "certainty": "firm",
+   "date": "2025-10-21",
+   "note": "Hyperion JV: Blue Owl 80% / Meta 20%, >$27B of debt off Meta's balance sheet; Meta guarantees the residual value for 16 years",
+   "source": "https://about.fb.com/news/2025/10/meta-blue-owl-capital-develop-hyperion-data-center/"
+  },
+  {
+   "id": 46,
+   "payer": "meta",
+   "payee": "coreweave",
+   "type": "cloud",
+   "amount_bn": 14.2,
+   "measure": "contract",
+   "certainty": "firm",
+   "date": "2025-09-30",
+   "note": "Up to ~$14.2B to 2031",
+   "source": "https://www.sec.gov/Archives/edgar/data/1769628/000176962825000059/coreweave3q25earningspress.htm"
+  },
+  {
+   "id": 47,
+   "payer": "meta",
+   "payee": "google",
+   "type": "cloud",
+   "amount_bn": 10,
+   "measure": "contract",
+   "certainty": "firm",
+   "date": "2025-08-21",
+   "note": "More than $10B over 6 years",
+   "source": "https://www.cnbc.com/2025/08/21/google-scores-six-year-meta-cloud-deal-worth-over-10-billion.html"
+  },
+  {
+   "id": 48,
+   "payer": "meta",
+   "payee": "oracle",
+   "type": "cloud",
+   "amount_bn": 20,
+   "measure": "contract",
+   "certainty": "reported",
+   "date": "2025-10-16",
+   "note": "~$20B (Bloomberg); Oracle confirmed Meta as a customer",
+   "source": "https://www.cnbc.com/2025/10/16/oracle-confirms-meta-cloud-deal-.html"
+  },
+  {
+   "id": 49,
+   "payer": "meta",
+   "payee": "nvidia",
+   "type": "chips",
+   "amount_bn": null,
+   "measure": "millions of GPUs",
+   "certainty": "firm",
+   "date": "2026-02-17",
+   "note": "'Millions' of GPUs and Grace CPUs, value not disclosed",
+   "source": "https://nvidianews.nvidia.com/news/meta-builds-ai-infrastructure-with-nvidia"
+  },
+  {
+   "id": 50,
+   "payer": "meta",
+   "payee": "amd",
+   "type": "chips",
+   "amount_bn": 100,
+   "measure": "up to (press)",
+   "certainty": "estimate",
+   "date": "2026-02-24",
+   "note": "6 GW; AMD gives Meta a warrant for 160M shares at $0.01. 'Up to ~$100B' is a press estimate",
+   "source": "https://techcrunch.com/2026/02/24/meta-strikes-up-to-100b-amd-chip-deal-as-it-chases-personal-superintelligence/"
+  },
+  {
+   "id": 51,
+   "payer": "amd",
+   "payee": "meta",
+   "type": "warrant",
+   "amount_bn": null,
+   "measure": "160M shares at $0.01",
+   "certainty": "conditional",
+   "date": "2026-02-24",
+   "note": "Warrant for up to 160M AMD shares, vesting 2026–2031 with deliveries; none vested by Mar 2026",
+   "source": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000045/pressreleasedatedfebruary2.htm"
+  },
+  {
+   "id": 52,
+   "payer": "meta",
+   "payee": "nebius",
+   "type": "cloud",
+   "amount_bn": 12,
+   "measure": "dedicated",
+   "certainty": "firm",
+   "date": "2026-03-16",
+   "note": "$12B dedicated capacity, 5 years from early 2027",
+   "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926027886/tm268879d1_ex99-1.htm"
+  },
+  {
+   "id": 53,
+   "payer": "meta",
+   "payee": "nebius",
+   "type": "cloud",
+   "amount_bn": 15,
+   "measure": "optional",
+   "certainty": "up_to",
+   "date": "2026-03-16",
+   "note": "Up to $15B more, at Meta's option",
+   "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926027886/tm268879d1_ex99-1.htm"
+  },
+  {
+   "id": 54,
+   "payer": "nvidia",
+   "payee": "nebius",
+   "type": "equity",
+   "amount_bn": 2,
+   "measure": "investment",
+   "certainty": "firm",
+   "date": "2026-03-01",
+   "note": "$2B; a 9.3% stake",
+   "source": "https://www.cnbc.com/2026/07/21/nebius-stock-nvidia-stake-neocloud.html"
+  },
+  {
+   "id": 55,
+   "payer": "microsoft",
+   "payee": "nebius",
+   "type": "cloud",
+   "amount_bn": 17.4,
+   "measure": "contract",
+   "certainty": "firm",
+   "date": "2025-09-08",
+   "note": "~$17.4B (up to $19.4B) to 2031",
+   "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926052948/nbis-20251231x20f.htm"
+  },
+  {
+   "id": 56,
+   "payer": "microsoft",
+   "payee": "iren",
+   "type": "cloud",
+   "amount_bn": 9.7,
+   "measure": "contract",
+   "certainty": "firm",
+   "date": "2025-11-03",
+   "note": "5 years, 20% prepaid; IREN says $4B of annualised revenue was delayed at a customer's request (Nov 2026)",
+   "source": "https://www.cnbc.com/2026/11/05/iren-earnings-report-q1-2027-.html"
+  },
+  {
+   "id": 57,
+   "payer": "microsoft",
+   "payee": "nscale",
+   "type": "cloud",
+   "amount_bn": 43.8,
+   "measure": "contract",
+   "certainty": "firm",
+   "date": "2025-10-15",
+   "note": "~200k GB300 GPUs, $43.8B to 2033 per Nscale's IPO filing; Microsoft reportedly declined to double Texas",
+   "source": "https://techcrunch.com/2026/09/22/nscales-ipo-will-test-wall-streets-appetite-for-concentrated-ai-bets-once-again/"
+  },
+  {
+   "id": 58,
+   "payer": "microsoft",
+   "payee": "lambda",
+   "type": "cloud",
+   "amount_bn": null,
+   "measure": "multibillion",
+   "certainty": "firm",
+   "date": "2025-11-03",
+   "note": "Value not disclosed",
+   "source": "https://www.cnbc.com/2025/11/03/lambda-ai-microsoft-nvidia.html"
+  },
+  {
+   "id": 59,
+   "payer": "microsoft",
+   "payee": "crusoe",
+   "type": "cloud",
+   "amount_bn": null,
+   "measure": "700–900 MW",
+   "certainty": "reported",
+   "date": "2026-03-24",
+   "note": "Abilene expansion OpenAI and Oracle walked away from",
+   "source": "https://www.bloomberg.com/news/articles/2026-03-24/microsoft-to-rent-texas-data-center-dropped-by-oracle-openai"
+  },
+  {
+   "id": 60,
+   "payer": "nvidia",
+   "payee": "lambda",
+   "type": "cloud",
+   "amount_bn": 1.5,
+   "measure": "leaseback",
+   "certainty": "reported",
+   "date": "2025-09-01",
+   "note": "Nvidia rents back 18k of its own GPUs from Lambda over 4 years",
+   "source": "https://www.theinformation.com/articles/nvidia-quietly-boosts-cloud-ally-1-5-billion-deal-rent-ai-chips"
+  },
+  {
+   "id": 61,
+   "payer": "bonds",
+   "payee": "oracle",
+   "type": "debt",
+   "amount_bn": 18,
+   "measure": "bonds",
+   "certainty": "firm",
+   "date": "2025-09-24",
+   "note": "$18B investment-grade bonds",
+   "source": "https://www.bloomberg.com/news/articles/2025-09-24/oracle-looks-to-raise-15-billion-from-corporate-bond-sale"
+  },
+  {
+   "id": 62,
+   "payer": "bonds",
+   "payee": "oracle",
+   "type": "debt",
+   "amount_bn": 45,
+   "measure": "bonds & equity",
+   "certainty": "firm",
+   "date": "2026-02-02",
+   "note": "2026 plan: $25B 8-tranche bond plus a $20B at-the-market share sale; FY26 total $43B debt + $5B equity",
+   "source": "https://www.sec.gov/Archives/edgar/data/0001341439/000119312526435853/d75538dex991.htm"
+  },
+  {
+   "id": 63,
+   "payer": "privcredit",
+   "payee": "oracle",
+   "type": "debt",
+   "amount_bn": 16,
+   "measure": "project debt",
+   "certainty": "firm",
+   "date": "2026-04-25",
+   "note": "Related Digital's $16B for an Oracle-leased site in Michigan, off Oracle's balance sheet",
+   "source": "https://www.bloomberg.com/news/articles/2026-04-25/oracle-data-center-16-billion-financing-gets-over-the-line"
+  },
+  {
+   "id": 64,
+   "payer": "bonds",
+   "payee": "nebius",
+   "type": "debt",
+   "amount_bn": 9.5,
+   "measure": "converts & debt",
+   "certainty": "firm",
+   "date": "2026-11-12",
+   "note": "$3.75B converts after the Meta deal plus $5.75B in Q3 2026",
+   "source": "https://www.cnbc.com/2026/11/12/nebius-q3-earnings-report-2026.html"
+  }
+ ],
+ "balance_sheets": [
+  {
+   "company": "nvidia",
+   "period": "2026-10-25",
+   "debt": 32.4,
+   "cash": 53.5,
+   "equity": 266.7,
+   "assets": 372.2,
+   "ocf_ttm": 158.9,
+   "capex_ttm": 10.2,
+   "revenue_ttm": 361.8,
+   "rpo": 3.2,
+   "source": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000088/q3fy27pr.htm",
+   "note": "Q3 FY27 press release (10-Q not yet in XBRL); also $99B of equity stakes in AI companies (Jul 2026)"
+  },
+  {
+   "company": "microsoft",
+   "period": "2026-09-30",
+   "debt": 35.5,
+   "leases": 71.0,
+   "cash": 64.5,
+   "equity": 470.5,
+   "assets": 779.4,
+   "ocf_ttm": 195.9,
+   "capex_ttm": 135.9,
+   "revenue_ttm": 346.4,
+   "rpo": 683,
+   "source": "https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/",
+   "note": "Plus $71.0B of finance-lease liabilities; capex excludes finance leases"
+  },
+  {
+   "company": "google",
+   "period": "2026-09-30",
+   "debt": 126.1,
+   "cash": 265.1,
+   "equity": 677.5,
+   "assets": 1003.3,
+   "ocf_ttm": 179.6,
+   "capex_ttm": 159.8,
+   "revenue_ttm": 471.1,
+   "rpo": 567.7,
+   "source": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000084/"
+  },
+  {
+   "company": "amazon",
+   "period": "2026-09-30",
+   "debt": 181.3,
+   "leases": 14.5,
+   "cash": 114.2,
+   "equity": 613.6,
+   "assets": 1243.4,
+   "ocf_ttm": 168.3,
+   "capex_ttm": 215.2,
+   "revenue_ttm": 797.5,
+   "rpo": 578,
+   "source": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/",
+   "note": "RPO is AWS's backlog; ~$100B of operating leases besides"
+  },
+  {
+   "company": "meta",
+   "period": "2026-09-30",
+   "debt": 83.7,
+   "cash": 82.4,
+   "equity": 272.4,
+   "assets": 478.8,
+   "ocf_ttm": 133.1,
+   "capex_ttm": 104.4,
+   "revenue_ttm": 241.6,
+   "purchase_obligations": 355.7,
+   "source": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026066773/",
+   "note": "Hyperion's >$27B debt is off the balance sheet; $355.7B of unrecorded purchase obligations"
+  },
+  {
+   "company": "oracle",
+   "period": "2026-08-31",
+   "debt": 125.3,
+   "cash": 37.1,
+   "equity": 66.8,
+   "assets": 303.3,
+   "ocf_ttm": 46.9,
+   "capex_ttm": 75.7,
+   "revenue_ttm": 71.8,
+   "rpo": 664,
+   "source": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526389274/orcl-20260831.htm",
+   "note": "~13% of RPO recognised within 12 months; >50% of it is OpenAI (BofA)"
+  },
+  {
+   "company": "coreweave",
+   "period": "2026-09-30",
+   "debt": 47.5,
+   "cash": 4.2,
+   "equity": 4.0,
+   "assets": 91.5,
+   "ocf_ttm": 7.2,
+   "capex_ttm": 27.6,
+   "revenue_ttm": 9.9,
+   "rpo": 132.3,
+   "source": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000465/crwv-20260930.htm"
+  },
+  {
+   "company": "amd",
+   "period": "2026-09-26",
+   "debt": 7.1,
+   "cash": 15.8,
+   "equity": 68.4,
+   "assets": 94.8,
+   "ocf_ttm": 9.1,
+   "capex_ttm": 2.1,
+   "revenue_ttm": 45.4,
+   "source": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000191/"
+  },
+  {
+   "company": "broadcom",
+   "period": "2026-08-02",
+   "debt": 61.1,
+   "cash": 24.0,
+   "equity": 99.7,
+   "assets": 188.1,
+   "ocf_ttm": 40.7,
+   "capex_ttm": 1.25,
+   "revenue_ttm": 89.1,
+   "rpo": 179.2,
+   "source": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000080/"
+  },
+  {
+   "company": "nebius",
+   "period": "2026-09-30",
+   "debt": 14.19,
+   "cash": 7.43,
+   "equity": 12.3,
+   "assets": 38.74,
+   "ocf_ttm": null,
+   "capex_ttm": null,
+   "revenue_ttm": null,
+   "rpo": 21.3,
+   "source": "https://www.sec.gov/Archives/edgar/data/0001513845/000110465926126008/tm2629571d1_ex99-1.htm",
+   "note": "Quarterly reports aren't in XBRL; 9 months: OCF 4.23, capex 15.43, revenue 1.96; RPO at end 2025"
+  },
+  {
+   "company": "spacex",
+   "period": "2026-09-30",
+   "debt": 37.9,
+   "cash": 89.9,
+   "equity": 176.8,
+   "assets": 254.0,
+   "ocf_ttm": null,
+   "capex_ttm": null,
+   "revenue_ttm": null,
+   "rpo": 63.0,
+   "source": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026066880/",
+   "note": "9 months: OCF 13.1, capex 48.1 (>$16.4B of Q3's $19.6B for AI), revenue 27.1"
+  },
+  {
+   "company": "softbank",
+   "period": "2026-09-30",
+   "debt": 214.3,
+   "cash": 47.2,
+   "equity": 123.3,
+   "assets": 441.0,
+   "source": "https://group.softbank/media/Project/sbg/sbg/pdf/ir/financials/financial_reports/financial-report_q2fy2026_01_en.pdf",
+   "note": "Consolidated, IFRS, converted at ¥157.35 per $: debt ¥33.72T, cash ¥7.43T, equity ¥19.40T, assets ¥69.39T. Standalone net debt ¥11.3T ($72B), loan-to-value 15.9%"
+  }
+ ],
+ "labs": [
+  {
+   "company": "openai",
+   "metric": "Valuation (last closed round)",
+   "value_bn": 852,
+   "date": "2026-03-31",
+   "source": "https://www.cnbc.com/2026/03/31/openai-funding-round-ipo.html"
+  },
+  {
+   "company": "openai",
+   "metric": "Valuation (round in progress)",
+   "value_bn": 1250,
+   "date": "2026-10-31",
+   "source": "https://www.cnbc.com/2026/10/31/openai-fundraising-20-billion-valuation.html",
+   "note": "Up to $20B at ~$1.25T post-money, cut from $30B at $1.4T"
+  },
+  {
+   "company": "openai",
+   "metric": "Revenue run-rate",
+   "value_bn": 50,
+   "date": "2026-09-30",
+   "source": "https://www.cnbc.com/2026/10/08/open-ai-revenue-nvidia-oracle-coreweave.html",
+   "note": "~$68–70B counting partners' gross revenue"
+  },
+  {
+   "company": "openai",
+   "metric": "Revenue forecast 2030",
+   "value_bn": 280,
+   "date": "2026-02-20",
+   "source": "https://www.bloomberg.com/news/articles/2026-02-20/openai-forecasts-its-revenue-will-top-280-billion-in-2030"
+  },
+  {
+   "company": "openai",
+   "metric": "Cash burn 2026–2030 (projected)",
+   "value_bn": 278,
+   "date": "2026-09-18",
+   "source": "https://www.bloomberg.com/news/articles/2026-09-18/openai-projects-burning-through-278-billion-by-2030-ft-says",
+   "note": "Up from $180B in the earlier plan (FT)"
+  },
+  {
+   "company": "openai",
+   "metric": "Compute commitments to 2030",
+   "value_bn": 600,
+   "date": "2026-02-20",
+   "source": "https://www.cnbc.com/2026/02/20/openai-resets-spend-expectations-targets-around-600-billion-by-2030.html",
+   "note": "Reset from the '$1.4 trillion' of late 2025"
+  },
+  {
+   "company": "anthropic",
+   "metric": "Valuation at the IPO (fully diluted)",
+   "value_bn": 1500,
+   "date": "2026-11-18",
+   "source": "https://www.cnbc.com/2026/11/18/anthropic-ipo-ai-offering-price.html",
+   "note": "$83 a share, $81.3B raised: the largest IPO on record"
+  },
+  {
+   "company": "anthropic",
+   "metric": "Revenue run-rate",
+   "value_bn": 65,
+   "date": "2026-07-31",
+   "source": "https://www.cnbc.com/2026/10/26/anthropic-ipo-live-updates-ai-s-1-filing.html"
+  },
+  {
+   "company": "anthropic",
+   "metric": "Revenue, 9 months to Sep 2026",
+   "value_bn": 33.2,
+   "date": "2026-09-30",
+   "source": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074338/anthropicpbc-sx1ax3.htm",
+   "note": "Operating loss $1.3B; operating cash flow +$6.6B"
+  },
+  {
+   "company": "anthropic",
+   "metric": "Total commitments",
+   "value_bn": 900.9,
+   "date": "2026-09-30",
+   "source": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074338/anthropicpbc-sx1ax3.htm",
+   "note": "$451.6B before 2031, $70.7B within 12 months; $186.2B subject to termination rights or conditions"
+  },
+  {
+   "company": "spacex",
+   "metric": "AI segment revenue, Q3 2026",
+   "value_bn": 7.56,
+   "date": "2026-10-20",
+   "source": "https://techcrunch.com/2026/10/20/spacexs-ai-business-is-beating-expectations/",
+   "note": "Segment profit $431M"
+  }
+ ],
+ "projections": [
+  {
+   "who": "Sequoia ('AI's $600B question')",
+   "what": "Annual AI revenue needed",
+   "value_bn": 600,
+   "year": 2024,
+   "date": "2024-06-20",
+   "kind": "needed",
+   "source": "https://www.sequoiacap.com/article/ais-600b-question/"
+  },
+  {
+   "who": "Goldman Sachs",
+   "what": "Annual AI revenue to break even on depreciation and running costs",
+   "value_bn": 350,
+   "year": 2026,
+   "date": "2026-11-04",
+   "kind": "needed",
+   "source": "https://www.goldmansachs.com/pdfs/insights/goldman-sachs-research/is-the-ai-investment-cycle-durable/TOM-AI-investment-sustainability-redacted.pdf"
+  },
+  {
+   "who": "JPMorgan",
+   "what": "Annual revenue, in perpetuity, for a 10% return on the build-out to 2030",
+   "value_bn": 650,
+   "year": 2030,
+   "date": "2025-11-01",
+   "kind": "needed",
+   "source": "https://www.cnbc.com/2026/05/21/ai-spending-expected-to-top-1-trillion-in-2-years-why-that-estimate-may-be-too-low.html"
+  },
+  {
+   "who": "Bain (2025)",
+   "what": "New annual revenue needed by 2030",
+   "value_bn": 2000,
+   "year": 2030,
+   "date": "2025-09-23",
+   "kind": "needed",
+   "source": "https://www.bain.com/about/media-center/press-releases/20252/$2-trillion-in-new-revenue-needed-to-fund-ais-scaling-trend---bain--companys-6th-annual-global-technology-report/"
+  },
+  {
+   "who": "Bain (2026)",
+   "what": "Annual revenue needed by 2031 (existing services up to $1.8T)",
+   "value_bn": 6000,
+   "year": 2031,
+   "date": "2026-09-29",
+   "kind": "needed",
+   "source": "https://www.bain.com/about/media-center/press-releases/2026/global-ai-market-could-hit-$6-trillion-annually-by-2031-through-unlocking-value-and-innovation--bain--cos-7th-global-technology-report/"
+  },
+  {
+   "who": "Goldman Sachs",
+   "what": "AI capex in 2026",
+   "value_bn": 765,
+   "year": 2026,
+   "date": "2026-04-01",
+   "kind": "capex",
+   "source": "https://www.goldmansachs.com/insights/articles/tracking-trillions-the-assumptions-shaping-scale-of-the-ai-build-out"
+  },
+  {
+   "who": "Goldman Sachs",
+   "what": "AI capex in 2031",
+   "value_bn": 1600,
+   "year": 2031,
+   "date": "2026-04-01",
+   "kind": "capex",
+   "source": "https://www.goldmansachs.com/insights/articles/tracking-trillions-the-assumptions-shaping-scale-of-the-ai-build-out"
+  },
+  {
+   "who": "Morgan Stanley",
+   "what": "Data-centre financing gap 2025–28 (of $2.9T capex)",
+   "value_bn": 1500,
+   "year": 2028,
+   "date": "2025-07-01",
+   "kind": "financing",
+   "source": "https://www.morganstanley.com/content/dam/msdotcom/en/assets/pdfs/Research_Bridging-Data-Center-Gap.pdf",
+   "note": "~$800B expected from private credit"
+  },
+  {
+   "who": "OpenAI + Anthropic",
+   "what": "Revenue run-rate, late 2026",
+   "value_bn": 115,
+   "year": 2026,
+   "date": "2026-09-30",
+   "kind": "actual",
+   "source": "https://www.cnbc.com/2026/10/08/open-ai-revenue-nvidia-oracle-coreweave.html",
+   "note": "OpenAI ~$50B (Sep) + Anthropic ~$65B (Jul); the two largest model sellers"
+  }
+ ],
+ "capex_2026": [
+  {
+   "company": "amazon",
+   "capex_bn": 220,
+   "basis": "2026 guidance",
+   "source": "https://www.cnbc.com/investingclub/2026/10/29/were-cutting-our-amazon-price-target-after-a-tough-quarter-but-it-isnt-all-bad.html"
+  },
+  {
+   "company": "google",
+   "capex_bn": 200,
+   "basis": "2026 guidance $195–205B",
+   "source": "https://www.cnbc.com/2026/10/29/microsoft-google-ai-capex-estimates.html"
+  },
+  {
+   "company": "microsoft",
+   "capex_bn": 170,
+   "basis": "Guidance, cut from $175B (fiscal or calendar year unclear)",
+   "source": "https://www.cnbc.com/2026/10/29/microsoft-google-ai-capex-estimates.html"
+  },
+  {
+   "company": "meta",
+   "capex_bn": 140,
+   "basis": "2026 guidance $135–145B",
+   "source": "https://www.cnbc.com/2026/10/29/microsoft-google-ai-capex-estimates.html"
+  },
+  {
+   "company": "oracle",
+   "capex_bn": 70,
+   "basis": "FY27 (to May 2027), net",
+   "source": "https://www.cnbc.com/2026/06/10/oracle-orcl-q4-earnings-report-2026.html"
+  },
+  {
+   "company": "nebius",
+   "capex_bn": 27,
+   "basis": "FY26 guidance",
+   "source": "https://www.cnbc.com/2026/11/12/nebius-q3-earnings-report-2026.html"
+  },
+  {
+   "company": "coreweave",
+   "capex_bn": 38,
+   "basis": "FY26 guidance $37–39B",
+   "source": "https://www.cnbc.com/2026/11/10/coreweave-crwv-q3-earnings-report-2026.html"
+  }
+ ],
+ "depreciation": [
+  {
+   "company": "meta",
+   "life": "5.5 years for servers (from Jan 2025)",
+   "source": "https://www.sec.gov/Archives/edgar/data/1326801/000132680125000014/meta-12312024xexhibit991.htm"
+  },
+  {
+   "company": "amazon",
+   "life": "6 years, back to 5 for some servers (Feb 2025)",
+   "source": "https://www.sec.gov/Archives/edgar/data/1018724/000110465925033453/tm254123d4_ars.pdf"
+  },
+  {
+   "company": "microsoft",
+   "life": "2–6 years; FY26 depreciation $34.3B (FY25 $22.0B)",
+   "source": "https://www.sec.gov/Archives/edgar/data/789019/000119312526323660/msft-20260630.htm"
+  },
+  {
+   "company": "google",
+   "life": "Up to 6 years (as reported by CNBC)",
+   "source": "https://www.cnbc.com/2025/11/14/ai-gpu-depreciation-coreweave-nvidia-michael-burry.html"
+  },
+  {
+   "company": "critics",
+   "life": "Michael Burry: 2–3 years in practice; Goldman: AI capex depreciates ~18% a year",
+   "source": "https://www.cnbc.com/2025/11/14/ai-gpu-depreciation-coreweave-nvidia-michael-burry.html"
+  }
+ ],
+ "caveats": [
+  "**Headline amounts are not cash.** Many are ceilings ('up to'), options, letters of intent or estimates: Nvidia's $100B for OpenAI was never finalised; Stargate's '$500B' is a target; $186.2B of Anthropic's commitments can be terminated or depend on conditions. Line style shows which (solid firm, dashed up to/conditional, dotted reported/estimate).",
+  "**Money goes round.** Suppliers fund their customers, who buy from them: Nvidia invests in OpenAI, xAI, CoreWeave, Nebius and Anthropic and backstops their capacity; AMD gives OpenAI and Meta warrants for up to ~10% of AMD each; Broadcom lends Anthropic $42B to pay Broadcom's own rent; Amazon and Google fund Anthropic, which commits ≥$110B and ≥$121B back to them. CoreWeave's CEO calls the circularity critique 'fundamentally flawed'.",
+  "**Off the balance sheet.** Meta's Hyperion (80% Blue Owl SPV, >$27B debt, Meta guarantees the residual value), developer-financed Oracle sites ($16B Related Digital), an Apollo/Blackstone $36B chip SPV for Anthropic, xAI's GPU SPV, and lease liabilities (Microsoft $71B finance leases, Amazon ~$100B operating leases) are not in 'debt'.",
+  "**Concentration.** More than half of Oracle's $664B backlog is OpenAI (BofA); OpenAI was ~11% of Microsoft's quarter; Anthropic paid SpaceX ~35% of its Q3 revenue.",
+  "**Definitions differ.** Run-rates (OpenAI ~$50B, or ~$68B counting partners), backlog vs RPO, capex with or without finance leases, IFRS in yen (SoftBank) and NT$ (TSMC). SEC's live figures use each company's own tags; a company missing from a quarter's frame (different fiscal calendar, or not yet filed) falls back to the curated filing figures.",
+  "**Press-reported figures** (WSJ, Bloomberg, The Information) are marked 'reported': neither party has confirmed them. Everything is as of 28 November 2026, after an Oct–Nov tech sell-off."
+ ]
+}

@@ -1,0 +1,18 @@
+{
+  "graph/caption": "side",
+  "graph/content": {
+    "$file": "graphs/net-interest-against-the-largest-outlays.js"
+  },
+  "graph/description": "**Net interest against the largest outlays, by fiscal year** ([Monthly Treasury Statement](https://fiscaldata.treasury.gov/datasets/monthly-treasury-statement/), table 9, September): in **FY2026 net interest was $1,052 billion, 14.2% of all $7.40 trillion of outlays**, third after Social Security ($1,667 billion) and Medicare ($1,073 billion), ahead of Health ($1,026 billion) and National Defense ($965 billion).\n\nIn FY2015 it was $223 billion, 6.1% of outlays and sixth of the seven shown. It is now **4.7 times** its FY2015 level, against 1.9 times for Social Security and 1.6 times for defense. It passed Medicare and National Defense in FY2024 ($882 billion).\n\n**Caveat:** *net* interest subtracts interest the government receives (from the trust funds' own holdings and its loans), so it is smaller than the interest expense on the previous slide. The MTS table starts in FY2015 in this API. Functions are budget categories: *Health* is mostly Medicaid.\n\n**Next:** drill into the current year month by month (the same table, `current_month_rcpt_outly_amt`); expand to the receipts side (individual income taxes, customs) to see what interest is paid with.",
+  "graph/dynamic?": false,
+  "graph/id": "8174a106-9dd8-5585-a6ed-3141c8705987",
+  "graph/inputs": [],
+  "graph/language": "javascript",
+  "graph/name": "Net interest against the largest outlays",
+  "graph/node": {
+    "node/created": 4,
+    "node/x": 1460,
+    "node/y": 1280
+  },
+  "graph/parent": ["data/id", "ad96f0c0-78cd-5370-bec0-da2e327309ed"]
+}

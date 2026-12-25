@@ -1,0 +1,18 @@
+{
+  "graph/caption": "side",
+  "graph/content": {
+    "$file": "graphs/how-fast-the-newest-python-is-picked-up-by-pkg.js"
+  },
+  "graph/description": "**The newest releases' daily share of downloads** (versions released up to 400 days before the window opened, plus pre-releases). Python **3.15** was released on 9 October 2026: numpy's share on 3.15 went from 0.08% that day to 0.35% a week later and **1.1% two months on** (9 December), while 3.14, a year old, sits at about 9%. In boto3, 3.15 is at 0.6% after two months. Pre-releases (3.16 alpha) show up as a thin line, from people testing early.\n\n**Caveat:** a package's wheels for a new Python arrive days to weeks after the release, and the first users are its own CI; adoption by users is slower than this line. **Next:** compare packages in the dropdown: which are picked up on a new Python first (3.15's share of the last 30 days: setuptools 2.5%, django 1.9%, numpy 0.8%, boto3 0.4%).",
+  "graph/dynamic?": false,
+  "graph/id": "a66835d2-9c8b-5ee3-b493-bc30d2ec782a",
+  "graph/inputs": [],
+  "graph/language": "javascript",
+  "graph/name": "How fast the newest Python is picked up by {{pkg}}",
+  "graph/node": {
+    "node/created": 4,
+    "node/x": 1920,
+    "node/y": 800
+  },
+  "graph/parent": ["data/id", "4ccb4bce-c20c-52bc-a8a4-ad853335dcf3"]
+}

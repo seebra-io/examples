@@ -1,0 +1,19 @@
+{
+  "transformation/content": {
+    "$file": "transforms/local-trend-and-the-detrended-seasonal-cycle.polars.py"
+  },
+  "transformation/data-child": ["data/id", "8c61c1eb-d74d-5b0f-82c5-4fbf12a9489d"],
+  "transformation/dynamic?": true,
+  "transformation/environment": "runtime",
+  "transformation/id": "c216d4aa-b564-5366-888a-7a79a489b863",
+  "transformation/inputs": [],
+  "transformation/language": "polars",
+  "transformation/name": "Local trend and the detrended seasonal cycle",
+  "transformation/name?": true,
+  "transformation/node": {
+    "node/x": 1920,
+    "node/y": 80
+  },
+  "transformation/parent": ["data/id", "1b5bddfc-195e-538f-b387-8677e8e131bc"],
+  "transformation/units": "{}"
+}

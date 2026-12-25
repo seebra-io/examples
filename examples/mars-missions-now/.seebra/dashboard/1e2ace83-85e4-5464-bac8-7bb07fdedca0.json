@@ -1,4 +1,5 @@
 {
+  "buttons": [],
   "dashboard/id": "1e2ace83-85e4-5464-bac8-7bb07fdedca0",
   "datas": [
     ["data/id", "8ef4cc4d-a622-5f61-b594-591d04b34803"],
@@ -10,6 +11,7 @@
     ["datasource/id", "30c5b994-4ad0-5c43-8ef6-107931b71cd5"]
   ],
   "description": "Every spacecraft working at Mars in November 2026, and the ones that stopped: two rovers on the ground and a fleet of orbiters from six space agencies. When each arrived and how long it has been there, where the surface missions are on NASA's map, how high each orbiter flies, and what each one carries. Status and dates are sourced per mission.",
+  "fits": [],
   "graphs": [
     ["graph/id", "4e04ee79-c0eb-5bb3-84b3-ce2258a234ee"],
     ["graph/id", "2341e3f8-3122-53a0-9484-0ae9d5884841"],
@@ -17,6 +19,7 @@
     ["graph/id", "f6b0dc2f-f38d-5b92-a5a0-e9c6e963578c"]
   ],
   "grids": [],
+  "models": [],
   "name": "Missions at Mars now",
   "parameters": [],
   "queries": [

@@ -1,0 +1,10 @@
+{
+  "data/id": "d965ebf2-32b0-5eba-8060-6f5438263f68",
+  "data/name": "Vocabulary growth with Heaps' β and K data",
+  "data/node": {
+    "node/x": 2530,
+    "node/y": 560
+  },
+  "data/parent": ["transformation/id", "b2a0754e-cb49-5a72-9e45-91c2ef861243"],
+  "data/type": "json"
+}

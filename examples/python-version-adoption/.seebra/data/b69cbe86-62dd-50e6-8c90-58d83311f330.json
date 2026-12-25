@@ -1,0 +1,10 @@
+{
+  "data/id": "b69cbe86-62dd-50e6-8c90-58d83311f330",
+  "data/name": "{{pkg}}: daily downloads by Python version (180 days) data",
+  "data/node": {
+    "node/x": 820,
+    "node/y": 320
+  },
+  "data/parent": ["query/id", "3da21aa9-75d1-58c9-916b-65dd167314ee"],
+  "data/type": "json"
+}

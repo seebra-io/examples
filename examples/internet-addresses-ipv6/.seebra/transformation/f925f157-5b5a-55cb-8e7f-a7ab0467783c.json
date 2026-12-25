@@ -1,0 +1,19 @@
+{
+  "transformation/content": {
+    "$file": "transforms/population-per-country-iso2.polars.py"
+  },
+  "transformation/data-child": ["data/id", "df5959bc-6b45-5d88-8db0-b63f5a613997"],
+  "transformation/dynamic?": true,
+  "transformation/environment": "runtime",
+  "transformation/id": "f925f157-5b5a-55cb-8e7f-a7ab0467783c",
+  "transformation/inputs": [],
+  "transformation/language": "polars",
+  "transformation/name": "Population per country (ISO2)",
+  "transformation/name?": true,
+  "transformation/node": {
+    "node/x": 1000,
+    "node/y": 80
+  },
+  "transformation/parent": ["data/id", "1a31024f-e8ba-5f11-bad4-e2b268645887"],
+  "transformation/units": "{}"
+}

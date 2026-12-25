@@ -1,0 +1,20 @@
+{
+  "graph/caption": "side",
+  "graph/content": {
+    "$file": "graphs/ipv4-runs-out-addresses-delegated-per-year-by.js"
+  },
+  "graph/description": "**IPv4 addresses delegated per year**, by regional internet registry (RIR), from the 3.69 billion addresses in today's delegation files. The peak was **2010: 229 M addresses**, 2011 197 M; then each registry reached its last block (dashed) and the flow fell to 56 M in 2013 and **23 M in 2026**, almost all of it ARIN (22 M: transfers and returned space, which ARIN re-dates). What is still free today: APNIC 2.85 M addresses, AFRINIC 0.56 M, RIPE NCC and LACNIC 2,816 each, ARIN none (hover a bar).\n\n**Caveat:** a record keeps the date of its latest delegation, so transferred or reissued blocks move to recent years and the 1990s show only what is still held from them. The US holds 1.61 billion (44%) of all delegated IPv4.\n\n**Next:** drill down to a registry's transfer log (ARIN, RIPE NCC and APNIC publish them) for the market that replaced the free pools; expand to IPv6 on the next slide.\n\nSource: [NRO combined delegation stats](https://www.nro.net/about/rirs/statistics/), 12 Dec 2026.",
+  "graph/dynamic?": false,
+  "graph/id": "3bda1220-b9a1-5c1e-87b1-c1f9011d1420",
+  "graph/inputs": [
+    ["data/id", "0b5fdccb-ee10-5734-892b-bc4e74f453bd"]
+  ],
+  "graph/language": "javascript",
+  "graph/name": "IPv4 runs out: addresses delegated per year, by registry",
+  "graph/node": {
+    "node/created": 1,
+    "node/x": 1000,
+    "node/y": 800
+  },
+  "graph/parent": ["data/id", "407b49e2-49db-53af-b47b-aa71d9c77823"]
+}

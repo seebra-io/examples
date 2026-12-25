@@ -1,0 +1,21 @@
+{
+  "transformation/content": {
+    "$file": "transforms/masters-how-the-replies-to-1-e4-changed-before.polars.py"
+  },
+  "transformation/data-child": ["data/id", "53b61b2d-cd40-59f6-b91a-461fdf9a1268"],
+  "transformation/dynamic?": true,
+  "transformation/environment": "runtime",
+  "transformation/id": "99655695-49c4-50ae-b012-2a8cb7502d49",
+  "transformation/inputs": [
+    ["data/id", "a3810a84-3598-5b05-b27d-af59a0ad2241"]
+  ],
+  "transformation/language": "polars",
+  "transformation/name": "Masters: how the replies to 1.e4 changed, before 2000 against since {{since}}",
+  "transformation/name?": true,
+  "transformation/node": {
+    "node/x": 1000,
+    "node/y": 800
+  },
+  "transformation/parent": ["data/id", "e8f94c19-a350-56a1-9e28-359f7c98e6ec"],
+  "transformation/units": "{\"old_share\":\"%\",\"new_share\":\"%\",\"change\":\"%\",\"old_draw\":\"%\",\"new_draw\":\"%\"}"
+}

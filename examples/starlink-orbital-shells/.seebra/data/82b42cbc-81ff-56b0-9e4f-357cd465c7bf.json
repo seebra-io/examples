@@ -1,0 +1,10 @@
+{
+  "data/id": "82b42cbc-81ff-56b0-9e4f-357cd465c7bf",
+  "data/name": "Five constellations in one table data",
+  "data/node": {
+    "node/x": 1150,
+    "node/y": 80
+  },
+  "data/parent": ["transformation/id", "5a5aafcf-ed42-59a0-a33b-cbd34377841f"],
+  "data/type": "json"
+}

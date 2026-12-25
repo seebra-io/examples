@@ -1,0 +1,10 @@
+{
+  "data/id": "910845ff-386f-5bc5-98b3-247de3da237a",
+  "data/name": "Panel: coverage, cases, population and immunity per country and year data",
+  "data/node": {
+    "node/x": 1150,
+    "node/y": 320
+  },
+  "data/parent": ["transformation/id", "c982b3a1-30e8-5da3-8e0a-83b16f07537a"],
+  "data/type": "json"
+}

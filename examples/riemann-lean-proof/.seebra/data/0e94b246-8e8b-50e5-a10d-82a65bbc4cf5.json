@@ -1,0 +1,12 @@
+{
+  "data/id": "0e94b246-8e8b-50e5-a10d-82a65bbc4cf5",
+  "data/name": "Every verification run",
+  "data/node": {
+    "node/created": 11,
+    "node/x": 690,
+    "node/y": 1040
+  },
+  "data/parent": ["transformation/id", "380d61f0-a995-5b11-9a68-ba9178b50c7e"],
+  "data/presentation?": true,
+  "data/type": "json"
+}

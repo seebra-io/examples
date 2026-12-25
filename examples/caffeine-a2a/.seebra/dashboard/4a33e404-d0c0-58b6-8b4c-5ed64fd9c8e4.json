@@ -1,4 +1,5 @@
 {
+  "buttons": [],
   "dashboard/id": "4a33e404-d0c0-58b6-8b4c-5ed64fd9c8e4",
   "datas": [
     ["data/id", "810b5f3c-9053-5949-a695-b2eb34a6cdbb"],
@@ -26,11 +27,13 @@
     ["datasource/id", "8577f809-380e-58e1-a7e5-74b942f3fb63"]
   ],
   "description": "Caffeine bound in its real target, the human adenosine A2A receptor (RCSB 5MZP, 2.1 Å), in 3D, against adenosine, the agonist it blocks (2YDO, 3.0 Å). Contacts are computed from the coordinates: receptor atoms within 5 Å of each ligand and, per residue, an H-bond candidate (N/O pair under 3.5 Å), π-stacking (ring centroids within 5.5 Å) or a hydrophobic contact (C–C under 4 Å), with GPCRdb's helix positions (Ballesteros–Weinstein) and UniProt's binding sites. Idea: a molecule can block a receptor by fitting its pocket without activating it. Caffeine has adenosine's purine core but no ribose: it keeps the purine contacts (stacking on Phe168 in ECL2, an H-bond to Asn253, 6.55) and makes none of the ribose contacts (Ser277 7.42, His278 7.43, Thr88, His250) that adenosine makes (Lebon et al. 2011 tie those to agonist activation). Hover residues, atoms and dashed lines; the buttons add caffeine's second modelled orientation and adenosine, fitted onto 5MZP's pocket (19 Cα, RMSD about 1 Å). Caveats: crystal structures are static snapshots of thermostabilised, mutated receptors (5MZP has Ala at 88 and 277, where 2YDO keeps Thr and Ser); caffeine is modelled in two orientations (55% and 45%); contacts are distance cutoffs, not energies, and say nothing of affinity or dynamics; hydrogens are not in the models, so H-bonds are candidates. A1 is a caffeine target too (its xanthine structures: 5N2S, Cheng et al. 2017, doi:10.1016/j.str.2017.06.012). Papers: 5MZP doi:10.1016/j.str.2017.06.012, 2YDO doi:10.1038/nature10136.",
+  "fits": [],
   "graphs": [
     ["graph/id", "01c99a5d-4d37-52cc-9e59-096343668141"],
     ["graph/id", "2ac36e57-2837-51d8-a7a0-fb7f8d06e422"]
   ],
   "grids": [],
+  "models": [],
   "name": "Caffeine in its receptor",
   "parameters": [],
   "queries": [

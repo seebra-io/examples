@@ -1,4 +1,5 @@
 {
+  "buttons": [],
   "dashboard/id": "3658e2f5-7d93-5a39-880b-fc9a1be8658a",
   "datas": [
     ["data/id", "5a385e71-1352-510a-b50e-4d47ef37e169"],
@@ -17,12 +18,14 @@
     ["datasource/id", "89a9a431-6cf0-59ee-bf87-0f22f3c34388"]
   ],
   "description": "Question: is the Sun's 11-year cycle in the numbers themselves, and why 11 and not 22? Idea: the periodogram (a Fourier transform for real data): for each trial period P, |Σ x(t) e^(−2πit/P)|² measures how much of the series repeats at that period. NOAA SWPC's JSON copy of SILSO's monthly sunspot number (1749 to now, version 2) is averaged per year in Polars, and SQL evaluates 400 trial periods from 3 to 150 years. One sharp peak stands at 11.0 years (the Schwabe cycle), with shoulders near 10 and 12 years and a Gleissberg bump near 100. The minima of the 13-month smoothed series (lowest within ±4 years), found in Polars with a cross-join window, number the cycles as SILSO does and give their lengths (mean 11.0 years, 9 to 13.6). Aha: flip the sign of every other cycle, as the Sun's magnetic polarity flips, and the peak moves to about 22 years, the Hale cycle; counting sunspots rectifies the magnetic signal and doubles its frequency. Caveats: early values (before about 1850) rest on sparse observations; the 13-month smoothing is SILSO's and missing for the last six months; the periodogram of a quasi-periodic signal is broad; the sign flip assumes strict alternation (Hale's law), which magnetograms confirm only since 1908. Next: the F10.7 radio flux (same file, since 1947) against sunspots; the SWPC cycle-25 prediction; the Waldmeier effect (strong cycles rise faster: r = −0.75 between peak and rise time over the 24 complete cycles, chart 3).",
+  "fits": [],
   "graphs": [
     ["graph/id", "2c0e91b9-5bab-54ae-86a0-1bf0a024077b"],
     ["graph/id", "573c51e7-428b-50d1-9176-6e43a60b2cd1"],
     ["graph/id", "d12bb529-63b3-54f9-a3a6-a9e6f176d032"]
   ],
   "grids": [],
+  "models": [],
   "name": "The solar cycle, found by a periodogram",
   "ontology": {
     "$file": ".seebra/dashboard/3658e2f5-7d93-5a39-880b-fc9a1be8658a.ontology.json",

@@ -1,0 +1,10 @@
+{
+  "data/id": "7ff7ed6b-40ac-5ab1-bf02-d7f9c5b45205",
+  "data/name": "Discoveries per year and facility data",
+  "data/node": {
+    "node/x": 1610,
+    "node/y": 1280
+  },
+  "data/parent": ["transformation/id", "f4e50ff4-d2a9-5929-8ee3-0950eccc9dcc"],
+  "data/type": "json"
+}

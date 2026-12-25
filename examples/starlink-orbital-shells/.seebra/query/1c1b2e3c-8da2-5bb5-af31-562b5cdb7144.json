@@ -1,0 +1,19 @@
+{
+  "query/data-child": ["data/id", "37edd435-7323-5a60-8bb4-97f593d06a30"],
+  "query/datasource": ["datasource/id", "ab98822a-7bfb-5b85-84b1-94aed035eeaf"],
+  "query/dynamic?": true,
+  "query/format": "json",
+  "query/headers": "{}",
+  "query/id": "1c1b2e3c-8da2-5bb5-af31-562b5cdb7144",
+  "query/key": "",
+  "query/method": "GET",
+  "query/name": "Guowang (China SatNet, CelesTrak's hulianwang): current element sets",
+  "query/node": {
+    "node/x": 540,
+    "node/y": 1040
+  },
+  "query/params": "{\"GROUP\":\"hulianwang\",\"FORMAT\":\"json\"}",
+  "query/path": "/NORAD/elements/gp.php",
+  "query/request-body": "",
+  "query/units": "{}"
+}

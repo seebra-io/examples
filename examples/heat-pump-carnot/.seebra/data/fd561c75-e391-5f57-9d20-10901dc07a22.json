@@ -1,10 +1,10 @@
 {
   "data/id": "fd561c75-e391-5f57-9d20-10901dc07a22",
-  "data/name": "System 700, London (radiators): daily stats, Nov 2025 – Oct 2026 data",
+  "data/name": "Days: Cheshire (underfloor + radiators) data",
   "data/node": {
-    "node/x": 820,
-    "node/y": 800
+    "node/x": 690,
+    "node/y": 80
   },
-  "data/parent": ["query/id", "3834fb55-22db-59ff-a235-a9d8b9f5078e"],
+  "data/parent": ["transformation/id", "3834fb55-22db-59ff-a235-a9d8b9f5078e"],
   "data/type": "json"
 }

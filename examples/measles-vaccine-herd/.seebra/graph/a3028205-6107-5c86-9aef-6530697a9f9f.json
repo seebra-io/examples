@@ -1,0 +1,20 @@
+{
+  "graph/caption": "side",
+  "graph/content": {
+    "$file": "graphs/the-resurgence-after-2019-per-who-region.js"
+  },
+  "graph/description": "**The resurgence after 2019, region by region.** Mean yearly reported cases 2022–25 against 2016–19:\n\n- **Eastern Mediterranean ×2.5** (31,556 → 78,274 a year: Yemen, Pakistan, Iraq and Afghanistan);\n- **South-East Asia ×1.6** (24,218 → 38,825: India 2023, Indonesia 2025);\n- **Europe ×1.1** (56,288 → 62,840: the 2019 Ukraine wave, then Romania, Kazakhstan, Kyrgyzstan and Azerbaijan in 2023–24);\n- **Africa ×1.05**, about 220,000 a year in both periods, the largest burden by far, and immunity stuck near 69%;\n- **Western Pacific ×0.7** and **Americas ×0.3** lower, the Americas after Brazil's and Venezuela's 2018–19 epidemics; there, most cases since 2022 are Mexico's (6,586) and Canada's (5,234).\n\n**Caveat:** 2020–21 are low partly because surveillance and travel stopped, not only because measles did; a region's sum depends on who reported. **Drill down:** the largest outbreaks in the table. **Expand:** WHO's [provisional monthly measles data](https://immunizationdata.who.int/global?topic=Provisional-measles-and-rubella-data) for 2026.",
+  "graph/dynamic?": false,
+  "graph/id": "a3028205-6107-5c86-9aef-6530697a9f9f",
+  "graph/inputs": [
+    ["data/id", "17e8ddf7-2034-5294-99c5-9d1ea5168b8c"]
+  ],
+  "graph/language": "javascript",
+  "graph/name": "The resurgence after 2019, per WHO region",
+  "graph/node": {
+    "node/created": 5,
+    "node/x": 1920,
+    "node/y": 1520
+  },
+  "graph/parent": ["data/id", "e075308e-4f50-582f-998e-b97a59f43668"]
+}

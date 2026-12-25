@@ -1,0 +1,19 @@
+{
+  "query/data-child": ["data/id", "a3810a84-3598-5b05-b27d-af59a0ad2241"],
+  "query/datasource": ["datasource/id", "6bd8f9e0-fcc7-504f-8034-3fb1199bf6af"],
+  "query/dynamic?": true,
+  "query/format": "",
+  "query/headers": "{}",
+  "query/id": "8a6821b7-9e3a-5b92-875a-0b42aa9cb2b7",
+  "query/key": "",
+  "query/method": "GET",
+  "query/name": "Masters: Black's replies to 1.e4, games since {{since}}",
+  "query/node": {
+    "node/x": 540,
+    "node/y": 320
+  },
+  "query/params": "{\"play\":\"e2e4\",\"since\":\"{{since}}\",\"moves\":\"12\",\"topGames\":\"0\"}",
+  "query/path": "/masters",
+  "query/request-body": "",
+  "query/units": "{}"
+}

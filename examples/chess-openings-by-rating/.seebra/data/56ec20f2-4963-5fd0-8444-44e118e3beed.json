@@ -1,0 +1,10 @@
+{
+  "data/id": "56ec20f2-4963-5fd0-8444-44e118e3beed",
+  "data/name": "Gambits: the gambiteer's score against their side's usual score, by band data",
+  "data/node": {
+    "node/x": 690,
+    "node/y": 1760
+  },
+  "data/parent": ["transformation/id", "3e7845e5-658f-5b35-a157-eb238bd5c7b5"],
+  "data/type": "json"
+}

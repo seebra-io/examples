@@ -1,0 +1,18 @@
+{
+  "graph/caption": "side",
+  "graph/content": {
+    "$file": "graphs/the-ch2-increment-shrinks-along-the-chain.js"
+  },
+  "graph/description": "**The CH₂ increment shrinks.** For the n-alkanes the first step (methane → ethane) adds **72.9 K**, C5 → C6 adds 32.7 K and C15 → C16 only **16.3 K**: each CH₂ adds about the same dispersion energy, but the heat of vaporisation it adds is divided by an ever higher $T_b$ (Trouton: $\\Delta H_\\text{vap} \\approx 10.5\\,R\\,T_b$), so the steps in kelvin fall.\n\nThe H-bonded series start low and stay flat: alcohols add 13.5 K (C1 → C2), then 18.6–20.4 K per CH₂ up to C9; acids 14–23 K. Their boiling point is set mostly by the hydrogen bonds, and the chain adds a near-constant share on top.\n\n**Caveat:** a step mixes two measurements; a 1–2 K error in one member (aldehydes C8–C9: 18.2 then 24.0 K) shows as a zig-zag. **Drill down:** the source slide for those compounds.",
+  "graph/dynamic?": false,
+  "graph/id": "ab17aaee-270b-5a9e-bd2d-7f107d66c5ef",
+  "graph/inputs": [],
+  "graph/language": "javascript",
+  "graph/name": "The CH2 increment shrinks along the chain",
+  "graph/node": {
+    "node/created": 2,
+    "node/x": 1460,
+    "node/y": 1760
+  },
+  "graph/parent": ["data/id", "8227b272-4463-50d5-b1ee-8e196849ca31"]
+}

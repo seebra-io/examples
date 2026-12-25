@@ -1,0 +1,10 @@
+{
+  "data/id": "680465e8-06bc-553b-bd5e-81e411669019",
+  "data/name": "Rank-frequency table per book data",
+  "data/node": {
+    "node/x": 2070,
+    "node/y": 80
+  },
+  "data/parent": ["transformation/id", "7a77b68a-fe20-588a-9d96-0d466b7cf0c6"],
+  "data/type": "json"
+}

@@ -1,0 +1,19 @@
+{
+  "transformation/content": {
+    "$file": "transforms/power-law-and-log-fits-per-series.polars.py"
+  },
+  "transformation/data-child": ["data/id", "de15b777-bcbf-5265-a226-61e283f70e98"],
+  "transformation/dynamic?": true,
+  "transformation/environment": "runtime",
+  "transformation/id": "39cea8a1-0486-5925-b45c-c1456b581083",
+  "transformation/inputs": [],
+  "transformation/language": "polars",
+  "transformation/name": "Power-law and log fits per series",
+  "transformation/name?": true,
+  "transformation/node": {
+    "node/x": 1460,
+    "node/y": 80
+  },
+  "transformation/parent": ["data/id", "8227b272-4463-50d5-b1ee-8e196849ca31"],
+  "transformation/units": "{}"
+}

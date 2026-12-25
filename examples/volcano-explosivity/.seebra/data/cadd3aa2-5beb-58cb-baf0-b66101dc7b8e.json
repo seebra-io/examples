@@ -1,0 +1,10 @@
+{
+  "data/id": "cadd3aa2-5beb-58cb-baf0-b66101dc7b8e",
+  "data/name": "Eruptions with VEI, year, dating method and volcano data",
+  "data/node": {
+    "node/x": 1150,
+    "node/y": 80
+  },
+  "data/parent": ["transformation/id", "5b62afbb-1551-56c1-8526-5da964aa216c"],
+  "data/type": "json"
+}

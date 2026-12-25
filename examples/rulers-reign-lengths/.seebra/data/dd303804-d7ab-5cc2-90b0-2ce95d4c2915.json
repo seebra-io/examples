@@ -1,0 +1,10 @@
+{
+  "data/id": "dd303804-d7ab-5cc2-90b0-2ce95d4c2915",
+  "data/name": "Reigns: length in years, how each ended, link to Wikidata data",
+  "data/node": {
+    "node/x": 1150,
+    "node/y": 80
+  },
+  "data/parent": ["transformation/id", "33326d63-5a7b-51b1-aced-4a9a49937cb9"],
+  "data/type": "json"
+}

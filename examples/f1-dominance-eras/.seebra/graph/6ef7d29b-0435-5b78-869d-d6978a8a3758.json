@@ -1,0 +1,20 @@
+{
+  "graph/caption": "side",
+  "graph/content": {
+    "$file": "graphs/pole-to-win-races-won-from-the-front-of-the-grid.js"
+  },
+  "graph/description": "**Starting first matters more than ever.** In the 1980s 28.2% of races were won from pole position; in the 2000s 50.0%, the 2010s 50.5% and the 2020s 56.5%. Since 2000 no decade has fallen below half. Dots: each season's share of races won from grid slot 1; bars: the decade's share.\n\n**Hover** a dot or bar for the counts; **click** a dot for the season.\n\n**Caveat:** 'from pole' here is the starting grid slot 1, not the qualifying result: a pole-sitter moved back by a penalty counts as not starting first. Shared drives count half.\n\n**Next:** expand with qualifying (/{season}/qualifying/1/) to separate qualifying pace from grid penalties; drill into circuits (Monaco against Monza) with the winners' circuit column.",
+  "graph/dynamic?": false,
+  "graph/id": "6ef7d29b-0435-5b78-869d-d6978a8a3758",
+  "graph/inputs": [
+    ["data/id", "d024ee7f-a249-58c4-803d-4c1bb1d64181"]
+  ],
+  "graph/language": "javascript",
+  "graph/name": "Pole-to-win: races won from the front of the grid",
+  "graph/node": {
+    "node/created": 4,
+    "node/x": 2380,
+    "node/y": 1040
+  },
+  "graph/parent": ["data/id", "03236a30-8901-5798-8f65-abb231213186"]
+}

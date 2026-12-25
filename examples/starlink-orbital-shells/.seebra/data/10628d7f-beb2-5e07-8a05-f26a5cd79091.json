@@ -1,0 +1,10 @@
+{
+  "data/id": "10628d7f-beb2-5e07-8a05-f26a5cd79091",
+  "data/name": "All five constellations per inclination and 20-km band data",
+  "data/node": {
+    "node/x": 2070,
+    "node/y": 1280
+  },
+  "data/parent": ["transformation/id", "b55ccf10-3f79-5373-b368-ac4b68269aee"],
+  "data/type": "json"
+}

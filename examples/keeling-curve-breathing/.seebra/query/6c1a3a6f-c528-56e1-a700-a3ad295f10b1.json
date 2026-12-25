@@ -1,0 +1,19 @@
+{
+  "query/data-child": ["data/id", "a672e29a-c535-5df3-aef6-e12319fcdc21"],
+  "query/datasource": ["datasource/id", "46d3a7cf-7d9c-5b83-bfb3-58f1a71d888d"],
+  "query/dynamic?": true,
+  "query/format": "csv",
+  "query/headers": "{}",
+  "query/id": "6c1a3a6f-c528-56e1-a700-a3ad295f10b1",
+  "query/key": "",
+  "query/method": "GET",
+  "query/name": "Utqiaġvik (Barrow) in-situ monthly CO₂ since 1973 (ppm)",
+  "query/node": {
+    "node/x": 540,
+    "node/y": 560
+  },
+  "query/params": "{}",
+  "query/path": "/co2_brw_surface-insitu_1_ccgg_MonthlyData.txt",
+  "query/request-body": "",
+  "query/units": "{}"
+}

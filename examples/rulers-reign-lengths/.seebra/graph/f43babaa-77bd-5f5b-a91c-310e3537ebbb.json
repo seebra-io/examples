@@ -1,0 +1,18 @@
+{
+  "graph/caption": "side",
+  "graph/content": {
+    "$file": "graphs/killed-in-office-century-by-century.js"
+  },
+  "graph/description": "The share of reigns begun in each century that ended with the ruler killed, per tradition (13 offices in four groups).\n\nThe Roman first century is the peak: **8 of 12** emperors who took power in AD 1–99 were killed in office, and 16 of 36 in the third-century crisis. Byzantium was safer, though deposition (often with blinding) left many alive. In Europe the 900s (7 of 30: four Scottish and two English kings and an emperor) and the 1400s and 1600s stand out.\n\n**Hover** for counts and the share among rulers whose manner of death is recorded.\n\n*Be aware:* small numbers per century (dot size), and a century's count depends on how many co-rulers Wikidata lists.",
+  "graph/dynamic?": false,
+  "graph/id": "f43babaa-77bd-5f5b-a91c-310e3537ebbb",
+  "graph/inputs": [],
+  "graph/language": "javascript",
+  "graph/name": "Killed in office, century by century",
+  "graph/node": {
+    "node/created": 5,
+    "node/x": 1920,
+    "node/y": 800
+  },
+  "graph/parent": ["data/id", "3aea02b2-39cb-5c77-90fc-e2af639c6c36"]
+}

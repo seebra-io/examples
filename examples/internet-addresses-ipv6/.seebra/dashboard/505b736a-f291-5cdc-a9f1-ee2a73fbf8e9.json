@@ -1,0 +1,63 @@
+{
+  "buttons": [
+    ["button/id", "d85be076-7056-5001-a776-38d66ae78ad7"]
+  ],
+  "dashboard/id": "505b736a-f291-5cdc-a9f1-ee2a73fbf8e9",
+  "datas": [
+    ["data/id", "9db55842-593a-52f5-8d44-8e0727b042d8"],
+    ["data/id", "c14cb2db-7070-5879-9e47-e0f732ce9a1e"],
+    ["data/id", "81b1f11f-a5c2-5d70-8d9f-28b053c669d8"],
+    ["data/id", "78362e02-bdfc-5ea7-8e96-7862f7d6d3ec"],
+    ["data/id", "8a6eb573-6012-5296-8be5-a8d88a892cc2"],
+    ["data/id", "7a087002-0631-533f-b156-a8be0118bf81"],
+    ["data/id", "86a7d7b8-633c-56e7-83b7-6b6a4700fc63"],
+    ["data/id", "f5760a33-4628-5405-a43d-e209963045fc"],
+    ["data/id", "1a31024f-e8ba-5f11-bad4-e2b268645887"],
+    ["data/id", "407b49e2-49db-53af-b47b-aa71d9c77823"],
+    ["data/id", "0b5fdccb-ee10-5734-892b-bc4e74f453bd"],
+    ["data/id", "d1800398-7d8b-5798-94f0-a25251112711"],
+    ["data/id", "df5959bc-6b45-5d88-8db0-b63f5a613997"],
+    ["data/id", "1518d598-08c6-51c4-8f61-1785f46c879a"],
+    ["data/id", "4f1c078b-2dba-520c-9b0c-e1de8e328b25"],
+    ["data/id", "15907adf-4377-5ac8-bb68-5c8efefd0b5b"]
+  ],
+  "datasources": [
+    ["datasource/id", "8323d3b4-84c1-5a79-8411-dffadba27e28"],
+    ["datasource/id", "7b67212a-c9b7-57c6-927c-329fa0c0140f"],
+    ["datasource/id", "418474ff-fda1-5641-9473-620bf429a612"]
+  ],
+  "description": "Question: who holds the internet's addresses and networks, how did IPv4 run out, and does holding IPv6 mean using it? Data: the five regional internet registries' combined delegation file (NRO, 12 Dec 2026: IPv4, IPv6 and AS numbers per country, holder and year), APNIC Labs' IPv6 measurement of users per country, and, read live for the country in the dropdown, RIPEstat's routed prefixes and ASNs since 2005, APNIC's daily IPv6 series and World Bank population. Method: SQL and Polars only: delegations per year and registry, per-person ratios, the share of holders with IPv6 against the share of users reaching it. Caveat: the registry's country is where a holder is registered, not where its addresses are used; APNIC samples ad-viewing browsers.",
+  "fits": [],
+  "graphs": [
+    ["graph/id", "3bda1220-b9a1-5c1e-87b1-c1f9011d1420"],
+    ["graph/id", "ed0409d8-237b-5b27-aedd-26ff33fc3d53"],
+    ["graph/id", "faa56bf4-37b8-54f5-9f6a-aed07bc22443"],
+    ["graph/id", "46b1f315-bdef-5872-9350-cbc0377ca357"],
+    ["graph/id", "e81c2662-0b80-5185-b3b4-b140a0c9baa5"],
+    ["graph/id", "433a5f09-22cf-59b2-8f61-ad6231a510eb"]
+  ],
+  "grids": [],
+  "models": [],
+  "name": "IPv4 runs out, IPv6 moves in: addresses, networks and users by country",
+  "parameters": [
+    ["data/id", "9db55842-593a-52f5-8d44-8e0727b042d8"]
+  ],
+  "queries": [
+    ["query/id", "23400ed7-33fa-5ce4-b4d0-93173f1e1c28"],
+    ["query/id", "3774d8c7-ad77-55fc-b4e4-e0deb9439d21"],
+    ["query/id", "e8b1e2fc-2113-5bdb-bbe8-2772aaff6635"]
+  ],
+  "studies": [],
+  "tables": [],
+  "texts": [],
+  "timers": [],
+  "transformations": [
+    ["transformation/id", "e1b3f983-940a-51a4-8cbd-867dc3cd3a8c"],
+    ["transformation/id", "86b912f1-bc5f-54f3-a0b8-dc7caea98ad9"],
+    ["transformation/id", "9a019905-c829-5af9-a6e6-ae1efa785f51"],
+    ["transformation/id", "f925f157-5b5a-55cb-8e7f-a7ab0467783c"],
+    ["transformation/id", "ac1c8bab-461d-5194-aa67-5a48df504edf"],
+    ["transformation/id", "f51a65d6-e45e-58ff-8438-9075e87cc38d"],
+    ["transformation/id", "ef3a54e5-e29d-5e90-a0ca-5a67a16a6703"]
+  ]
+}

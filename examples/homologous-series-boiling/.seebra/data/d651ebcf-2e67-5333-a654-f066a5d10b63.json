@@ -1,0 +1,10 @@
+{
+  "data/id": "d651ebcf-2e67-5333-a654-f066a5d10b63",
+  "data/name": "Offsets against the n-alkanes data",
+  "data/node": {
+    "node/x": 1610,
+    "node/y": 800
+  },
+  "data/parent": ["transformation/id", "8918d0c2-5e16-5036-8d41-83f95a56690a"],
+  "data/type": "json"
+}

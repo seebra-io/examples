@@ -1,0 +1,19 @@
+{
+  "query/data-child": ["data/id", "1a31024f-e8ba-5f11-bad4-e2b268645887"],
+  "query/datasource": ["datasource/id", "418474ff-fda1-5641-9473-620bf429a612"],
+  "query/dynamic?": true,
+  "query/format": "",
+  "query/headers": "{}",
+  "query/id": "e8b1e2fc-2113-5bdb-bbe8-2772aaff6635",
+  "query/key": "",
+  "query/method": "GET",
+  "query/name": "Population, every country, latest year",
+  "query/node": {
+    "node/x": 540,
+    "node/y": 800
+  },
+  "query/params": "{\"format\":\"json\",\"mrv\":\"1\",\"per_page\":\"400\"}",
+  "query/path": "/country/all/indicator/SP.POP.TOTL",
+  "query/request-body": "",
+  "query/units": "{}"
+}

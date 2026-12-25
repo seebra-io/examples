@@ -1,0 +1,10 @@
+{
+  "data/id": "58a83da4-1c63-5b0d-ba1c-758401559e80",
+  "data/name": "Race winners since 1950, page 1 of 12 (rows 1–100) data",
+  "data/node": {
+    "node/x": 820,
+    "node/y": 320
+  },
+  "data/parent": ["query/id", "e832c1ca-6231-5776-9e3b-ecf9fee73a35"],
+  "data/type": "json"
+}

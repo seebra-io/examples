@@ -1,4 +1,5 @@
 {
+  "buttons": [],
   "dashboard/id": "17cdb69f-2e6c-557f-8048-33ec53bac749",
   "datas": [
     ["data/id", "c5934d73-6180-52ec-ab00-240de40bb83e"],
@@ -10,11 +11,13 @@
     ["datasource/id", "e6df3737-9cb2-52be-af07-485826d68fae"]
   ],
   "description": "English Wikipedia's most-viewed articles on 1 November 2026 from the Wikimedia pageviews API, without the main page and special, project and talk pages (click a bar or dot to read the article). Statistics idea: Zipf's law. On log-log axes views against rank fall close to a straight line, a power law views ≈ C · rank^(−s); the fit gives s. Caveats: the API lists only the top 1000, views include some automated traffic, and news spikes bend the head of the curve.",
+  "fits": [],
   "graphs": [
     ["graph/id", "f4248f09-f584-5421-a548-27ca34f0291d"],
     ["graph/id", "cf4da2dc-af54-5ad9-982b-7ef75f047f49"]
   ],
   "grids": [],
+  "models": [],
   "name": "Most-read on Wikipedia",
   "parameters": [],
   "queries": [

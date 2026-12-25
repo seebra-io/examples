@@ -1,0 +1,18 @@
+{
+  "graph/caption": "side",
+  "graph/content": {
+    "$file": "graphs/survival-of-a-reign-kaplan-meier.js"
+  },
+  "graph/description": "The **Kaplan–Meier** curve of each office: the share of reigns still running $t$ years after accession, $\\hat S(t) = \\prod_{t_i \\le t} (1 - d_i / n_i)$, with $d_i$ reigns ending at $t_i$ out of $n_i$ still running. The four reigns running today (Carl XVI Gustaf, Frederik X, Naruhito, Leo XIV) are **censored**: they count as at risk, never as ended. The product is computed in Polars as $\\exp(\\sum \\ln(1 - d/n))$.\n\nA third of Roman emperors did not last a year ($\\hat S(1) = 0.68$). After ten years 29% of popes were still in office, against 67% of the emperors of Japan (after 539) and 55% of Danish monarchs.\n\n**Hover** a step for the numbers at risk; **click** it to choose that office for the timeline slide (parameter `office`).\n\n*Next:* split an office by dynasty (the `dynasty` column) or by era, or fit a Weibull hazard to see whether the risk of a reign ending rises or falls with time.",
+  "graph/dynamic?": false,
+  "graph/id": "6118e810-cad6-579c-8455-05f657207c3f",
+  "graph/inputs": [],
+  "graph/language": "javascript",
+  "graph/name": "Survival of a reign (Kaplan–Meier)",
+  "graph/node": {
+    "node/created": 2,
+    "node/x": 1920,
+    "node/y": 80
+  },
+  "graph/parent": ["data/id", "4880d9f8-7c6a-5277-8a62-a2a27164edbd"]
+}

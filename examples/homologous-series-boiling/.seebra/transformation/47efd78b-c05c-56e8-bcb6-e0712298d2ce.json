@@ -1,0 +1,19 @@
+{
+  "transformation/content": {
+    "$file": "transforms/properties-carbon-number-and-branches.polars.py"
+  },
+  "transformation/data-child": ["data/id", "d832d009-2c6b-52dc-82cd-79f024278dd0"],
+  "transformation/dynamic?": true,
+  "transformation/environment": "runtime",
+  "transformation/id": "47efd78b-c05c-56e8-bcb6-e0712298d2ce",
+  "transformation/inputs": [],
+  "transformation/language": "polars",
+  "transformation/name": "Properties, carbon number and branches",
+  "transformation/name?": true,
+  "transformation/node": {
+    "node/x": 1000,
+    "node/y": 80
+  },
+  "transformation/parent": ["data/id", "c93682cf-b605-51e2-89df-f52c7959fe4a"],
+  "transformation/units": "{}"
+}

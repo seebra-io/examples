@@ -1,0 +1,19 @@
+{
+  "transformation/content": {
+    "$file": "transforms/every-verification-run.js"
+  },
+  "transformation/data-child": ["data/id", "0e94b246-8e8b-50e5-a10d-82a65bbc4cf5"],
+  "transformation/dynamic?": true,
+  "transformation/environment": "js-web-worker",
+  "transformation/id": "380d61f0-a995-5b11-9a68-ba9178b50c7e",
+  "transformation/inputs": [],
+  "transformation/language": "javascript",
+  "transformation/name": "Every verification run",
+  "transformation/name?": true,
+  "transformation/node": {
+    "node/x": 540,
+    "node/y": 1040
+  },
+  "transformation/parent": ["data/id", "1396be3b-9af7-5eda-bef4-a45905584d00"],
+  "transformation/units": "{}"
+}

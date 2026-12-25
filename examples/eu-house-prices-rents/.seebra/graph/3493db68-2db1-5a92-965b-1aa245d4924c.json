@@ -1,0 +1,18 @@
+{
+  "graph/caption": "side",
+  "graph/content": {
+    "$file": "graphs/prices-against-rents-since-2015-country-by.js"
+  },
+  "graph/description": "**House prices against rents, 2026-Q2, both 2015 = 100** (Eurostat [prc_hpi_q](https://ec.europa.eu/eurostat/databrowser/view/prc_hpi_q/default/table), [prc_hicp_minr](https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_minr/default/table)). Across the EU-27 prices are at **168.6** and rents at **123.6**: a price-to-rent ratio of **136**, back at its 2022-Q3 peak (136.7) after the 2023 dip.\n\n**Portugal** leads (ratio 211: prices tripled to 301, rents 143), then Hungary (184), Bulgaria (177), Latvia (177) and Spain (173). Only **Finland** (82: prices 97.5, below 2015, rents 118.5) and Romania sit below 100, and Romania only because its rent index jumped 33.5% in one month (April 2026), as Croatia's did (35%, August 2025): those are breaks to check, not market moves.\n\n**Caveat:** an index ratio says how prices moved against rents *since 2015*, not whether buying is dearer than renting in levels; the HICP rent index covers rents paid by tenants (private and social), not new lettings, so it lags the market. ⚠ marks a single-month rent jump over 10%.\n\n**Next:** drill into one country with the dropdown (slide 5); expand with mortgage rates (ECB MIR, `MIR.M.<country>.B.A2C.A.R.A.2250.EUR.N`) to turn the ratio into a buy-or-rent cost comparison.",
+  "graph/dynamic?": false,
+  "graph/id": "3493db68-2db1-5a92-965b-1aa245d4924c",
+  "graph/inputs": [],
+  "graph/language": "javascript",
+  "graph/name": "Prices against rents since 2015, country by country",
+  "graph/node": {
+    "node/created": 1,
+    "node/x": 2380,
+    "node/y": 320
+  },
+  "graph/parent": ["data/id", "80b85bde-78be-5cb4-9050-94605a856877"]
+}

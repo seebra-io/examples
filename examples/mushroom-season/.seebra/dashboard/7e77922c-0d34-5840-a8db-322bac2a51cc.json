@@ -1,4 +1,5 @@
 {
+  "buttons": [],
   "dashboard/id": "7e77922c-0d34-5840-a8db-322bac2a51cc",
   "datas": [
     ["data/id", "790a3b40-d963-5b17-aba6-d30639b413c2"],
@@ -27,6 +28,7 @@
     ["datasource/id", "754ad5a5-dcea-59bb-8384-ac42f14e9516"]
   ],
   "description": "When do mushrooms fruit in Sweden? GBIF records per month (2000–2025) for the chanterelle, funnel chanterelle, porcini, fly agaric and false morel, against all fungi. Statistics idea: months are circular, so the season's centre is a circular mean (each month an angle on the year's clock) and its length R says how concentrated the season is; records follow effort (people search in autumn), so a second mean weights each month by the species' share over all fungi's share. Beside it, Mushroom Observer's 2025 chanterelle photos with the community's identification votes: in North America the 'chanterelle' is many species. Caveats: records are presence-only and follow observers; GBIF mixes citizen science and collections; Mushroom Observer is mostly North American. Next: hover the clock for dates, click an arrow for GBIF's map, swap a taxonKey (any species from GBIF's species search) or country.",
+  "fits": [],
   "graphs": [
     ["graph/id", "b2fb6807-d4a1-5d2f-9406-d64ddeb37b51"],
     ["graph/id", "f45a67fb-dd9a-5242-bdd2-66b146716cac"],
@@ -35,6 +37,7 @@
   "grids": [
     ["grid/id", "2314b0f6-e8c8-5cd7-944c-e55aae9e123e"]
   ],
+  "models": [],
   "name": "Mushroom season in Sweden",
   "parameters": [],
   "queries": [

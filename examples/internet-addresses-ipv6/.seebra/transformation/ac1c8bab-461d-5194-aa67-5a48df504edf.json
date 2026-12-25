@@ -1,0 +1,22 @@
+{
+  "transformation/content": {
+    "$file": "transforms/countries-addresses-asns-and-ipv6-per-person.sql"
+  },
+  "transformation/data-child": ["data/id", "1518d598-08c6-51c4-8f61-1785f46c879a"],
+  "transformation/dynamic?": true,
+  "transformation/environment": "runtime",
+  "transformation/id": "ac1c8bab-461d-5194-aa67-5a48df504edf",
+  "transformation/inputs": [
+    ["data/id", "df5959bc-6b45-5d88-8db0-b63f5a613997"],
+    ["data/id", "8a6eb573-6012-5296-8be5-a8d88a892cc2"]
+  ],
+  "transformation/language": "sql",
+  "transformation/name": "Countries: addresses, ASNs and IPv6 per person",
+  "transformation/name?": true,
+  "transformation/node": {
+    "node/x": 540,
+    "node/y": 1760
+  },
+  "transformation/parent": ["data/id", "c14cb2db-7070-5879-9e47-e0f732ce9a1e"],
+  "transformation/units": "{\"v4_holders_with_v6_pc\":\"%\",\"ipv6_capable_pc\":\"%\",\"ipv6_preferred_pc\":\"%\"}"
+}

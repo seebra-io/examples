@@ -1,0 +1,13 @@
+{
+  "data/description": "GFZ Potsdam's geomagnetic Kp index (Matzka et al. 2021, doi:10.5880/Kp.0001), daily Ap and the international sunspot number SN (WDC-SILSO, as GFZ serves it), from the Kp service kp.gfz.de/app/json (index=Kp, Ap, SN), 1 January 1932 to 11 December 2026, fetched 12 December 2026. One row per UTC day: `kp_thirds` holds the day's eight 3-hour Kp values (00, 03, ..., 21 UT) in thirds (Kp × 3, so 14 = 5-, 15 = 5o, 27 = 9o), losslessly; `ap` the daily Ap; `sn` the daily sunspot number; `definitive` 1 when all eight Kp are definitive (0 for the last weeks, still nowcast). Licence: CC BY 4.0, credit GFZ German Research Centre for Geosciences. The full 3-hourly series is 9.5 MB as JSON, too large to fetch on every open, hence this file.",
+  "data/file": {
+    "$file": "data/gfz-kp-daily-since-1932.csv"
+  },
+  "data/id": "37bd549f-903e-5275-8d03-30b2cdbf15bc",
+  "data/name": "GFZ Kp, Ap and sunspot number per day since 1932",
+  "data/node": {
+    "node/x": 80,
+    "node/y": 800
+  },
+  "data/type": "text/csv"
+}

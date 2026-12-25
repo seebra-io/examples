@@ -1,0 +1,21 @@
+{
+  "transformation/content": {
+    "$file": "transforms/release-calendar-with-pkg-s-share-now.polars.py"
+  },
+  "transformation/data-child": ["data/id", "5de18e06-b6fc-50e5-8bf8-0962db8ae772"],
+  "transformation/dynamic?": true,
+  "transformation/environment": "runtime",
+  "transformation/id": "3a8cf64b-556c-59d2-8634-9a0d48e3ef88",
+  "transformation/inputs": [
+    ["data/id", "824c75a8-3261-5cef-a6cc-230afe322c90"]
+  ],
+  "transformation/language": "polars",
+  "transformation/name": "Release calendar with {{pkg}}'s share now",
+  "transformation/name?": true,
+  "transformation/node": {
+    "node/x": 1460,
+    "node/y": 800
+  },
+  "transformation/parent": ["data/id", "f3dba164-409b-597c-95a6-666813332eb6"],
+  "transformation/units": "{}"
+}

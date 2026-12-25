@@ -1,0 +1,10 @@
+{
+  "data/id": "de011d40-cb83-5a71-9333-61fd113cfc89",
+  "data/name": "Storm days and storms per year, with sunspots data",
+  "data/node": {
+    "node/x": 1150,
+    "node/y": 800
+  },
+  "data/parent": ["transformation/id", "13fcbbdc-ab15-5dfc-924d-d7d22df6c2a4"],
+  "data/type": "json"
+}

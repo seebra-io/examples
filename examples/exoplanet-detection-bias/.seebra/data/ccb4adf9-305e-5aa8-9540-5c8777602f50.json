@@ -1,0 +1,10 @@
+{
+  "data/id": "ccb4adf9-305e-5aa8-9540-5c8777602f50",
+  "data/name": "Planets with a period and a measured or minimum mass data",
+  "data/node": {
+    "node/x": 1610,
+    "node/y": 80
+  },
+  "data/parent": ["transformation/id", "0a11e0ab-b25f-576d-81f3-35295bb0a436"],
+  "data/type": "json"
+}

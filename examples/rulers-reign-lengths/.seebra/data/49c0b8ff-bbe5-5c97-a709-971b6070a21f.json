@@ -1,0 +1,10 @@
+{
+  "data/id": "49c0b8ff-bbe5-5c97-a709-971b6070a21f",
+  "data/name": "How reigns ended, per office data",
+  "data/node": {
+    "node/x": 1610,
+    "node/y": 560
+  },
+  "data/parent": ["transformation/id", "e54c8fdf-f084-5b5d-8a2e-81f3cd996030"],
+  "data/type": "json"
+}

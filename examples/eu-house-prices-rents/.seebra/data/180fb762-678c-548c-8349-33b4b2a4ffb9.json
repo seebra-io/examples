@@ -1,0 +1,10 @@
+{
+  "data/id": "180fb762-678c-548c-8349-33b4b2a4ffb9",
+  "data/name": "Price-to-rent ratio per country and year data",
+  "data/node": {
+    "node/x": 2070,
+    "node/y": 320
+  },
+  "data/parent": ["transformation/id", "d438d60a-28d4-5461-8a33-201762567581"],
+  "data/type": "json"
+}

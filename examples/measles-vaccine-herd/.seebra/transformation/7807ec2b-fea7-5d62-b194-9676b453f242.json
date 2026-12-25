@@ -1,0 +1,19 @@
+{
+  "transformation/content": {
+    "$file": "transforms/the-world-year-by-year.sql"
+  },
+  "transformation/data-child": ["data/id", "00936f93-589d-58bc-bae7-2efdc1796ca3"],
+  "transformation/dynamic?": true,
+  "transformation/environment": "runtime",
+  "transformation/id": "7807ec2b-fea7-5d62-b194-9676b453f242",
+  "transformation/inputs": [],
+  "transformation/language": "sql",
+  "transformation/name": "The world, year by year",
+  "transformation/name?": true,
+  "transformation/node": {
+    "node/x": 1460,
+    "node/y": 80
+  },
+  "transformation/parent": ["data/id", "910845ff-386f-5bc5-98b3-247de3da237a"],
+  "transformation/units": "{}"
+}

@@ -1,4 +1,5 @@
 {
+  "buttons": [],
   "dashboard/id": "84020ee8-a9ed-5a14-9e83-16a726dda7d7",
   "datas": [
     ["data/id", "88fd56f1-0235-5a70-9b9a-66dd0f076866"],
@@ -11,11 +12,13 @@
     ["datasource/id", "608b52bf-dc39-526e-b0b8-a4f506937ee8"]
   ],
   "description": "Energy-Charts (Fraunhofer ISE, from ENTSO-E data) public net generation in Sweden today, every 15 minutes: nuclear, hydro, wind, solar and the rest stacked against the load, with net exports, and each source's mean and peak output. Statistics: correlation is not causation. The correlation matrix of the sources over today's quarter hours shows what moves together; hydro follows the load because operators steer it, while other pairs only share the clock. One day of quarter hours, each close to the last, is far less evidence than the count of rows suggests.",
+  "fits": [],
   "graphs": [
     ["graph/id", "b5d4cd16-d41b-5d15-b560-8fb76a4a29ed"],
     ["graph/id", "50581435-6573-5dd0-9ef1-5f1a14ebbe7e"]
   ],
   "grids": [],
+  "models": [],
   "name": "Sweden's electricity today",
   "parameters": [],
   "queries": [

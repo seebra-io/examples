@@ -1,0 +1,18 @@
+{
+  "graph/caption": "side",
+  "graph/content": {
+    "$file": "graphs/who-is-listed-five-lists-34-000-targets.js"
+  },
+  "graph/description": "**Targets per list today, by kind.** OFAC's SDN list (19,630) is three times the UK's (6,475) or the EU's (6,303), and the only one listing aircraft (342) besides ships (1,570); the UK lists 694 ships by IMO number, 655 of them under its Russia regime (the shadow fleet). The UN's 1,008 are binding on every member state, which carry them into their own lists.\n\n**Caveat:** a target counts once per list; the same oligarch on four lists counts four times. **Next:** what the lists are for (themes), and when today's targets were listed.",
+  "graph/dynamic?": false,
+  "graph/id": "8cb9fea0-661e-5846-b26d-3b500fd495a8",
+  "graph/inputs": [],
+  "graph/language": "javascript",
+  "graph/name": "Who is listed: five lists, 34,000 targets",
+  "graph/node": {
+    "node/created": 1,
+    "node/x": 540,
+    "node/y": 1280
+  },
+  "graph/parent": ["data/id", "af15f9b0-5b17-5cc8-9fb0-120d02698cf6"]
+}

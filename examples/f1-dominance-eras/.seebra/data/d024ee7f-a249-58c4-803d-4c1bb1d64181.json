@@ -1,0 +1,10 @@
+{
+  "data/id": "d024ee7f-a249-58c4-803d-4c1bb1d64181",
+  "data/name": "Pole-to-win and concentration by decade data",
+  "data/node": {
+    "node/x": 2530,
+    "node/y": 80
+  },
+  "data/parent": ["transformation/id", "acc0e733-c773-57db-bf16-23685727a5c3"],
+  "data/type": "json"
+}

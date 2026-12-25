@@ -1,0 +1,21 @@
+{
+  "transformation/content": {
+    "$file": "transforms/bills-share-of-marketable-debt-with-the-average.polars.py"
+  },
+  "transformation/data-child": ["data/id", "666c4d6f-4592-5fc6-b725-f261a7fbfd27"],
+  "transformation/dynamic?": true,
+  "transformation/environment": "runtime",
+  "transformation/id": "ea19707a-3533-532f-898b-485262a622f8",
+  "transformation/inputs": [
+    ["data/id", "dffe84da-8187-59bd-a42f-c9e83ff70385"]
+  ],
+  "transformation/language": "polars",
+  "transformation/name": "Bills share of marketable debt, with the average rates",
+  "transformation/name?": true,
+  "transformation/node": {
+    "node/x": 1000,
+    "node/y": 560
+  },
+  "transformation/parent": ["data/id", "1a9b062d-5c22-5af5-b2a7-bdf765de0fd1"],
+  "transformation/units": "{}"
+}

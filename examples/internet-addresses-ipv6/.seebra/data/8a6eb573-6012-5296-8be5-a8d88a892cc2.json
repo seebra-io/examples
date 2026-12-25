@@ -1,0 +1,13 @@
+{
+  "data/description": "APNIC Labs' IPv6 measurement (https://stats.labs.apnic.net/ipv6), the country table for the 30 days 12 Nov to 11 Dec 2026: the share of users whose browser fetched a test object over IPv6 when it could (ipv6_capable_pc) and when it preferred IPv6 (ipv6_preferred_pc), from online ads, with the number of samples. (C) APNIC Pty Ltd, re-use with attribution permitted.",
+  "data/file": {
+    "$file": "data/apnic_countries.json"
+  },
+  "data/id": "8a6eb573-6012-5296-8be5-a8d88a892cc2",
+  "data/name": "IPv6-capable users per country (APNIC Labs, 30 days to 11 Dec 2026)",
+  "data/node": {
+    "node/x": 80,
+    "node/y": 1040
+  },
+  "data/type": "application/json"
+}

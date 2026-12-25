@@ -1,0 +1,8 @@
+{
+  "file": {
+    "file/example": "chess-openings-by-rating"
+  },
+  "format": 2,
+  "root": ["dashboard/id", "2d26d9c7-5c34-59c8-ab8f-019f8b88ab3b"],
+  "seebra": "board"
+}

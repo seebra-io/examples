@@ -1,0 +1,22 @@
+{
+  "transformation/content": {
+    "$file": "transforms/every-compound-boiling-point-properties-sources.sql"
+  },
+  "transformation/data-child": ["data/id", "a098f5e8-ebc2-5860-bb30-597b2b54ae4e"],
+  "transformation/dynamic?": true,
+  "transformation/environment": "runtime",
+  "transformation/id": "df1af9f5-2784-50e1-80a1-1624d0d937af",
+  "transformation/inputs": [
+    ["data/id", "d832d009-2c6b-52dc-82cd-79f024278dd0"],
+    ["data/id", "1ed97f2f-883c-5c58-90ba-988454392de7"]
+  ],
+  "transformation/language": "sql",
+  "transformation/name": "Every compound: boiling point, properties, sources",
+  "transformation/name?": true,
+  "transformation/node": {
+    "node/x": 540,
+    "node/y": 800
+  },
+  "transformation/parent": ["data/id", "222adb6d-87f3-563a-a1b2-094c614085d0"],
+  "transformation/units": "{\"tb_k\":\"K\",\"molar_mass\":\"g/mol\"}"
+}

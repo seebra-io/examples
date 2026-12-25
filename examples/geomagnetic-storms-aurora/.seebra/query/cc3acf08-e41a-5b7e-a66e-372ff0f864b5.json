@@ -1,0 +1,19 @@
+{
+  "query/data-child": ["data/id", "2dfbd365-f918-5755-85d7-c28ce218bdad"],
+  "query/datasource": ["datasource/id", "aa23a586-6690-5a37-9d84-7c58e6158c49"],
+  "query/dynamic?": true,
+  "query/format": "json",
+  "query/headers": "{}",
+  "query/id": "cc3acf08-e41a-5b7e-a66e-372ff0f864b5",
+  "query/key": "",
+  "query/method": "GET",
+  "query/name": "ACE solar wind plasma, hourly, 30 days (SWEPAM)",
+  "query/node": {
+    "node/x": 540,
+    "node/y": 560
+  },
+  "query/params": "{}",
+  "query/path": "/json/ace/swepam/ace_swepam_1h.json",
+  "query/request-body": "",
+  "query/units": "{\"speed\":\"km/s\",\"dens\":\"/cm3\",\"temperature\":\"K\"}"
+}

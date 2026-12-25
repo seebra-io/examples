@@ -1,0 +1,18 @@
+{
+  "graph/caption": "side",
+  "graph/content": {
+    "$file": "graphs/the-breathing-is-deepening-fastest-in-the-arctic.js"
+  },
+  "graph/description": "**The seasonal amplitude of every complete year**, as a share of each station's first-decade mean (100 = its first ten years), with the least-squares line. Barrow's amplitude grows by 0.97 ± 0.09 ppm per decade (6.5% of its starting size per decade, r = 0.85), the global average's by 0.16 ± 0.03 (3.8%), Mauna Loa's by 0.14 ± 0.03 (2.3%); the South Pole's +0.05 ± 0.03 is not significant. The deepening is strongest where the boreal forests and tundra are, which is what Graven et al. (2013, *Science*) found with aircraft: northern ecosystems now take up and release more carbon each season, with warming, longer seasons and CO₂ fertilisation as candidates.\n\nHover a year for its amplitude in ppm, the peak and trough months, and the amplitude with NOAA's own trend removed (Mauna Loa and global), a check on the detrending here.\n\n**Caveat:** amplitude depends on the detrending; single years swing with weather and El Niño (Barrow 12.8 ppm in 1980, 20.3 in 2022).\n\n**Next:** the table per station; expand to NOAA flask sites from 82°N to 90°S to map the amplitude by latitude.",
+  "graph/dynamic?": false,
+  "graph/id": "cbd11c1f-0c5f-546f-b913-515efd7c2f07",
+  "graph/inputs": [],
+  "graph/language": "javascript",
+  "graph/name": "The breathing is deepening fastest in the Arctic",
+  "graph/node": {
+    "node/created": 4,
+    "node/x": 3300,
+    "node/y": 80
+  },
+  "graph/parent": ["data/id", "8c1ce6aa-20ce-58d0-b50a-66a56c61ade3"]
+}

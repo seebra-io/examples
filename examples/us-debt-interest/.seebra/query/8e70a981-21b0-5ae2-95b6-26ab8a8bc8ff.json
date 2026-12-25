@@ -1,0 +1,19 @@
+{
+  "query/data-child": ["data/id", "1a9b062d-5c22-5af5-b2a7-bdf765de0fd1"],
+  "query/datasource": ["datasource/id", "dc2f1513-500a-57fc-869c-2c385e520b51"],
+  "query/dynamic?": true,
+  "query/format": "",
+  "query/headers": "{}",
+  "query/id": "8e70a981-21b0-5ae2-95b6-26ab8a8bc8ff",
+  "query/key": "",
+  "query/method": "GET",
+  "query/name": "Marketable debt by kind of security (MSPD table 1), monthly since {{since}}",
+  "query/node": {
+    "node/x": 540,
+    "node/y": 560
+  },
+  "query/params": "{\"fields\":\"record_date,security_class_desc,debt_held_public_mil_amt,total_mil_amt\",\"filter\":\"security_type_desc:eq:Marketable,record_date:gte:{{since}}-01-01\",\"sort\":\"record_date\",\"page[size]\":\"10000\"}",
+  "query/path": "/v1/debt/mspd/mspd_table_1",
+  "query/request-body": "",
+  "query/units": "{}"
+}

@@ -1,0 +1,10 @@
+{
+  "data/id": "3895843a-cf7d-527d-b642-142b48fb3b6c",
+  "data/name": "The readable edition's table of contents (CONTENTS.md) data",
+  "data/node": {
+    "node/x": 820,
+    "node/y": 560
+  },
+  "data/parent": ["query/id", "b1c29b78-1a0a-57eb-85dd-741cec85367f"],
+  "data/type": "json"
+}

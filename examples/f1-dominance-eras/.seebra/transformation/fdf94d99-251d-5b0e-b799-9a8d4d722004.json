@@ -1,0 +1,23 @@
+{
+  "transformation/content": {
+    "$file": "transforms/race-winners-pages-9-12-flattened.polars.py"
+  },
+  "transformation/data-child": ["data/id", "a1e4b8ea-2a4e-5356-aae5-2086f795e9b8"],
+  "transformation/dynamic?": true,
+  "transformation/environment": "runtime",
+  "transformation/id": "fdf94d99-251d-5b0e-b799-9a8d4d722004",
+  "transformation/inputs": [
+    ["data/id", "b56f38f7-42c9-5889-8eec-0ab5421d00a4"],
+    ["data/id", "5573190b-37d9-537b-8459-7fa5a71f7234"],
+    ["data/id", "99b09cad-e44e-5436-b64a-3bbc55caa06c"]
+  ],
+  "transformation/language": "polars",
+  "transformation/name": "Race winners, pages 9–12 (flattened)",
+  "transformation/name?": true,
+  "transformation/node": {
+    "node/x": 1000,
+    "node/y": 320
+  },
+  "transformation/parent": ["data/id", "ce4eb97b-00b2-50ca-ae39-f0adf74bb8a6"],
+  "transformation/units": "{}"
+}

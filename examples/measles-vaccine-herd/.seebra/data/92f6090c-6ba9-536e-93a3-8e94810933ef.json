@@ -1,0 +1,10 @@
+{
+  "data/id": "92f6090c-6ba9-536e-93a3-8e94810933ef",
+  "data/name": "Reported measles cases (WHS3_62) data",
+  "data/node": {
+    "node/x": 820,
+    "node/y": 800
+  },
+  "data/parent": ["query/id", "5f1cdc9c-24e2-5963-8057-15621751d998"],
+  "data/type": "json"
+}

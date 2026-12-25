@@ -1,0 +1,66 @@
+{
+  "buttons": [
+    ["button/id", "3d6b8fff-d62e-5b85-8568-63aba6a1628c"]
+  ],
+  "dashboard/id": "48b97376-e8ba-51b8-9b1f-7622cf9e668d",
+  "datas": [
+    ["data/id", "5d9a08ff-b379-521a-afe4-8980c9264afe"],
+    ["data/id", "222adb6d-87f3-563a-a1b2-094c614085d0"],
+    ["data/id", "c93682cf-b605-51e2-89df-f52c7959fe4a"],
+    ["data/id", "f8d3f298-7bf5-52ce-a854-0cf3bf21b5b2"],
+    ["data/id", "d832d009-2c6b-52dc-82cd-79f024278dd0"],
+    ["data/id", "1ed97f2f-883c-5c58-90ba-988454392de7"],
+    ["data/id", "a098f5e8-ebc2-5860-bb30-597b2b54ae4e"],
+    ["data/id", "8227b272-4463-50d5-b1ee-8e196849ca31"],
+    ["data/id", "de15b777-bcbf-5265-a226-61e283f70e98"],
+    ["data/id", "d47cc044-f020-528c-9cb9-d45f84078e05"],
+    ["data/id", "94b33997-a3c8-5da7-8c92-187a5d4e7b88"],
+    ["data/id", "d651ebcf-2e67-5333-a654-f066a5d10b63"],
+    ["data/id", "78026bf9-855b-560d-bd7f-f4b1249e2575"],
+    ["data/id", "b3cb8206-e53f-55ae-8b50-1a53e3518ef6"],
+    ["data/id", "39c1a61e-de21-586c-9b96-4315babff33a"],
+    ["data/id", "1e52aea5-7a9e-5ddd-9b3e-5f58c3c6a7c6"]
+  ],
+  "datasources": [
+    ["datasource/id", "d151e882-91e5-5dd5-a782-f60985b0ef13"],
+    ["datasource/id", "a37ce9b6-2633-5090-b6c5-26fbd96a9340"]
+  ],
+  "description": "Question: why does a boiling point climb by a smaller step with every added CH₂, how much do hydrogen bonds add, and why do branched isomers boil lower? Data: PubChem for 102 compounds: seven homologous series (n-alkanes C1–C16, 1-alkenes, 1-chloroalkanes, aldehydes, 1-amines, 1-alcohols, carboxylic acids) and all 35 alkane isomers of C5–C8. PubChem's computed properties (formula, molar mass, SMILES, H-bond counts) are read live from PUG REST; its experimental boiling points live in PUG View annotations, one request per compound, so they are kept as a cited snapshot (12 Dec 2026, US-government and ILO-WHO sources only: HSDB first). Wikidata's boiling points for the same CIDs are read live and fill the 24 PubChem lacks (most C7–C8 isomers). Steps (Polars and SQL): carbon number from the formula and branches from the SMILES; the CH₂ increment by shift over each series; offsets against the n-alkane of the same n and of nearest molar mass; a least-squares power law Tb = a·n^b and a log law per series; kelvin per branch per isomer group; PubChem against Wikidata. Findings: the n-alkane CH₂ step falls from 72.9 K (C1→C2) to 16.3 K (C15→C16); methanol boils 226 K above methane, decanol 55 K above decane; at equal molar mass chloroalkanes gain 7–18 K, alcohols 33–153 K; the power law fits every series (R² 0.977–0.998) with exponents 0.21 (acids) to 0.53 (alkanes); a branch costs 13.3 K among C5 isomers and 4.6 K among C8; PubChem and Wikidata agree within 1 K for 73 of 76 compounds, but PubChem's own sources span up to 237 K (3-methylpentane: an autoignition temperature filed as a boiling point). Caveat: values parsed from free text; heptyl- and octylamine have no boiling point in either source; no simple law holds to long chains. Next: add a series by CID (esters, ketones), fit against molar mass, or a shape index for the isomers.",
+  "fits": [],
+  "graphs": [
+    ["graph/id", "080c2e92-35a4-5063-a1c9-82f502c337a6"],
+    ["graph/id", "ab17aaee-270b-5a9e-bd2d-7f107d66c5ef"],
+    ["graph/id", "6fa26710-f997-524a-8a3f-15bc63fdcb6e"],
+    ["graph/id", "5aa94536-850b-504e-adb9-4a842ff42f3a"],
+    ["graph/id", "4a07d786-35ab-5e64-8dcd-f4cf148929bb"],
+    ["graph/id", "d1678078-53fa-5ff3-a191-11f99566fcfc"]
+  ],
+  "grids": [],
+  "models": [],
+  "name": "Boiling points along homologous series: CH2 steps, hydrogen bonds and branching",
+  "parameters": [
+    ["data/id", "5d9a08ff-b379-521a-afe4-8980c9264afe"]
+  ],
+  "queries": [
+    ["query/id", "3901b5ea-dce1-532a-8b9c-8ace1e2540f3"],
+    ["query/id", "221f690a-f0c5-52e5-8cef-b697e4259c4d"]
+  ],
+  "studies": [],
+  "tables": [],
+  "texts": [],
+  "timers": [],
+  "transformations": [
+    ["transformation/id", "47efd78b-c05c-56e8-bcb6-e0712298d2ce"],
+    ["transformation/id", "2913b0a2-0e9b-5e69-ab93-e1abc103a555"],
+    ["transformation/id", "df1af9f5-2784-50e1-80a1-1624d0d937af"],
+    ["transformation/id", "61c9468f-71fe-5501-a687-0a25bc05fdac"],
+    ["transformation/id", "39cea8a1-0486-5925-b45c-c1456b581083"],
+    ["transformation/id", "3b2e1e9a-9985-5cd6-86aa-1ec5288790bc"],
+    ["transformation/id", "d7746d03-2a69-581e-9aca-346cea3d1852"],
+    ["transformation/id", "8918d0c2-5e16-5036-8d41-83f95a56690a"],
+    ["transformation/id", "0e4dd3a1-b210-563b-852a-c8b5f6995936"],
+    ["transformation/id", "19287d5b-adb5-5739-b7df-d9e38e343107"],
+    ["transformation/id", "07aba53c-ff9b-5c3c-86e0-dae0bd98199b"],
+    ["transformation/id", "33f4374a-a645-55c9-9495-085d7ef320c9"]
+  ]
+}

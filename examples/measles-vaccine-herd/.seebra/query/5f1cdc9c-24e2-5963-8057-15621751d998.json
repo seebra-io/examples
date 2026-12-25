@@ -1,0 +1,19 @@
+{
+  "query/data-child": ["data/id", "92f6090c-6ba9-536e-93a3-8e94810933ef"],
+  "query/datasource": ["datasource/id", "09c2f5b0-852c-5521-b26e-fb8d31b83c43"],
+  "query/dynamic?": true,
+  "query/format": "",
+  "query/headers": "{}",
+  "query/id": "5f1cdc9c-24e2-5963-8057-15621751d998",
+  "query/key": "",
+  "query/method": "GET",
+  "query/name": "Reported measles cases (WHS3_62)",
+  "query/node": {
+    "node/x": 540,
+    "node/y": 800
+  },
+  "query/params": "{\"$filter\":\"TimeDim ge 2000 and (SpatialDimType eq 'COUNTRY' or SpatialDimType eq 'GLOBAL')\",\"$select\":\"SpatialDimType,SpatialDim,ParentLocation,TimeDim,NumericValue\"}",
+  "query/path": "/WHS3_62",
+  "query/request-body": "",
+  "query/units": "{}"
+}

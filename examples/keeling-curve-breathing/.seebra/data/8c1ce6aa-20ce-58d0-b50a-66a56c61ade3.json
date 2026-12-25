@@ -1,0 +1,10 @@
+{
+  "data/id": "8c1ce6aa-20ce-58d0-b50a-66a56c61ade3",
+  "data/name": "Amplitude relative to each station's first decade data",
+  "data/node": {
+    "node/x": 2990,
+    "node/y": 320
+  },
+  "data/parent": ["transformation/id", "2ccc918c-c66d-537a-9272-d6f441c41e45"],
+  "data/type": "json"
+}

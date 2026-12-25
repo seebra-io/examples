@@ -1,0 +1,8 @@
+{
+  "file": {
+    "file/example": "measles-vaccine-herd"
+  },
+  "format": 2,
+  "root": ["dashboard/id", "0ed241cb-7f00-5aca-a488-1e6fa88c8355"],
+  "seebra": "board"
+}

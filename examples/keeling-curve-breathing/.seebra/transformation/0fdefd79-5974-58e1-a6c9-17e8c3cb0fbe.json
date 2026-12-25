@@ -1,0 +1,19 @@
+{
+  "transformation/content": {
+    "$file": "transforms/trend-of-the-amplitude-per-station.polars.py"
+  },
+  "transformation/data-child": ["data/id", "a445427d-6712-57f9-870e-852e7c3a647c"],
+  "transformation/dynamic?": true,
+  "transformation/environment": "runtime",
+  "transformation/id": "0fdefd79-5974-58e1-a6c9-17e8c3cb0fbe",
+  "transformation/inputs": [],
+  "transformation/language": "polars",
+  "transformation/name": "Trend of the amplitude per station",
+  "transformation/name?": true,
+  "transformation/node": {
+    "node/x": 2840,
+    "node/y": 80
+  },
+  "transformation/parent": ["data/id", "3ba94fed-bb19-548e-a489-eddf820592f9"],
+  "transformation/units": "{}"
+}

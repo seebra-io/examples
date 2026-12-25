@@ -1,0 +1,10 @@
+{
+  "data/id": "5e37232f-ae3c-5e69-93e4-073036544689",
+  "data/name": "{{pkg}}: weekly share per Python version data",
+  "data/node": {
+    "node/x": 1610,
+    "node/y": 320
+  },
+  "data/parent": ["transformation/id", "89fc3c9e-a201-504c-b063-d42a54255519"],
+  "data/type": "json"
+}

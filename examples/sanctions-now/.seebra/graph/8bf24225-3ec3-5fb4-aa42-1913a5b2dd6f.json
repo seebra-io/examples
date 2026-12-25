@@ -1,0 +1,18 @@
+{
+  "graph/caption": "side",
+  "graph/content": {
+    "$file": "graphs/when-today-s-targets-by-month-designated.js"
+  },
+  "graph/description": "**Designations per month** (UK, EU, UN), from `since` (parameter, default 2014). The EU listed 518 of today's targets in February 2022 and the UK 841 in March 2022, as Russia invaded Ukraine; both have kept adding hundreds a year since (UK 775, EU 524 so far in 2026). The UK's tallest month is December 2020: at the end of the Brexit transition its own regulations took over the EU's listings.\n\n**Caveat:** delisted targets are gone from today's files, so this is when today's targets were listed. OFAC's files carry no dates: see the next slide.",
+  "graph/dynamic?": false,
+  "graph/id": "8bf24225-3ec3-5fb4-aa42-1913a5b2dd6f",
+  "graph/inputs": [],
+  "graph/language": "javascript",
+  "graph/name": "When: today's targets by month designated",
+  "graph/node": {
+    "node/created": 3,
+    "node/x": 540,
+    "node/y": 1760
+  },
+  "graph/parent": ["data/id", "af15f9b0-5b17-5cc8-9fb0-120d02698cf6"]
+}

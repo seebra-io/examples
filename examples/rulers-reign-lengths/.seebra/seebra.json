@@ -1,0 +1,8 @@
+{
+  "file": {
+    "file/example": "rulers-reign-lengths"
+  },
+  "format": 2,
+  "root": ["dashboard/id", "293eda46-3ebf-5800-94dc-4cbfc9305306"],
+  "seebra": "board"
+}

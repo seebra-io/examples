@@ -1,0 +1,18 @@
+{
+  "graph/caption": "side",
+  "graph/content": {
+    "$file": "graphs/the-zeros-on-the-line-hardy-s-z-t-crossing-zero.js"
+  },
+  "graph/description": "**What the hypothesis is about.** The Riemann zeta function $\\zeta(s) = \\sum_{n \\ge 1} n^{-s}$, continued to the whole plane, has *trivial* zeros at $-2, -4, \\dots$ and infinitely many others in the strip $0 < \\operatorname{Re} s < 1$. RH: all of those lie on the line $\\operatorname{Re} s = \\tfrac12$.\n\nOn that line Hardy's function\n\n$$Z(t) = e^{i\\theta(t)}\\,\\zeta\\!\\left(\\tfrac12 + it\\right)$$\n\nis **real**, so each sign change is a zero exactly on the line. The board computes $Z$ by the Riemann–Siegel formula and finds 649 sign changes up to $t = 1000$, each within 0.0025 of [Odlyzko's](https://www-users.cse.umn.edu/~odlyzko/zeta_tables/) values (dots). **Hover** a dot to compare. **Caveat:** a numerical check to a finite height proves nothing about the rest; RH had been verified numerically up to height $3 \\cdot 10^{12}$ (Platt and Trudgian, 2021).",
+  "graph/dynamic?": false,
+  "graph/id": "04b5679f-d8fe-541b-972e-7ec293215ba7",
+  "graph/inputs": [],
+  "graph/language": "javascript",
+  "graph/name": "The zeros on the line: Hardy's Z(t) crossing zero",
+  "graph/node": {
+    "node/created": 4,
+    "node/x": 1460,
+    "node/y": 560
+  },
+  "graph/parent": ["data/id", "ed088157-1b60-54ec-b042-c331010a85ab"]
+}

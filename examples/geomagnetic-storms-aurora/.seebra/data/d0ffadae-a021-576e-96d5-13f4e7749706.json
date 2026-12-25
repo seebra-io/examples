@@ -1,0 +1,10 @@
+{
+  "data/id": "d0ffadae-a021-576e-96d5-13f4e7749706",
+  "data/name": "Storm days against sunspots, lagged −2 to +4 years data",
+  "data/node": {
+    "node/x": 1610,
+    "node/y": 800
+  },
+  "data/parent": ["transformation/id", "85e99efe-0a4c-56f4-a948-e82497c78d8a"],
+  "data/type": "json"
+}

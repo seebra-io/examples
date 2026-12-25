@@ -1,0 +1,19 @@
+{
+  "transformation/content": {
+    "$file": "transforms/price-to-rent-against-price-to-income-latest.polars.py"
+  },
+  "transformation/data-child": ["data/id", "42260902-e75d-5042-9e50-2ae15f04f36f"],
+  "transformation/dynamic?": true,
+  "transformation/environment": "runtime",
+  "transformation/id": "04805d1f-1c52-5a5b-aa3f-adf0c8c83222",
+  "transformation/inputs": [],
+  "transformation/language": "polars",
+  "transformation/name": "Price-to-rent against price-to-income, latest year",
+  "transformation/name?": true,
+  "transformation/node": {
+    "node/x": 2840,
+    "node/y": 80
+  },
+  "transformation/parent": ["data/id", "126f807e-3617-53e0-a887-6b3e4919a279"],
+  "transformation/units": "{}"
+}

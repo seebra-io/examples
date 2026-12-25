@@ -1,0 +1,18 @@
+{
+  "graph/caption": "side",
+  "graph/content": {
+    "$file": "graphs/every-month-since-1979-against-base-from-base-to.js"
+  },
+  "graph/description": "**Monthly anomalies** (million km²) against the mean of the same days of the year in `base_from`–`base_to` (default 1981–2010): years down, months across, blue more ice, red less. The Arctic turns red from the late 1990s on and every month since May 2012 has been below its baseline; the deepest anomalies are in late summer and autumn (October 2020 −3.01, September 2012 −2.78), where the trend is also steepest (−0.76 per decade in October against −0.32 in May). The Antarctic stays mixed blue and red until 2015 (its highest anomalies, +1.9 in January 2015), then turns deep red: July 2023 was 2.40 million km² below normal, the largest anomaly of either hemisphere in winter.\n\nHover a cell for the month's mean extent, its baseline, the anomaly in million km² and in %, and the days it averages (a month in progress is compared day for day).\n\n**Caveat:** December 1987 and early January 1988 are missing (a sensor gap), so December 1987 is left out; anomalies change with the baseline.\n\n**Next:** change the baseline to 1979–1988 to see the whole loss, or expand to ocean heat and Southern Ocean temperature for 2016 and 2023.",
+  "graph/dynamic?": false,
+  "graph/id": "fa9509c2-1ac7-5f5c-8f41-3cc05c1f1088",
+  "graph/inputs": [],
+  "graph/language": "javascript",
+  "graph/name": "Every month since 1979 against {{base_from}}–{{base_to}}",
+  "graph/node": {
+    "node/created": 4,
+    "node/x": 2380,
+    "node/y": 1040
+  },
+  "graph/parent": ["data/id", "2f5fb17b-25fb-51a1-b98f-a2ae14ae5a8d"]
+}
