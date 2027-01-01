@@ -1,0 +1,19 @@
+{
+  "transformation/content": {
+    "$file": "transforms/messages-per-month-top-eight-people.js"
+  },
+  "transformation/data-child": ["data/id", "c436f076-755e-5cc9-a512-ca9c11016cee"],
+  "transformation/dynamic?": true,
+  "transformation/environment": "js-web-worker",
+  "transformation/id": "3fb592d0-2488-511a-9f05-a1d23a108f7f",
+  "transformation/inputs": [],
+  "transformation/language": "javascript",
+  "transformation/name": "Messages per month, top eight people",
+  "transformation/name?": true,
+  "transformation/node": {
+    "node/x": 1000,
+    "node/y": 800
+  },
+  "transformation/parent": ["data/id", "dbbab458-9d61-5f5f-b492-b4ede323da81"],
+  "transformation/units": "{}"
+}

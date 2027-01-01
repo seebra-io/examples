@@ -1,0 +1,19 @@
+{
+  "transformation/content": {
+    "$file": "transforms/what-the-export-holds-parts-found-and-missing.js"
+  },
+  "transformation/data-child": ["data/id", "67f385ca-0261-5550-98d2-2b0ef732fcff"],
+  "transformation/dynamic?": true,
+  "transformation/environment": "js-web-worker",
+  "transformation/id": "ecc9f373-5314-5ef0-b7d3-c0dbc6dbcc32",
+  "transformation/inputs": [],
+  "transformation/language": "javascript",
+  "transformation/name": "What the export holds: parts found and missing",
+  "transformation/name?": true,
+  "transformation/node": {
+    "node/x": 1000,
+    "node/y": 560
+  },
+  "transformation/parent": ["data/id", "dbbab458-9d61-5f5f-b492-b4ede323da81"],
+  "transformation/units": "{}"
+}

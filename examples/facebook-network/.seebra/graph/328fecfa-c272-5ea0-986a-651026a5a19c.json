@@ -1,0 +1,23 @@
+{
+  "graph/caption": "side",
+  "graph/content": {
+    "$file": "graphs/your-network-in-3d-hover-a-person-click-for.js"
+  },
+  "graph/description": "You at the centre; each person closer and bigger the more you interact (messages both ways, their group-chat messages and reactions, your comments and reactions on their posts; log scale). Colour and direction: their circle, the group chat they write most in with you, else the Facebook group you met them in. Yellow lines: the people the expanded person shares group chats with.",
+  "graph/dynamic?": true,
+  "graph/id": "328fecfa-c272-5ea0-986a-651026a5a19c",
+  "graph/inputs": [
+    ["data/id", "4225d487-08bb-55fb-b2f5-3cfb855e0449"],
+    ["data/id", "67f385ca-0261-5550-98d2-2b0ef732fcff"],
+    ["data/id", "c05d211f-98d5-5174-8643-5006dded8c95"],
+    ["data/id", "532987b7-5bc6-565c-a87a-c99519d80a86"]
+  ],
+  "graph/language": "javascript",
+  "graph/name": "Your network in 3D (hover a person; click for Drill down or Expand)",
+  "graph/node": {
+    "node/created": 2,
+    "node/x": 1460,
+    "node/y": 560
+  },
+  "graph/parent": ["data/id", "554434ff-ce3c-5b4d-b952-b10305a2b803"]
+}

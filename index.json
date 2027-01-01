@@ -1273,6 +1273,40 @@
       }
     },
     {
+      "id": "facebook-network",
+      "title": "Your Facebook network in 3D, from your own export",
+      "category": "Society",
+      "description": "Who you actually talk to on Facebook and Messenger, from your own Download Your Information export (JSON), opened in your browser and never uploaded: every person in 3D around you, closer the more you interact, coloured by the group chat or Facebook group you share; hover for counts and first and last dates, drill down into one person's chats and interactions, expand to the people they share group chats with, and see when each relationship was active. Runs on a made-up sample until you open yours. Caveats: only what the export holds; names only; no live Facebook API.",
+      "path": "examples/facebook-network",
+      "board": "git:https://github.com/seebra-io/examples#examples/facebook-network",
+      "listed": true,
+      "files": 34,
+      "data": [
+        "examples/facebook-network/data/facebook-export-sample.json"
+      ],
+      "fetched": [],
+      "catalog": {
+        "title": "Your Facebook network in 3D, from your own export",
+        "summary": "Your Facebook export in 3D: who you talk to, in which circles, and when; read in your browser, never uploaded.",
+        "description": "Question: who do you actually talk to on Facebook and Messenger, in which circles, and when? Data: your own Download Your Information export in JSON (friends, Messenger chats, comments and reactions, groups), opened from the zip in your browser: only its JSON files are read, nothing is uploaded; a made-up sample with fake names until you open yours. Facebook's escaped UTF-8 text is decoded. Steps: read the export into counts and dates (message text is never copied out); one row per person (messages both ways, group-chat messages and reactions, your comments and reactions on their posts, first and last interaction, circle); people linked through shared group chats; messages per month; what the export holds, found and missing. Views: a 3D network with you at the centre (closer and bigger: more interactions; colour and direction: circle), hover for a person's counts and dates, click to drill down into every chat and interaction with them (with the export file each came from) or expand to the people they share group chats with; a timeline of your top eight. Caveats: only what the export holds; names only (no profiles, two people with one name are one node); your side of comments and reactions; group members and friends' friends aren't exported; Facebook's API no longer gives friend lists, so nothing is live. Next: compare circles over time, find relationships that went quiet, join with your Instagram or WhatsApp export.",
+        "categories": [
+          "personal/exports"
+        ],
+        "tags": [
+          "example",
+          "personal",
+          "gdpr",
+          "data export",
+          "facebook",
+          "messenger",
+          "social network",
+          "3D",
+          "network"
+        ],
+        "apis": []
+      }
+    },
+    {
       "id": "flu-growth-r0",
       "title": "Influenza's R: exponential growth, herd immunity and final size",
       "category": "Health",

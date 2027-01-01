@@ -1,0 +1,13 @@
+{
+  "data/description": "Made up: a sample in the shape of Facebook's Download Your Information export in JSON (friends, Messenger chats, comments and reactions, groups), with Facebook's escaped UTF-8 text, so the board runs before you have your own. Fake names; not anyone's real data. Open your own export with Your files… on this node: its zip files (or the unzipped folder) are read in your browser, only their JSON files are kept, and nothing is uploaded to Seebra.",
+  "data/file": {
+    "$file": "data/facebook-export-sample.json"
+  },
+  "data/id": "ffb0d656-4f86-5669-a29d-6235863faf4a",
+  "data/name": "Facebook export (made-up sample until you open yours)",
+  "data/node": {
+    "node/x": 80,
+    "node/y": 320
+  },
+  "data/type": "application/json"
+}

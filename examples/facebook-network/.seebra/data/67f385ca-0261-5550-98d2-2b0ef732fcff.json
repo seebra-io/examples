@@ -1,0 +1,12 @@
+{
+  "data/id": "67f385ca-0261-5550-98d2-2b0ef732fcff",
+  "data/name": "What the export holds (found, missing, skipped)",
+  "data/node": {
+    "node/created": 7,
+    "node/x": 1150,
+    "node/y": 560
+  },
+  "data/parent": ["transformation/id", "ecc9f373-5314-5ef0-b7d3-c0dbc6dbcc32"],
+  "data/presentation?": true,
+  "data/type": "json"
+}

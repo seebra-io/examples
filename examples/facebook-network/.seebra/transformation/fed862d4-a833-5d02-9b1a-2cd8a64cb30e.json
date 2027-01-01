@@ -1,0 +1,19 @@
+{
+  "transformation/content": {
+    "$file": "transforms/read-the-export-chats-friends-comments-reactions.js"
+  },
+  "transformation/data-child": ["data/id", "dbbab458-9d61-5f5f-b492-b4ede323da81"],
+  "transformation/dynamic?": true,
+  "transformation/environment": "js-web-worker",
+  "transformation/id": "fed862d4-a833-5d02-9b1a-2cd8a64cb30e",
+  "transformation/inputs": [],
+  "transformation/language": "javascript",
+  "transformation/name": "Read the export: chats, friends, comments, reactions, groups (counts and dates only)",
+  "transformation/name?": true,
+  "transformation/node": {
+    "node/x": 540,
+    "node/y": 80
+  },
+  "transformation/parent": ["data/id", "ffb0d656-4f86-5669-a29d-6235863faf4a"],
+  "transformation/units": "{}"
+}

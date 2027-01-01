@@ -1,0 +1,19 @@
+{
+  "transformation/content": {
+    "$file": "transforms/drill-down-one-person-s-chats-and-interactions.js"
+  },
+  "transformation/data-child": ["data/id", "532987b7-5bc6-565c-a87a-c99519d80a86"],
+  "transformation/dynamic?": true,
+  "transformation/environment": "js-web-worker",
+  "transformation/id": "801eec83-ecc4-5b54-89ab-e82e528dd993",
+  "transformation/inputs": [],
+  "transformation/language": "javascript",
+  "transformation/name": "Drill down: one person's chats and interactions ({{person}})",
+  "transformation/name?": true,
+  "transformation/node": {
+    "node/x": 1000,
+    "node/y": 1040
+  },
+  "transformation/parent": ["data/id", "dbbab458-9d61-5f5f-b492-b4ede323da81"],
+  "transformation/units": "{}"
+}

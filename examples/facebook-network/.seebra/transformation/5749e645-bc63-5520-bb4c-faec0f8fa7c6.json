@@ -1,0 +1,21 @@
+{
+  "transformation/content": {
+    "$file": "transforms/expand-who-expand-shares-group-chats-with.js"
+  },
+  "transformation/data-child": ["data/id", "c05d211f-98d5-5174-8643-5006dded8c95"],
+  "transformation/dynamic?": true,
+  "transformation/environment": "js-web-worker",
+  "transformation/id": "5749e645-bc63-5520-bb4c-faec0f8fa7c6",
+  "transformation/inputs": [
+    ["data/id", "554434ff-ce3c-5b4d-b952-b10305a2b803"]
+  ],
+  "transformation/language": "javascript",
+  "transformation/name": "Expand: who {{expand}} shares group chats with",
+  "transformation/name?": true,
+  "transformation/node": {
+    "node/x": 1460,
+    "node/y": 80
+  },
+  "transformation/parent": ["data/id", "4225d487-08bb-55fb-b2f5-3cfb855e0449"],
+  "transformation/units": "{}"
+}

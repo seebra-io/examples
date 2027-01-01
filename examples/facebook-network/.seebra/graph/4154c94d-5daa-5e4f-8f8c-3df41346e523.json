@@ -1,0 +1,18 @@
+{
+  "graph/caption": "side",
+  "graph/content": {
+    "$file": "graphs/start-here-your-export-privately.js"
+  },
+  "graph/description": "",
+  "graph/dynamic?": true,
+  "graph/id": "4154c94d-5daa-5e4f-8f8c-3df41346e523",
+  "graph/inputs": [],
+  "graph/language": "javascript",
+  "graph/name": "Start here: your export, privately",
+  "graph/node": {
+    "node/created": 1,
+    "node/x": 1460,
+    "node/y": 320
+  },
+  "graph/parent": ["data/id", "67f385ca-0261-5550-98d2-2b0ef732fcff"]
+}

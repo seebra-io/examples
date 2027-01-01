@@ -1,0 +1,19 @@
+{
+  "transformation/content": {
+    "$file": "transforms/expand-people-linked-through-shared-group-chats.js"
+  },
+  "transformation/data-child": ["data/id", "4225d487-08bb-55fb-b2f5-3cfb855e0449"],
+  "transformation/dynamic?": true,
+  "transformation/environment": "js-web-worker",
+  "transformation/id": "14a57a24-a3dd-5f0e-b160-04cb5696db36",
+  "transformation/inputs": [],
+  "transformation/language": "javascript",
+  "transformation/name": "Expand: people linked through shared group chats",
+  "transformation/name?": true,
+  "transformation/node": {
+    "node/x": 1000,
+    "node/y": 320
+  },
+  "transformation/parent": ["data/id", "dbbab458-9d61-5f5f-b492-b4ede323da81"],
+  "transformation/units": "{}"
+}

@@ -1,0 +1,18 @@
+{
+  "graph/caption": "side",
+  "graph/content": {
+    "$file": "graphs/when-messages-per-month-with-your-top-eight.js"
+  },
+  "graph/description": "",
+  "graph/dynamic?": true,
+  "graph/id": "b73949b6-049f-5570-8ea9-b67e04d9b2dc",
+  "graph/inputs": [],
+  "graph/language": "javascript",
+  "graph/name": "When: messages per month with your top eight",
+  "graph/node": {
+    "node/created": 3,
+    "node/x": 1460,
+    "node/y": 800
+  },
+  "graph/parent": ["data/id", "c436f076-755e-5cc9-a512-ca9c11016cee"]
+}
