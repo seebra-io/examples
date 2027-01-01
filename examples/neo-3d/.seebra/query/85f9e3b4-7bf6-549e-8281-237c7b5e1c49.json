@@ -12,7 +12,7 @@
     "node/x": 540,
     "node/y": 80
   },
-  "query/params": "{\"api_key\":\"DEMO_KEY\"}",
+  "query/params": "{\"api_key\":\"[secret:nasa-api-key]\"}",
   "query/path": "/feed",
   "query/request-body": "",
   "query/units": "{}"
