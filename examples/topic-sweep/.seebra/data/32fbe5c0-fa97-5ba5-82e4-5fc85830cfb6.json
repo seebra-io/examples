@@ -1,0 +1,10 @@
+{
+  "data/id": "32fbe5c0-fa97-5ba5-82e4-5fc85830cfb6",
+  "data/name": "arXiv papers, normalised data",
+  "data/node": {
+    "node/x": 1150,
+    "node/y": 2000
+  },
+  "data/parent": ["transformation/id", "34eafac9-c913-52eb-9778-b442a75713fd"],
+  "data/type": "json"
+}

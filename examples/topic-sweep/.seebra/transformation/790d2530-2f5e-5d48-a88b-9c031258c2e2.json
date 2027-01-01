@@ -1,0 +1,19 @@
+{
+  "transformation/content": {
+    "$file": "transforms/bluesky-normalised.js"
+  },
+  "transformation/data-child": ["data/id", "a52375fe-c09a-5be8-a5e9-dff20d3035cd"],
+  "transformation/dynamic?": true,
+  "transformation/environment": "js-web-worker",
+  "transformation/id": "790d2530-2f5e-5d48-a88b-9c031258c2e2",
+  "transformation/inputs": [],
+  "transformation/language": "javascript",
+  "transformation/name": "Bluesky, normalised",
+  "transformation/name?": true,
+  "transformation/node": {
+    "node/x": 1000,
+    "node/y": 1040
+  },
+  "transformation/parent": ["data/id", "f099e969-a273-5478-b594-9c27d3f2f393"],
+  "transformation/units": "{}"
+}

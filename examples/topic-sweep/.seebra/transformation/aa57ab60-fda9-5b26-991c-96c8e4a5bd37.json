@@ -1,0 +1,19 @@
+{
+  "transformation/content": {
+    "$file": "transforms/mastodon-tag-normalised.js"
+  },
+  "transformation/data-child": ["data/id", "b3603f10-7a93-5351-8f26-426d3c21798b"],
+  "transformation/dynamic?": true,
+  "transformation/environment": "js-web-worker",
+  "transformation/id": "aa57ab60-fda9-5b26-991c-96c8e4a5bd37",
+  "transformation/inputs": [],
+  "transformation/language": "javascript",
+  "transformation/name": "Mastodon #tag, normalised",
+  "transformation/name?": true,
+  "transformation/node": {
+    "node/x": 1000,
+    "node/y": 800
+  },
+  "transformation/parent": ["data/id", "eefc1ebb-b168-5f4d-8faf-28efebe8ef27"],
+  "transformation/units": "{}"
+}

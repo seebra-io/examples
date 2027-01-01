@@ -1,0 +1,19 @@
+{
+  "transformation/content": {
+    "$file": "transforms/arxiv-papers-normalised.js"
+  },
+  "transformation/data-child": ["data/id", "32fbe5c0-fa97-5ba5-82e4-5fc85830cfb6"],
+  "transformation/dynamic?": true,
+  "transformation/environment": "js-web-worker",
+  "transformation/id": "34eafac9-c913-52eb-9778-b442a75713fd",
+  "transformation/inputs": [],
+  "transformation/language": "javascript",
+  "transformation/name": "arXiv papers, normalised",
+  "transformation/name?": true,
+  "transformation/node": {
+    "node/x": 1000,
+    "node/y": 2000
+  },
+  "transformation/parent": ["data/id", "4174fefd-b736-53ac-be33-e7b70759b1fd"],
+  "transformation/units": "{}"
+}

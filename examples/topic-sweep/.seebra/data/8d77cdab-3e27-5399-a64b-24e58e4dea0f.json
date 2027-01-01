@@ -1,0 +1,10 @@
+{
+  "data/id": "8d77cdab-3e27-5399-a64b-24e58e4dea0f",
+  "data/name": "Wikipedia articles matching {{q}}, last edited first data",
+  "data/node": {
+    "node/x": 820,
+    "node/y": 560
+  },
+  "data/parent": ["query/id", "24460d34-1e88-5b69-81e6-f6b46dc1082a"],
+  "data/type": "json"
+}

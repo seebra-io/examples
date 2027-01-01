@@ -1,0 +1,19 @@
+{
+  "query/data-child": ["data/id", "f099e969-a273-5478-b594-9c27d3f2f393"],
+  "query/datasource": ["datasource/id", "b961fda8-52d0-56de-96ea-09d8f1ee211b"],
+  "query/dynamic?": true,
+  "query/format": "",
+  "query/headers": "{}",
+  "query/id": "e98de5e5-bd1a-5d80-9cf5-39d3e101936a",
+  "query/key": "",
+  "query/method": "GET",
+  "query/name": "Bluesky posts about {{q}} since {{from}}",
+  "query/node": {
+    "node/x": 540,
+    "node/y": 1280
+  },
+  "query/params": "{\"q\":\"{{q}}\",\"sort\":\"latest\",\"since\":\"{{from}}\",\"limit\":\"100\"}",
+  "query/path": "/app.bsky.feed.searchPosts",
+  "query/request-body": "",
+  "query/units": "{}"
+}

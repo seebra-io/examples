@@ -1,0 +1,10 @@
+{
+  "data/id": "2a1df976-d4ee-5548-8272-95cb2d60036b",
+  "data/name": "Their latest edits (who, what) data",
+  "data/node": {
+    "node/x": 820,
+    "node/y": 800
+  },
+  "data/parent": ["query/id", "f13c7167-1bb9-5093-a08d-ea2c17242e50"],
+  "data/type": "json"
+}

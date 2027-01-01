@@ -1,0 +1,16 @@
+{
+  "datasource/api-key-key": "api_key",
+  "datasource/auth-type": "none",
+  "datasource/headers": "{}",
+  "datasource/id": "22821951-ddfb-5c2f-8edf-daad92319abd",
+  "datasource/name": "NVD CVE API 2.0 (NIST)",
+  "datasource/node": {
+    "inputs": 1,
+    "node/x": 80,
+    "node/y": 2000,
+    "outputs": 1
+  },
+  "datasource/params": "{}",
+  "datasource/type": "openapi",
+  "datasource/url": "https://services.nvd.nist.gov/rest/json"
+}

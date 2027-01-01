@@ -1,0 +1,10 @@
+{
+  "data/id": "f099e969-a273-5478-b594-9c27d3f2f393",
+  "data/name": "Bluesky posts about {{q}} since {{from}} data",
+  "data/node": {
+    "node/x": 820,
+    "node/y": 1280
+  },
+  "data/parent": ["query/id", "e98de5e5-bd1a-5d80-9cf5-39d3e101936a"],
+  "data/type": "json"
+}

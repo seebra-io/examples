@@ -1,0 +1,19 @@
+{
+  "query/data-child": ["data/id", "2a1df976-d4ee-5548-8272-95cb2d60036b"],
+  "query/datasource": ["datasource/id", "bec0384b-bc9e-596b-b21d-9c9e8813a297"],
+  "query/dynamic?": true,
+  "query/format": "",
+  "query/headers": "{}",
+  "query/id": "f13c7167-1bb9-5093-a08d-ea2c17242e50",
+  "query/key": "",
+  "query/method": "GET",
+  "query/name": "Their latest edits (who, what)",
+  "query/node": {
+    "node/x": 540,
+    "node/y": 800
+  },
+  "query/params": "{\"action\":\"query\",\"generator\":\"search\",\"gsrsearch\":\"{{q}}\",\"gsrsort\":\"last_edit_desc\",\"gsrlimit\":\"50\",\"prop\":\"revisions|description\",\"rvprop\":\"ids|timestamp|user|comment\",\"format\":\"json\",\"formatversion\":\"2\"}",
+  "query/path": "/api.php",
+  "query/request-body": "",
+  "query/units": "{}"
+}

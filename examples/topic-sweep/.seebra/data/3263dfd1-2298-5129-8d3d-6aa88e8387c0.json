@@ -1,0 +1,10 @@
+{
+  "data/id": "3263dfd1-2298-5129-8d3d-6aa88e8387c0",
+  "data/name": "Hacker News, normalised data",
+  "data/node": {
+    "node/x": 1150,
+    "node/y": 320
+  },
+  "data/parent": ["transformation/id", "11a413ab-e640-5623-ba37-2a6a099e6096"],
+  "data/type": "json"
+}

@@ -1,0 +1,19 @@
+{
+  "transformation/content": {
+    "$file": "transforms/github-issues-normalised.js"
+  },
+  "transformation/data-child": ["data/id", "6a8b7cba-61e3-54c2-abb5-0ed3a08e70d0"],
+  "transformation/dynamic?": true,
+  "transformation/environment": "js-web-worker",
+  "transformation/id": "f40e6f34-d897-5312-a43f-1ff436c50366",
+  "transformation/inputs": [],
+  "transformation/language": "javascript",
+  "transformation/name": "GitHub issues, normalised",
+  "transformation/name?": true,
+  "transformation/node": {
+    "node/x": 1000,
+    "node/y": 1280
+  },
+  "transformation/parent": ["data/id", "e4967574-6b6d-58f8-9472-cbb9d0e5192f"],
+  "transformation/units": "{}"
+}

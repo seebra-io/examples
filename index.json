@@ -3646,6 +3646,55 @@
       }
     },
     {
+      "id": "topic-sweep",
+      "title": "Topic sweep: one term across news, forums, code, CVEs and papers",
+      "category": "Society",
+      "description": "One search term sent to nine public search APIs at once (GDELT news, Hacker News, Wikipedia edits, a Mastodon hashtag, Bluesky, GitHub issues and new repositories, NVD CVEs, arXiv), normalised to one shape and merged into a single time line, newest first, with per-source counts per day and duplicates merged by URL. Drill down into an item and its source; expand to the CVE ids, domains, places, organisations and names it mentions, each one click from a new sweep. Caveats: each API's newest few dozen matches, not everything; Reddit not queried.",
+      "path": "examples/topic-sweep",
+      "board": "git:https://github.com/seebra-io/examples#examples/topic-sweep",
+      "listed": true,
+      "files": 66,
+      "data": [
+        "examples/topic-sweep/data/sources.json"
+      ],
+      "fetched": [],
+      "catalog": {
+        "title": "Topic sweep: one term across news, forums, code, CVEs and papers",
+        "summary": "One search term across nine public APIs (news, HN, Wikipedia, Mastodon, Bluesky, GitHub, NVD, arXiv) on one time line; drill into items, expand to the entities they name.",
+        "description": "Question: what is happening right now about a topic, everywhere at once? Data: one term sent in parallel to GDELT's news index, Hacker News, Wikipedia (articles and their latest edits), a Mastodon hashtag, Bluesky's post search, GitHub (new issues and repositories), NVD's CVEs and arXiv, normalised to {time, source, title, url, snippet, author} and merged by URL into one time line with per-source counts per day. Next: drill into an item (its source, who else reported it, the same author) or expand to the CVE ids, domains, places, organisations and names it mentions, each a new sweep. Caveats: each API's newest matches by its own rules, not everything; entities by pattern, not NER; Reddit not queried.",
+        "categories": [
+          "government/security",
+          "media/news",
+          "media/social"
+        ],
+        "tags": [
+          "example",
+          "OSINT",
+          "news",
+          "monitoring",
+          "social media",
+          "GDELT",
+          "Hacker News",
+          "Bluesky",
+          "Mastodon",
+          "GitHub",
+          "CVE",
+          "arXiv",
+          "Wikipedia",
+          "timeline"
+        ],
+        "apis": [
+          "gdelt",
+          "hn-algolia",
+          "wikipedia",
+          "bluesky",
+          "github",
+          "nvd-cve",
+          "arxiv"
+        ]
+      }
+    },
+    {
       "id": "trouton-vapour-pressure",
       "title": "Trouton's rule: the vapour pressure from the boiling point",
       "category": "Science",

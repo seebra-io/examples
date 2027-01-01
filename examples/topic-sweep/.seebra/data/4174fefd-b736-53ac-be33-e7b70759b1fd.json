@@ -1,0 +1,10 @@
+{
+  "data/id": "4174fefd-b736-53ac-be33-e7b70759b1fd",
+  "data/name": "arXiv papers about {{q}}, newest first data",
+  "data/node": {
+    "node/x": 820,
+    "node/y": 2240
+  },
+  "data/parent": ["query/id", "4be4097e-5e3f-5282-a0c7-cdd2295790fc"],
+  "data/type": "json"
+}

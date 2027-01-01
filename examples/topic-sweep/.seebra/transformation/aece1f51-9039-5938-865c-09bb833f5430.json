@@ -1,0 +1,19 @@
+{
+  "transformation/content": {
+    "$file": "transforms/github-new-repos-normalised.js"
+  },
+  "transformation/data-child": ["data/id", "33be370d-8354-5f89-9d72-a9d77c75e8a4"],
+  "transformation/dynamic?": true,
+  "transformation/environment": "js-web-worker",
+  "transformation/id": "aece1f51-9039-5938-865c-09bb833f5430",
+  "transformation/inputs": [],
+  "transformation/language": "javascript",
+  "transformation/name": "GitHub new repos, normalised",
+  "transformation/name?": true,
+  "transformation/node": {
+    "node/x": 1000,
+    "node/y": 1520
+  },
+  "transformation/parent": ["data/id", "2939b531-e11a-55e5-98a6-35d182158bc9"],
+  "transformation/units": "{}"
+}

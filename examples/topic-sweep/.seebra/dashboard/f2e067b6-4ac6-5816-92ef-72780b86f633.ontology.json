@@ -1,0 +1,85 @@
+{
+  "title": "A topic across public sources",
+  "summary": "What public search APIs return about one term: items (articles, posts, stories, issues, repositories, CVEs, papers, edits) over time, the sources that returned them, and the entities they name.",
+  "concepts": [
+    {
+      "cid": "c1",
+      "label": "Topic",
+      "kind": "entity",
+      "description": "The search term (parameter q) and its Mastodon hashtag.",
+      "fields": [],
+      "in_data": false,
+      "children": [
+        {
+          "cid": "c2",
+          "label": "Item",
+          "kind": "event",
+          "as": "subtype",
+          "description": "One thing a source returned about the topic, in one shape.",
+          "fields": [
+            "time",
+            "source",
+            "title",
+            "url",
+            "snippet",
+            "author",
+            "via"
+          ],
+          "in_data": true,
+          "children": [
+            {
+              "cid": "c3",
+              "label": "Duplicate sighting",
+              "kind": "event",
+              "as": "property",
+              "description": "The same URL returned by another source (or twice by one); the earliest leads.",
+              "fields": [
+                "url"
+              ],
+              "in_data": true
+            },
+            {
+              "cid": "c4",
+              "label": "Author",
+              "kind": "entity",
+              "as": "property",
+              "description": "Who wrote or filed it: a site for news, a handle for posts, the CNA for a CVE.",
+              "fields": [
+                "author"
+              ],
+              "in_data": true
+            }
+          ]
+        },
+        {
+          "cid": "c5",
+          "label": "Source",
+          "kind": "source",
+          "as": "part",
+          "description": "A public search API: what it covers, how the window reaches it, its limits and terms.",
+          "fields": [
+            "key",
+            "label",
+            "coverage",
+            "window",
+            "limits",
+            "terms"
+          ],
+          "in_data": true
+        },
+        {
+          "cid": "c6",
+          "label": "Named entity",
+          "kind": "entity",
+          "as": "related",
+          "description": "A CVE id, domain, place, hashtag, organisation or name found in the items' text by pattern: the next terms to sweep.",
+          "fields": [
+            "title",
+            "snippet"
+          ],
+          "in_data": true
+        }
+      ]
+    }
+  ]
+}

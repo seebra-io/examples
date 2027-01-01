@@ -1,0 +1,19 @@
+{
+  "query/data-child": ["data/id", "e4967574-6b6d-58f8-9472-cbb9d0e5192f"],
+  "query/datasource": ["datasource/id", "8b12b808-2f97-5573-9f93-eac467d80dbb"],
+  "query/dynamic?": true,
+  "query/format": "",
+  "query/headers": "{}",
+  "query/id": "1902a336-69ff-5277-a123-1549fd284f58",
+  "query/key": "",
+  "query/method": "GET",
+  "query/name": "GitHub issues about {{q}} opened since {{from}}",
+  "query/node": {
+    "node/x": 540,
+    "node/y": 1520
+  },
+  "query/params": "{\"q\":\"{{q}} is:issue created:>={{from}}\",\"sort\":\"created\",\"order\":\"desc\",\"per_page\":\"50\"}",
+  "query/path": "/search/issues",
+  "query/request-body": "",
+  "query/units": "{}"
+}

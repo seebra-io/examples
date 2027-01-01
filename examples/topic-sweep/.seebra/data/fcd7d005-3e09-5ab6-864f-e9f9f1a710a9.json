@@ -1,0 +1,10 @@
+{
+  "data/id": "fcd7d005-3e09-5ab6-864f-e9f9f1a710a9",
+  "data/name": "News (GDELT), normalised data",
+  "data/node": {
+    "node/x": 1150,
+    "node/y": 80
+  },
+  "data/parent": ["transformation/id", "804e9a22-d43b-531a-b831-495ff298757c"],
+  "data/type": "json"
+}

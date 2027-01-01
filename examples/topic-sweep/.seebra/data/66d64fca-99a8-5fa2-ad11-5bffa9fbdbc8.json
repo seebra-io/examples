@@ -1,0 +1,14 @@
+{
+  "data/description": "The sources this board sweeps, in the order the graphs read them (key, the transformation that normalises it, label, colour), with what each covers, how the time window reaches it, its rate limits, terms and docs, and its own search page. To add a source: a datasource, a query, a transformation that returns {time, source, title, url, snippet, author, via} rows, a row here, and the transformation as the graphs' next input.",
+  "data/file": {
+    "$file": "data/sources.json"
+  },
+  "data/id": "66d64fca-99a8-5fa2-ad11-5bffa9fbdbc8",
+  "data/name": "Sources: coverage, limits and terms",
+  "data/node": {
+    "node/x": 80,
+    "node/y": 320
+  },
+  "data/presentation?": true,
+  "data/type": "application/json"
+}

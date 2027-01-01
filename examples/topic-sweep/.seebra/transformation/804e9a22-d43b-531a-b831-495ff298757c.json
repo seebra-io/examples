@@ -1,0 +1,19 @@
+{
+  "transformation/content": {
+    "$file": "transforms/news-gdelt-normalised.js"
+  },
+  "transformation/data-child": ["data/id", "fcd7d005-3e09-5ab6-864f-e9f9f1a710a9"],
+  "transformation/dynamic?": true,
+  "transformation/environment": "js-web-worker",
+  "transformation/id": "804e9a22-d43b-531a-b831-495ff298757c",
+  "transformation/inputs": [],
+  "transformation/language": "javascript",
+  "transformation/name": "News (GDELT), normalised",
+  "transformation/name?": true,
+  "transformation/node": {
+    "node/x": 1000,
+    "node/y": 80
+  },
+  "transformation/parent": ["data/id", "b863b391-2266-549b-ae69-8221b4d378a2"],
+  "transformation/units": "{}"
+}

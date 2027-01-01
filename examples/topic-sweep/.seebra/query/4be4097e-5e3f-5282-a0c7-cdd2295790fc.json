@@ -1,0 +1,19 @@
+{
+  "query/data-child": ["data/id", "4174fefd-b736-53ac-be33-e7b70759b1fd"],
+  "query/datasource": ["datasource/id", "aac96bbb-311c-5f8a-86c6-82cffcbe3459"],
+  "query/dynamic?": true,
+  "query/format": "text",
+  "query/headers": "{}",
+  "query/id": "4be4097e-5e3f-5282-a0c7-cdd2295790fc",
+  "query/key": "",
+  "query/method": "GET",
+  "query/name": "arXiv papers about {{q}}, newest first",
+  "query/node": {
+    "node/x": 540,
+    "node/y": 2240
+  },
+  "query/params": "{\"search_query\":\"all:\\\"{{q}}\\\"\",\"sortBy\":\"submittedDate\",\"sortOrder\":\"descending\",\"max_results\":\"50\"}",
+  "query/path": "/query",
+  "query/request-body": "",
+  "query/units": "{}"
+}

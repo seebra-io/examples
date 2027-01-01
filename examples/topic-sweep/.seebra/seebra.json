@@ -1,0 +1,8 @@
+{
+  "file": {
+    "file/example": "topic-sweep"
+  },
+  "format": 2,
+  "root": ["dashboard/id", "f2e067b6-4ac6-5816-92ef-72780b86f633"],
+  "seebra": "board"
+}

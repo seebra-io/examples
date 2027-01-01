@@ -1,0 +1,10 @@
+{
+  "data/id": "a52375fe-c09a-5be8-a5e9-dff20d3035cd",
+  "data/name": "Bluesky, normalised data",
+  "data/node": {
+    "node/x": 1150,
+    "node/y": 1040
+  },
+  "data/parent": ["transformation/id", "790d2530-2f5e-5d48-a88b-9c031258c2e2"],
+  "data/type": "json"
+}

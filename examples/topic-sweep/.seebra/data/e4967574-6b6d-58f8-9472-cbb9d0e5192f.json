@@ -1,0 +1,10 @@
+{
+  "data/id": "e4967574-6b6d-58f8-9472-cbb9d0e5192f",
+  "data/name": "GitHub issues about {{q}} opened since {{from}} data",
+  "data/node": {
+    "node/x": 820,
+    "node/y": 1520
+  },
+  "data/parent": ["query/id", "1902a336-69ff-5277-a123-1549fd284f58"],
+  "data/type": "json"
+}
