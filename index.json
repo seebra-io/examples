@@ -3713,9 +3713,7 @@
           "Mastodon",
           "GitHub",
           "CVE",
-          "arXiv",
-          "Wikipedia",
-          "timeline"
+          "arXiv"
         ],
         "apis": [
           "gdelt",
