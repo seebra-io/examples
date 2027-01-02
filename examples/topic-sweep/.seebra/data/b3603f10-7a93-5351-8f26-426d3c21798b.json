@@ -1,0 +1,10 @@
+{
+  "data/id": "b3603f10-7a93-5351-8f26-426d3c21798b",
+  "data/name": "Mastodon #tag, normalised data",
+  "data/node": {
+    "node/x": 1150,
+    "node/y": 800
+  },
+  "data/parent": ["transformation/id", "aa57ab60-fda9-5b26-991c-96c8e4a5bd37"],
+  "data/type": "json"
+}

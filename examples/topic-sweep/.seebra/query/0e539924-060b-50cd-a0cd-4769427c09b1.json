@@ -1,0 +1,19 @@
+{
+  "query/data-child": ["data/id", "eefc1ebb-b168-5f4d-8faf-28efebe8ef27"],
+  "query/datasource": ["datasource/id", "75cb6990-2cb1-569a-9439-a06d7fa764ab"],
+  "query/dynamic?": true,
+  "query/format": "",
+  "query/headers": "{}",
+  "query/id": "0e539924-060b-50cd-a0cd-4769427c09b1",
+  "query/key": "",
+  "query/method": "GET",
+  "query/name": "Mastodon posts tagged #{{hashtag}}",
+  "query/node": {
+    "node/x": 540,
+    "node/y": 1040
+  },
+  "query/params": "{\"limit\":\"40\"}",
+  "query/path": "/timelines/tag/{{hashtag}}",
+  "query/request-body": "",
+  "query/units": "{}"
+}

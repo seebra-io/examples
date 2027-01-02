@@ -1,0 +1,10 @@
+{
+  "data/id": "eefc1ebb-b168-5f4d-8faf-28efebe8ef27",
+  "data/name": "Mastodon posts tagged #{{hashtag}} data",
+  "data/node": {
+    "node/x": 820,
+    "node/y": 1040
+  },
+  "data/parent": ["query/id", "0e539924-060b-50cd-a0cd-4769427c09b1"],
+  "data/type": "json"
+}

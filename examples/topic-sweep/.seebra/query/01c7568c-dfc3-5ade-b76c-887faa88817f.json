@@ -1,0 +1,19 @@
+{
+  "query/data-child": ["data/id", "b863b391-2266-549b-ae69-8221b4d378a2"],
+  "query/datasource": ["datasource/id", "47641e70-e4e2-503b-a0f6-f419167ea953"],
+  "query/dynamic?": true,
+  "query/format": "",
+  "query/headers": "{}",
+  "query/id": "01c7568c-dfc3-5ade-b76c-887faa88817f",
+  "query/key": "",
+  "query/method": "GET",
+  "query/name": "News articles about {{q}} (last {{days}} days)",
+  "query/node": {
+    "node/x": 540,
+    "node/y": 80
+  },
+  "query/params": "{\"query\":\"{{q}}\",\"mode\":\"artlist\",\"format\":\"json\",\"maxrecords\":\"250\",\"timespan\":\"{{days}}d\",\"sort\":\"datedesc\"}",
+  "query/path": "/doc",
+  "query/request-body": "",
+  "query/units": "{}"
+}

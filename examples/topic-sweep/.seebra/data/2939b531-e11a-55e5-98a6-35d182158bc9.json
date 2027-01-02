@@ -1,0 +1,10 @@
+{
+  "data/id": "2939b531-e11a-55e5-98a6-35d182158bc9",
+  "data/name": "GitHub repositories about {{q}} created since {{from}} data",
+  "data/node": {
+    "node/x": 820,
+    "node/y": 1760
+  },
+  "data/parent": ["query/id", "f52d5788-0e94-595f-aba0-0e10413d9db3"],
+  "data/type": "json"
+}

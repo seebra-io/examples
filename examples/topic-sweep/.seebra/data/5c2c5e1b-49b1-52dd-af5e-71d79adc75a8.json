@@ -1,0 +1,10 @@
+{
+  "data/id": "5c2c5e1b-49b1-52dd-af5e-71d79adc75a8",
+  "data/name": "Hacker News stories about {{q}}, newest first data",
+  "data/node": {
+    "node/x": 820,
+    "node/y": 320
+  },
+  "data/parent": ["query/id", "9366a790-a483-580e-b70b-fbb039efdee8"],
+  "data/type": "json"
+}

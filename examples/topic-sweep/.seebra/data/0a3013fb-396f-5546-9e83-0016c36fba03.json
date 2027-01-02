@@ -1,0 +1,13 @@
+{
+  "data/content": "{\"q\":\"ransomware\",\"hashtag\":\"ransomware\",\"days\":\"30\",\"from\":\"2026-12-02\",\"to\":\"2027-01-01\"}",
+  "data/id": "0a3013fb-396f-5546-9e83-0016c36fba03",
+  "data/name": "Parameters",
+  "data/node": {
+    "node/width": 420,
+    "node/x": 80,
+    "node/y": 80
+  },
+  "data/parameter?": true,
+  "data/render?": true,
+  "data/type": "parameters"
+}

@@ -1,0 +1,21 @@
+{
+  "transformation/content": {
+    "$file": "transforms/wikipedia-edits-normalised.js"
+  },
+  "transformation/data-child": ["data/id", "ebd6a3b9-2a3b-5457-a001-faec09fc9ba5"],
+  "transformation/dynamic?": true,
+  "transformation/environment": "js-web-worker",
+  "transformation/id": "81135a68-9ce5-5503-8e1d-2638b0053b99",
+  "transformation/inputs": [
+    ["data/id", "2a1df976-d4ee-5548-8272-95cb2d60036b"]
+  ],
+  "transformation/language": "javascript",
+  "transformation/name": "Wikipedia edits, normalised",
+  "transformation/name?": true,
+  "transformation/node": {
+    "node/x": 1000,
+    "node/y": 560
+  },
+  "transformation/parent": ["data/id", "8d77cdab-3e27-5399-a64b-24e58e4dea0f"],
+  "transformation/units": "{}"
+}

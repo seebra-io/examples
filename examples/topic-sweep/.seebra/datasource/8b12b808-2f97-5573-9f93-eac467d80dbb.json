@@ -1,0 +1,16 @@
+{
+  "datasource/api-key-key": "api_key",
+  "datasource/auth-type": "none",
+  "datasource/headers": "{\"Accept\":\"application/vnd.github+json\"}",
+  "datasource/id": "8b12b808-2f97-5573-9f93-eac467d80dbb",
+  "datasource/name": "GitHub (unauthenticated search)",
+  "datasource/node": {
+    "inputs": 1,
+    "node/x": 80,
+    "node/y": 1760,
+    "outputs": 1
+  },
+  "datasource/params": "{}",
+  "datasource/type": "openapi",
+  "datasource/url": "https://api.github.com"
+}

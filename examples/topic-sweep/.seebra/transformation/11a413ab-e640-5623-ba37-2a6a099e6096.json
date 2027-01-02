@@ -1,0 +1,19 @@
+{
+  "transformation/content": {
+    "$file": "transforms/hacker-news-normalised.js"
+  },
+  "transformation/data-child": ["data/id", "3263dfd1-2298-5129-8d3d-6aa88e8387c0"],
+  "transformation/dynamic?": true,
+  "transformation/environment": "js-web-worker",
+  "transformation/id": "11a413ab-e640-5623-ba37-2a6a099e6096",
+  "transformation/inputs": [],
+  "transformation/language": "javascript",
+  "transformation/name": "Hacker News, normalised",
+  "transformation/name?": true,
+  "transformation/node": {
+    "node/x": 1000,
+    "node/y": 320
+  },
+  "transformation/parent": ["data/id", "5c2c5e1b-49b1-52dd-af5e-71d79adc75a8"],
+  "transformation/units": "{}"
+}

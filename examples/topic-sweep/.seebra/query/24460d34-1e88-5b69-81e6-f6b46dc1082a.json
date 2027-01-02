@@ -1,0 +1,19 @@
+{
+  "query/data-child": ["data/id", "8d77cdab-3e27-5399-a64b-24e58e4dea0f"],
+  "query/datasource": ["datasource/id", "bec0384b-bc9e-596b-b21d-9c9e8813a297"],
+  "query/dynamic?": true,
+  "query/format": "",
+  "query/headers": "{}",
+  "query/id": "24460d34-1e88-5b69-81e6-f6b46dc1082a",
+  "query/key": "",
+  "query/method": "GET",
+  "query/name": "Wikipedia articles matching {{q}}, last edited first",
+  "query/node": {
+    "node/x": 540,
+    "node/y": 560
+  },
+  "query/params": "{\"action\":\"query\",\"list\":\"search\",\"srsearch\":\"{{q}}\",\"srsort\":\"last_edit_desc\",\"srlimit\":\"50\",\"srprop\":\"snippet|timestamp\",\"format\":\"json\",\"formatversion\":\"2\"}",
+  "query/path": "/api.php",
+  "query/request-body": "",
+  "query/units": "{}"
+}

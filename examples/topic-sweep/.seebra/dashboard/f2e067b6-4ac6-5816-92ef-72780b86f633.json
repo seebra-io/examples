@@ -1,0 +1,80 @@
+{
+  "buttons": [],
+  "dashboard/id": "f2e067b6-4ac6-5816-92ef-72780b86f633",
+  "datas": [
+    ["data/id", "0a3013fb-396f-5546-9e83-0016c36fba03"],
+    ["data/id", "66d64fca-99a8-5fa2-ad11-5bffa9fbdbc8"],
+    ["data/id", "b863b391-2266-549b-ae69-8221b4d378a2"],
+    ["data/id", "fcd7d005-3e09-5ab6-864f-e9f9f1a710a9"],
+    ["data/id", "5c2c5e1b-49b1-52dd-af5e-71d79adc75a8"],
+    ["data/id", "3263dfd1-2298-5129-8d3d-6aa88e8387c0"],
+    ["data/id", "8d77cdab-3e27-5399-a64b-24e58e4dea0f"],
+    ["data/id", "2a1df976-d4ee-5548-8272-95cb2d60036b"],
+    ["data/id", "ebd6a3b9-2a3b-5457-a001-faec09fc9ba5"],
+    ["data/id", "eefc1ebb-b168-5f4d-8faf-28efebe8ef27"],
+    ["data/id", "b3603f10-7a93-5351-8f26-426d3c21798b"],
+    ["data/id", "f099e969-a273-5478-b594-9c27d3f2f393"],
+    ["data/id", "a52375fe-c09a-5be8-a5e9-dff20d3035cd"],
+    ["data/id", "e4967574-6b6d-58f8-9472-cbb9d0e5192f"],
+    ["data/id", "6a8b7cba-61e3-54c2-abb5-0ed3a08e70d0"],
+    ["data/id", "2939b531-e11a-55e5-98a6-35d182158bc9"],
+    ["data/id", "33be370d-8354-5f89-9d72-a9d77c75e8a4"],
+    ["data/id", "f4c99820-6d0b-5ceb-9971-6c82144670f7"],
+    ["data/id", "3c925cbb-0786-5e78-8ad1-e021112b3fa8"],
+    ["data/id", "4174fefd-b736-53ac-be33-e7b70759b1fd"],
+    ["data/id", "32fbe5c0-fa97-5ba5-82e4-5fc85830cfb6"]
+  ],
+  "datasources": [
+    ["datasource/id", "47641e70-e4e2-503b-a0f6-f419167ea953"],
+    ["datasource/id", "dec1b637-a160-5c65-bfc3-e7c5609659b9"],
+    ["datasource/id", "bec0384b-bc9e-596b-b21d-9c9e8813a297"],
+    ["datasource/id", "75cb6990-2cb1-569a-9439-a06d7fa764ab"],
+    ["datasource/id", "b961fda8-52d0-56de-96ea-09d8f1ee211b"],
+    ["datasource/id", "8b12b808-2f97-5573-9f93-eac467d80dbb"],
+    ["datasource/id", "22821951-ddfb-5c2f-8edf-daad92319abd"],
+    ["datasource/id", "aac96bbb-311c-5f8a-86c6-82cffcbe3459"]
+  ],
+  "description": "Question: what is happening right now about a topic (a company, a malware family, a person, a place, a technology), everywhere at once? Data: one search term (the q parameter) sent to nine public, keyless search APIs in parallel: GDELT's news index, Hacker News (Algolia), English Wikipedia (articles and their latest edits), a Mastodon hashtag on mastodon.social, Bluesky's public post search, GitHub (new issues and new repositories), NVD's CVEs and arXiv. Each answer is normalised to one shape, {time, source, title, url, snippet, author, via}, and merged into one time line, newest first, with duplicates merged by URL. Idea: triangulation. A claim seen by news, a forum, code and a CVE feed at once is worth following; one seen in a single lane is a lead to check. The first to report it is the dot furthest left. Next steps: hover a dot for its snippet; click it to drill down (the item, its place at the source, who else reported it, the same author); click an entity in Expand to sweep for it; the window buttons move from, to and days to now. Caveats: each API returns its newest few dozen matches by its own rules (GDELT titles only, Mastodon one hashtag on one instance, Wikipedia by last edit, NVD by publication date), so counts are what the APIs gave, not how much was said; a failed or refused source shows ✕ and the rest still draws; duplicates are merged by URL only; entities are found by pattern, not NER. Reddit is not queried (its API terms need a registered app). Rate limits: GDELT one request per 5 s, NVD 5 per 30 s, GitHub search 10 per minute, arXiv one per 3 s.",
+  "fits": [],
+  "graphs": [
+    ["graph/id", "01197b35-0f9e-586b-b9e8-40dac0670f2b"],
+    ["graph/id", "308b68f0-74ff-5761-9ff3-23831ca5523d"]
+  ],
+  "grids": [],
+  "models": [],
+  "name": "Topic sweep: one term across news, forums, code, CVEs and papers",
+  "ontology": {
+    "$file": ".seebra/dashboard/f2e067b6-4ac6-5816-92ef-72780b86f633.ontology.json",
+    "$json": true
+  },
+  "parameters": [
+    ["data/id", "0a3013fb-396f-5546-9e83-0016c36fba03"]
+  ],
+  "queries": [
+    ["query/id", "01c7568c-dfc3-5ade-b76c-887faa88817f"],
+    ["query/id", "9366a790-a483-580e-b70b-fbb039efdee8"],
+    ["query/id", "24460d34-1e88-5b69-81e6-f6b46dc1082a"],
+    ["query/id", "f13c7167-1bb9-5093-a08d-ea2c17242e50"],
+    ["query/id", "0e539924-060b-50cd-a0cd-4769427c09b1"],
+    ["query/id", "e98de5e5-bd1a-5d80-9cf5-39d3e101936a"],
+    ["query/id", "1902a336-69ff-5277-a123-1549fd284f58"],
+    ["query/id", "f52d5788-0e94-595f-aba0-0e10413d9db3"],
+    ["query/id", "db4adc39-08a2-5765-92f9-48826f480827"],
+    ["query/id", "4be4097e-5e3f-5282-a0c7-cdd2295790fc"]
+  ],
+  "studies": [],
+  "tables": [],
+  "texts": [],
+  "timers": [],
+  "transformations": [
+    ["transformation/id", "804e9a22-d43b-531a-b831-495ff298757c"],
+    ["transformation/id", "11a413ab-e640-5623-ba37-2a6a099e6096"],
+    ["transformation/id", "81135a68-9ce5-5503-8e1d-2638b0053b99"],
+    ["transformation/id", "aa57ab60-fda9-5b26-991c-96c8e4a5bd37"],
+    ["transformation/id", "790d2530-2f5e-5d48-a88b-9c031258c2e2"],
+    ["transformation/id", "f40e6f34-d897-5312-a43f-1ff436c50366"],
+    ["transformation/id", "aece1f51-9039-5938-865c-09bb833f5430"],
+    ["transformation/id", "b2dc9b0c-e182-5469-a5d0-0a272b0f7e9f"],
+    ["transformation/id", "34eafac9-c913-52eb-9778-b442a75713fd"]
+  ]
+}

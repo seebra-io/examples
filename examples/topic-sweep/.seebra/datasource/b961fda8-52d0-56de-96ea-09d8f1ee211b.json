@@ -1,0 +1,16 @@
+{
+  "datasource/api-key-key": "api_key",
+  "datasource/auth-type": "none",
+  "datasource/headers": "{}",
+  "datasource/id": "b961fda8-52d0-56de-96ea-09d8f1ee211b",
+  "datasource/name": "Bluesky public AppView",
+  "datasource/node": {
+    "inputs": 1,
+    "node/x": 80,
+    "node/y": 1520,
+    "outputs": 1
+  },
+  "datasource/params": "{}",
+  "datasource/type": "openapi",
+  "datasource/url": "https://public.api.bsky.app/xrpc"
+}

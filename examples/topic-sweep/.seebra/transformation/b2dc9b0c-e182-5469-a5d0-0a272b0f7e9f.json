@@ -1,0 +1,19 @@
+{
+  "transformation/content": {
+    "$file": "transforms/cves-nvd-normalised.js"
+  },
+  "transformation/data-child": ["data/id", "3c925cbb-0786-5e78-8ad1-e021112b3fa8"],
+  "transformation/dynamic?": true,
+  "transformation/environment": "js-web-worker",
+  "transformation/id": "b2dc9b0c-e182-5469-a5d0-0a272b0f7e9f",
+  "transformation/inputs": [],
+  "transformation/language": "javascript",
+  "transformation/name": "CVEs (NVD), normalised",
+  "transformation/name?": true,
+  "transformation/node": {
+    "node/x": 1000,
+    "node/y": 1760
+  },
+  "transformation/parent": ["data/id", "f4c99820-6d0b-5ceb-9971-6c82144670f7"],
+  "transformation/units": "{}"
+}

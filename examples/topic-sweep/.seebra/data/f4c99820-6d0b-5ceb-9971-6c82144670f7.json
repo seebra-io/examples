@@ -1,0 +1,10 @@
+{
+  "data/id": "f4c99820-6d0b-5ceb-9971-6c82144670f7",
+  "data/name": "CVEs mentioning {{q}}, published {{from}} to {{to}} data",
+  "data/node": {
+    "node/x": 820,
+    "node/y": 2000
+  },
+  "data/parent": ["query/id", "db4adc39-08a2-5765-92f9-48826f480827"],
+  "data/type": "json"
+}

@@ -1,0 +1,19 @@
+{
+  "query/data-child": ["data/id", "5c2c5e1b-49b1-52dd-af5e-71d79adc75a8"],
+  "query/datasource": ["datasource/id", "dec1b637-a160-5c65-bfc3-e7c5609659b9"],
+  "query/dynamic?": true,
+  "query/format": "",
+  "query/headers": "{}",
+  "query/id": "9366a790-a483-580e-b70b-fbb039efdee8",
+  "query/key": "",
+  "query/method": "GET",
+  "query/name": "Hacker News stories about {{q}}, newest first",
+  "query/node": {
+    "node/x": 540,
+    "node/y": 320
+  },
+  "query/params": "{\"query\":\"{{q}}\",\"tags\":\"story\",\"hitsPerPage\":\"100\"}",
+  "query/path": "/search_by_date",
+  "query/request-body": "",
+  "query/units": "{}"
+}

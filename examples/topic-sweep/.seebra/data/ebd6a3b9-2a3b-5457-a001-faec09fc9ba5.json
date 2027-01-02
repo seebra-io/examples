@@ -1,0 +1,10 @@
+{
+  "data/id": "ebd6a3b9-2a3b-5457-a001-faec09fc9ba5",
+  "data/name": "Wikipedia edits, normalised data",
+  "data/node": {
+    "node/x": 1150,
+    "node/y": 560
+  },
+  "data/parent": ["transformation/id", "81135a68-9ce5-5503-8e1d-2638b0053b99"],
+  "data/type": "json"
+}

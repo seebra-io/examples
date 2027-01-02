@@ -1,0 +1,10 @@
+{
+  "data/id": "b863b391-2266-549b-ae69-8221b4d378a2",
+  "data/name": "News articles about {{q}} (last {{days}} days) data",
+  "data/node": {
+    "node/x": 820,
+    "node/y": 80
+  },
+  "data/parent": ["query/id", "01c7568c-dfc3-5ade-b76c-887faa88817f"],
+  "data/type": "json"
+}

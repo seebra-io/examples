@@ -1,0 +1,19 @@
+{
+  "query/data-child": ["data/id", "f4c99820-6d0b-5ceb-9971-6c82144670f7"],
+  "query/datasource": ["datasource/id", "22821951-ddfb-5c2f-8edf-daad92319abd"],
+  "query/dynamic?": true,
+  "query/format": "",
+  "query/headers": "{}",
+  "query/id": "db4adc39-08a2-5765-92f9-48826f480827",
+  "query/key": "",
+  "query/method": "GET",
+  "query/name": "CVEs mentioning {{q}}, published {{from}} to {{to}}",
+  "query/node": {
+    "node/x": 540,
+    "node/y": 2000
+  },
+  "query/params": "{\"keywordSearch\":\"{{q}}\",\"pubStartDate\":\"{{from}}T00:00:00.000\",\"pubEndDate\":\"{{to}}T23:59:59.999\",\"resultsPerPage\":\"100\"}",
+  "query/path": "/cves/2.0",
+  "query/request-body": "",
+  "query/units": "{}"
+}
