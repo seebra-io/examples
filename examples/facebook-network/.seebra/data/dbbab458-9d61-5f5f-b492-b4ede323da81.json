@@ -1,0 +1,10 @@
+{
+  "data/id": "dbbab458-9d61-5f5f-b492-b4ede323da81",
+  "data/name": "Read the export: chats, friends, comments, reactions, groups (counts and dates only) data",
+  "data/node": {
+    "node/x": 690,
+    "node/y": 80
+  },
+  "data/parent": ["transformation/id", "fed862d4-a833-5d02-9b1a-2cd8a64cb30e"],
+  "data/type": "json"
+}

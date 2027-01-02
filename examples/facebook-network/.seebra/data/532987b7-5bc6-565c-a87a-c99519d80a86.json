@@ -1,0 +1,12 @@
+{
+  "data/id": "532987b7-5bc6-565c-a87a-c99519d80a86",
+  "data/name": "Drill down: every chat and interaction with one person",
+  "data/node": {
+    "node/created": 5,
+    "node/x": 1150,
+    "node/y": 1040
+  },
+  "data/parent": ["transformation/id", "801eec83-ecc4-5b54-89ab-e82e528dd993"],
+  "data/presentation?": true,
+  "data/type": "json"
+}

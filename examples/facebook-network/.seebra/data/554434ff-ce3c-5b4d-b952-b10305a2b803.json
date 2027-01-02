@@ -1,0 +1,12 @@
+{
+  "data/id": "554434ff-ce3c-5b4d-b952-b10305a2b803",
+  "data/name": "People, by interactions",
+  "data/node": {
+    "node/created": 4,
+    "node/x": 1150,
+    "node/y": 80
+  },
+  "data/parent": ["transformation/id", "02abbbcb-6d03-59f2-b42e-8aa83e2a64f7"],
+  "data/presentation?": true,
+  "data/type": "json"
+}

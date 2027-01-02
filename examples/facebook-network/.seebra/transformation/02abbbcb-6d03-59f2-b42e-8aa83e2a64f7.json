@@ -1,0 +1,19 @@
+{
+  "transformation/content": {
+    "$file": "transforms/people-interactions-circle-first-and-last.js"
+  },
+  "transformation/data-child": ["data/id", "554434ff-ce3c-5b4d-b952-b10305a2b803"],
+  "transformation/dynamic?": true,
+  "transformation/environment": "js-web-worker",
+  "transformation/id": "02abbbcb-6d03-59f2-b42e-8aa83e2a64f7",
+  "transformation/inputs": [],
+  "transformation/language": "javascript",
+  "transformation/name": "People: interactions, circle, first and last",
+  "transformation/name?": true,
+  "transformation/node": {
+    "node/x": 1000,
+    "node/y": 80
+  },
+  "transformation/parent": ["data/id", "dbbab458-9d61-5f5f-b492-b4ede323da81"],
+  "transformation/units": "{}"
+}

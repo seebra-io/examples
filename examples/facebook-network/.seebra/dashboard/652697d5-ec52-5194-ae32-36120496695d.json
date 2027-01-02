@@ -1,0 +1,47 @@
+{
+  "buttons": [],
+  "dashboard/id": "652697d5-ec52-5194-ae32-36120496695d",
+  "datas": [
+    ["data/id", "1a08991a-56b9-5b88-815d-819e3ad903ad"],
+    ["data/id", "ffb0d656-4f86-5669-a29d-6235863faf4a"],
+    ["data/id", "dbbab458-9d61-5f5f-b492-b4ede323da81"],
+    ["data/id", "554434ff-ce3c-5b4d-b952-b10305a2b803"],
+    ["data/id", "4225d487-08bb-55fb-b2f5-3cfb855e0449"],
+    ["data/id", "67f385ca-0261-5550-98d2-2b0ef732fcff"],
+    ["data/id", "c436f076-755e-5cc9-a512-ca9c11016cee"],
+    ["data/id", "532987b7-5bc6-565c-a87a-c99519d80a86"],
+    ["data/id", "c05d211f-98d5-5174-8643-5006dded8c95"]
+  ],
+  "datasources": [],
+  "description": "Who you actually talk to on Facebook and Messenger, from your own Download Your Information export (JSON), opened in your browser and never uploaded: every person in 3D around you (closer and bigger: more messages, comments and reactions; colour and direction: the group chat or Facebook group you share), with hover for each person's counts and first and last interaction, Drill down into every chat and interaction with one person (with the export file each came from), and Expand to the people they share group chats with. A timeline shows when each relationship was active, and a coverage table says which parts of the export were found or missing. Runs on a made-up sample (fake names) until you open your own zip with the data node's Your files…. Caveats: only what the export holds; names only; your side of comments and reactions; group members and friends' friends aren't exported; Facebook's API no longer gives friend lists, so nothing is live.",
+  "fits": [],
+  "graphs": [
+    ["graph/id", "4154c94d-5daa-5e4f-8f8c-3df41346e523"],
+    ["graph/id", "328fecfa-c272-5ea0-986a-651026a5a19c"],
+    ["graph/id", "b73949b6-049f-5570-8ea9-b67e04d9b2dc"]
+  ],
+  "grids": [],
+  "models": [],
+  "name": "Your Facebook network in 3D",
+  "ontology": {
+    "$file": ".seebra/dashboard/652697d5-ec52-5194-ae32-36120496695d.ontology.json",
+    "$json": true
+  },
+  "parameters": [
+    ["data/id", "1a08991a-56b9-5b88-815d-819e3ad903ad"]
+  ],
+  "queries": [],
+  "studies": [],
+  "tables": [],
+  "texts": [],
+  "timers": [],
+  "transformations": [
+    ["transformation/id", "fed862d4-a833-5d02-9b1a-2cd8a64cb30e"],
+    ["transformation/id", "02abbbcb-6d03-59f2-b42e-8aa83e2a64f7"],
+    ["transformation/id", "14a57a24-a3dd-5f0e-b160-04cb5696db36"],
+    ["transformation/id", "ecc9f373-5314-5ef0-b7d3-c0dbc6dbcc32"],
+    ["transformation/id", "3fb592d0-2488-511a-9f05-a1d23a108f7f"],
+    ["transformation/id", "801eec83-ecc4-5b54-89ab-e82e528dd993"],
+    ["transformation/id", "5749e645-bc63-5520-bb4c-faec0f8fa7c6"]
+  ]
+}

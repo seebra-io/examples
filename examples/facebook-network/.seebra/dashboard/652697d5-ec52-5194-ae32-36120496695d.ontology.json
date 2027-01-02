@@ -1,0 +1,119 @@
+{
+  "title": "Your Facebook network",
+  "summary": "The people in one person's Facebook export, how and when they interacted, and the circles they share.",
+  "concepts": [
+    {
+      "cid": "c1",
+      "label": "Person",
+      "kind": "entity",
+      "description": "Someone in the export, by name only (Facebook exports no profile ids): a friend, a chat participant, or the author of a post you commented on or reacted to.",
+      "fields": [
+        "t_people.person"
+      ],
+      "in_data": true,
+      "children": [
+        {
+          "cid": "c2",
+          "label": "Interaction",
+          "kind": "measure",
+          "as": "property",
+          "description": "Messages both ways in your 1:1 chat, their messages and reactions in group chats you share, your comments and reactions on their posts.",
+          "fields": [
+            "t_people.interactions",
+            "t_people.messages_1to1",
+            "t_people.group_messages",
+            "t_people.comments",
+            "t_people.reactions"
+          ],
+          "in_data": true,
+          "children": [
+            {
+              "cid": "c3",
+              "label": "Messenger chat",
+              "kind": "entity",
+              "as": "part",
+              "description": "A 1:1 or group chat: participants, message counts per sender, reactions, first and last message. Message text is not read.",
+              "fields": [
+                "t_drill.what",
+                "t_drill.messages"
+              ],
+              "in_data": true
+            },
+            {
+              "cid": "c4",
+              "label": "Comment or reaction",
+              "kind": "event",
+              "as": "part",
+              "description": "Yours, on their post, photo or comment; the person is read from Facebook's title.",
+              "fields": [
+                "t_drill.kind"
+              ],
+              "in_data": true
+            }
+          ]
+        },
+        {
+          "cid": "c5",
+          "label": "Time",
+          "kind": "time",
+          "as": "property",
+          "description": "First and last interaction; messages per month.",
+          "fields": [
+            "t_people.first",
+            "t_people.last",
+            "t_timeline.month"
+          ],
+          "in_data": true
+        },
+        {
+          "cid": "c6",
+          "label": "Circle",
+          "kind": "category",
+          "as": "related",
+          "description": "The group chat they write most in with you, else the Facebook group you met them in. Facebook doesn't export a group's members.",
+          "fields": [
+            "t_people.circle"
+          ],
+          "in_data": true,
+          "children": [
+            {
+              "cid": "c7",
+              "label": "Group chat",
+              "kind": "entity",
+              "as": "part",
+              "description": "People linked through a shared group chat: the only person-to-person links the export holds.",
+              "fields": [
+                "t_links.chats",
+                "t_expand.chats"
+              ],
+              "in_data": true
+            },
+            {
+              "cid": "c8",
+              "label": "Facebook group",
+              "kind": "entity",
+              "as": "part",
+              "description": "Groups you joined or commented in.",
+              "fields": [
+                "t_coverage.part"
+              ],
+              "in_data": true
+            }
+          ]
+        },
+        {
+          "cid": "c9",
+          "label": "Friendship",
+          "kind": "event",
+          "as": "related",
+          "description": "When you became friends; friend requests and removed friends.",
+          "fields": [
+            "t_people.friend",
+            "t_people.friend_since"
+          ],
+          "in_data": true
+        }
+      ]
+    }
+  ]
+}

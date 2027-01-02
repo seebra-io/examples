@@ -1,0 +1,13 @@
+{
+  "data/content": "{\"person\":\"Åsa Bergström\",\"expand\":\"Kalle Öberg\"}",
+  "data/id": "1a08991a-56b9-5b88-815d-819e3ad903ad",
+  "data/name": "Parameters",
+  "data/node": {
+    "node/width": 420,
+    "node/x": 80,
+    "node/y": 80
+  },
+  "data/parameter?": true,
+  "data/render?": true,
+  "data/type": "parameters"
+}

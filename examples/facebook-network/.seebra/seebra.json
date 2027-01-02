@@ -1,0 +1,8 @@
+{
+  "file": {
+    "file/example": "facebook-network"
+  },
+  "format": 2,
+  "root": ["dashboard/id", "652697d5-ec52-5194-ae32-36120496695d"],
+  "seebra": "board"
+}
